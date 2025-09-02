@@ -9,7 +9,7 @@ This repository highlights my skills in **Excel, SQL, Python, and Power BI** thr
 
 | Project Name | Description | Tools | Key Skills | Link |
 |--------------|-------------|-------|-----------|------|
-| Cybercrime 2024 | Analyze cybercrime trends in 2024 and build interactive dashboards | Excel, Power BI, SQL | Data Cleaning, EDA, Dashboarding | [View Project](./01_Cybercrime_2024) |
+| Cyber Crimes in India 2024 (Mock Dataset) | Analyze cybercrime trends in 2024 and build interactive dashboards | Excel, Power Query, Power Pivot | Data Cleaning, EDA, Dashboarding | [View Project](./Cyber_Crimes_2024_Mock_Data_Analysis) |
 
 ---
 
@@ -24,7 +24,7 @@ Each project demonstrates hands-on practice in **cleaning, analyzing, and visual
 ---
 
 ## 🛠️ Tools & Technologies
-- **Excel** – data cleaning, pivot tables, dashboards  
-- **SQL** – querying and database management  
-- **Python** – data wrangling, analysis, visualization  
-- **Power BI** – interactive dashboards and reports
+- **Excel** – Data cleaning, Pivot tables, dashboards, Power Query, Power Pivots
+- **SQL** – Querying and Database Management  
+- **Python** – Data cleaning, Analysis, Visualization  
+- **Power BI** – Interactive dashboards and Reports
