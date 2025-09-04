@@ -1,67 +1,62 @@
 ﻿crime_id,crime_type,crime_date,state,time_bucket,time_bucket_label,time_bucket_start,time_bucket_end,time_bucket_mid,victim_age,victim_profession,victim_gender,is_holiday,time_of_day
 1,Online Scam,31-03-2024,Madhya Pradesh,Morning (6 AM - 12 PM),Morning,06:00:00,12:00:00,09:00:00,44,Homemaker,O,Y,09:45:00
-12,Malware Attack,31-03-2024,Maharashtra,Morning (6 AM - 12 PM),Morning,06:00:00,12:00:00,09:00:00,63,Homemaker,F,Y,07:00:00
-41,Online Scam,01-01-2024,Delhi (NCT),Afternoon (12 PM - 6 PM),Afternoon,12:00:00,18:00:00,15:00:00,44,Unemployed,O,Y,15:15:00
 2,Identity Theft,01-10-2024,Karnataka,Afternoon (12 PM - 6 PM),Afternoon,12:00:00,18:00:00,15:00:00,49,Unknown,F,N,15:59:00
 3,Online Scam,05-04-2024,Gujarat,Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,31,Student,F,Y,21:00:00
 4,Malware Attack,05-04-2024,Assam,Afternoon (12 PM - 6 PM),Afternoon,12:00:00,18:00:00,15:00:00,25,Business,F,Y,15:00:00
-18,Malware Attack,05-04-2024,Uttar Pradesh,Morning (6 AM - 12 PM),Morning,06:00:00,12:00:00,09:00:00,30,Homemaker,M,Y,09:00:00
 5,Credit Card Fraud,17-10-2024,Bihar,Late Night (3 AM - 6 AM),Late Night,03:00:00,06:00:00,04:30:00,24,Student,M,Y,03:07:00
 6,Malware Attack,02-11-2024,Maharashtra,Morning (6 AM - 12 PM),Morning,06:00:00,12:00:00,09:00:00,44,Homemaker,M,Y,06:00:00
-57,Phishing,02-11-2024,Gujarat,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,24,Homemaker,U,Y,23:46:00
 7,Identity Theft,03-04-2024,Karnataka,Afternoon (12 PM - 6 PM),Afternoon,12:00:00,18:00:00,15:00:00,33,Student,M,N,13:18:00
 8,Credit Card Fraud,03-11-2024,Gujarat,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,18,Unemployed,U,Y,00:30:00
 9,Identity Theft,08-10-2024,Karnataka,Late Night (3 AM - 6 AM),Late Night,03:00:00,06:00:00,04:30:00,52,Homemaker,M,N,04:30:00
 10,Credit Card Fraud,04-10-2024,Maharashtra,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,32,Business,U,N,01:00:00
 11,Malware Attack,09-12-2024,Bihar,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,53,Unemployed,F,N,01:00:00
+12,Malware Attack,31-03-2024,Maharashtra,Morning (6 AM - 12 PM),Morning,06:00:00,12:00:00,09:00:00,63,Homemaker,F,Y,07:00:00
 13,Credit Card Fraud,04-05-2024,Uttar Pradesh,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,49,Unemployed,O,N,00:15:00
 14,Phishing,09-04-2024,Delhi (NCT),Afternoon (12 PM - 6 PM),Afternoon,12:00:00,18:00:00,15:00:00,38,Business,U,Y,12:36:00
-14,Phishing,09-04-2024,Delhi (NCT),Afternoon (12 PM - 6 PM),Afternoon,12:00:00,18:00:00,15:00:00,38,Business,U,Y,12:36:00
-14,Phishing,09-04-2024,Delhi (NCT),Afternoon (12 PM - 6 PM),Afternoon,12:00:00,18:00:00,15:00:00,38,Business,U,Y,12:36:00
-26,Credit Card Fraud,25-03-2024,Tamil Nadu,Afternoon (12 PM - 6 PM),Afternoon,12:00:00,18:00:00,15:00:00,58,Unemployed,O,Y,15:00:00
-26,Credit Card Fraud,25-03-2024,Tamil Nadu,Afternoon (12 PM - 6 PM),Afternoon,12:00:00,18:00:00,15:00:00,58,Unemployed,O,Y,15:00:00
 15,Identity Theft,23-11-2024,Gujarat,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,44,Student,M,N,00:30:00
-25,Credit Card Fraud,23-11-2024,Karnataka,Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,39,Homemaker,F,N,18:15:00
 16,Credit Card Fraud,06-09-2024,Uttar Pradesh,Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,24,Unemployed,M,N,19:57:00
-44,Online Scam,06-09-2024,Karnataka,Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,44,Service Holder,M,N,18:44:00
 17,Malware Attack,07-09-2024,Telangana,Late Night (3 AM - 6 AM),Late Night,03:00:00,06:00:00,04:30:00,44,Service Holder,F,Y,03:31:00
+18,Malware Attack,05-04-2024,Uttar Pradesh,Morning (6 AM - 12 PM),Morning,06:00:00,12:00:00,09:00:00,30,Homemaker,M,Y,09:00:00
 19,Identity Theft,04-01-2024,Tamil Nadu,Morning (6 AM - 12 PM),Morning,06:00:00,12:00:00,09:00:00,21,Student,O,N,08:05:00
 20,Credit Card Fraud,31-08-2024,Telangana,Afternoon (12 PM - 6 PM),Afternoon,12:00:00,18:00:00,15:00:00,44,Service Holder,M,N,15:25:00
 21,Malware Attack,17-04-2024,Karnataka,Afternoon (12 PM - 6 PM),Afternoon,12:00:00,18:00:00,15:00:00,30,Student,O,Y,14:09:00
 22,Credit Card Fraud,15-02-2024,Karnataka,Late Night (3 AM - 6 AM),Late Night,03:00:00,06:00:00,04:30:00,38,Business,O,N,03:09:00
-51,Malware Attack,11-04-2024,Tamil Nadu,Afternoon (12 PM - 6 PM),Afternoon,12:00:00,18:00:00,15:00:00,55,Business,F,Y,15:00:00
 23,Phishing,13-10-2024,Delhi (NCT),Morning (6 AM - 12 PM),Morning,06:00:00,12:00:00,09:00:00,44,Student,F,N,09:27:00
-55,Malware Attack,13-10-2024,Karnataka,Morning (6 AM - 12 PM),Morning,06:00:00,12:00:00,09:00:00,41,Service Holder,U,N,07:44:00
-58,Malware Attack,13-04-2024,West Bengal,Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,53,Homemaker,U,Y,20:19:00
 24,Identity Theft,23-05-2024,Delhi (NCT),Afternoon (12 PM - 6 PM),Afternoon,12:00:00,18:00:00,15:00:00,61,Unknown,M,Y,15:00:00
+25,Credit Card Fraud,23-11-2024,Karnataka,Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,39,Homemaker,F,N,18:15:00
+26,Credit Card Fraud,25-03-2024,Tamil Nadu,Afternoon (12 PM - 6 PM),Afternoon,12:00:00,18:00:00,15:00:00,58,Unemployed,O,Y,15:00:00
 27,Malware Attack,31-10-2024,Delhi (NCT),Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,44,Business,M,Y,00:03:00
-27,Malware Attack,31-10-2024,Delhi (NCT),Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,44,Business,M,Y,00:03:00
-49,Malware Attack,31-10-2024,Haryana,Afternoon (12 PM - 6 PM),Afternoon,12:00:00,18:00:00,15:00:00,44,Unemployed,F,Y,15:00:00
-49,Malware Attack,31-10-2024,Haryana,Afternoon (12 PM - 6 PM),Afternoon,12:00:00,18:00:00,15:00:00,44,Unemployed,F,Y,15:00:00
-40,Online Scam,21-04-2024,Telangana,Afternoon (12 PM - 6 PM),Afternoon,12:00:00,18:00:00,15:00:00,70,Unemployed,F,Y,13:58:00
 28,Credit Card Fraud,01-06-2024,West Bengal,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,20,Business,F,N,22:59:00
-45,Identity Theft,08-05-2024,Assam,Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,46,Business,F,Y,20:16:00
 29,Malware Attack,19-08-2024,Maharashtra,Late Night (3 AM - 6 AM),Late Night,03:00:00,06:00:00,04:30:00,65,Student,M,Y,03:00:00
 30,Identity Theft,27-06-2024,Maharashtra,Afternoon (12 PM - 6 PM),Afternoon,12:00:00,18:00:00,15:00:00,27,Service Holder,F,N,15:00:00
-34,Identity Theft,17-06-2024,Delhi (NCT),Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,18,Student,U,Y,00:30:00
 31,Credit Card Fraud,13-07-2024,Telangana,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,44,Service Holder,F,N,23:00:00
-37,Online Scam,07-07-2024,Tamil Nadu,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,26,Service Holder,F,Y,22:31:00
 32,Online Scam,10-07-2024,West Bengal,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,47,Business,O,N,00:30:00
 33,Online Scam,06-08-2024,Uttar Pradesh,Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,36,Service Holder,M,N,20:00:00
+34,Identity Theft,17-06-2024,Delhi (NCT),Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,18,Student,U,Y,00:30:00
 35,Phishing,10-06-2024,Rajasthan,Afternoon (12 PM - 6 PM),Afternoon,12:00:00,18:00:00,15:00:00,21,Student,U,N,13:06:00
 36,Online Scam,02-04-2024,Delhi (NCT),Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,37,Unemployed,M,N,22:54:00
+37,Online Scam,07-07-2024,Tamil Nadu,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,26,Service Holder,F,Y,22:31:00
 38,Credit Card Fraud,25-07-2024,Telangana,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,38,Homemaker,F,N,22:34:00
 39,Online Scam,29-08-2024,Maharashtra,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,47,Unknown,M,N,00:30:00
+40,Online Scam,21-04-2024,Telangana,Afternoon (12 PM - 6 PM),Afternoon,12:00:00,18:00:00,15:00:00,70,Unemployed,F,Y,13:58:00
+41,Online Scam,01-01-2024,Delhi (NCT),Afternoon (12 PM - 6 PM),Afternoon,12:00:00,18:00:00,15:00:00,44,Unemployed,O,Y,15:15:00
 42,Identity Theft,16-09-2024,Bihar,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,32,Unemployed,U,Y,23:11:00
-56,Credit Card Fraud,10-10-2024,Uttar Pradesh,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,44,Unemployed,M,Y,23:00:00
 43,Credit Card Fraud,19-10-2024,Delhi (NCT),Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,60,Homemaker,F,N,20:00:00
+44,Online Scam,06-09-2024,Karnataka,Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,44,Service Holder,M,N,18:44:00
+45,Identity Theft,08-05-2024,Assam,Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,46,Business,F,Y,20:16:00
 46,Credit Card Fraud,17-08-2024,Maharashtra,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,48,Student,F,N,02:55:00
-53,Phishing,20-10-2024,Telangana,Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,69,Student,U,Y,18:18:00
 47,Malware Attack,30-11-2024,Uttar Pradesh,Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,22,Business,U,N,21:00:00
 48,Malware Attack,18-07-2024,West Bengal,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,25,Unemployed,U,N,23:07:00
+49,Malware Attack,31-10-2024,Haryana,Afternoon (12 PM - 6 PM),Afternoon,12:00:00,18:00:00,15:00:00,44,Unemployed,F,Y,15:00:00
 50,Malware Attack,08-04-2024,Madhya Pradesh,Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,44,Unknown,O,N,20:00:00
+51,Malware Attack,11-04-2024,Tamil Nadu,Afternoon (12 PM - 6 PM),Afternoon,12:00:00,18:00:00,15:00:00,55,Business,F,Y,15:00:00
 52,Phishing,25-10-2024,West Bengal,Afternoon (12 PM - 6 PM),Afternoon,12:00:00,18:00:00,15:00:00,69,Student,F,N,15:08:00
+53,Phishing,20-10-2024,Telangana,Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,69,Student,U,Y,18:18:00
 54,Identity Theft,02-07-2024,Karnataka,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,44,Unemployed,U,N,00:30:00
+55,Malware Attack,13-10-2024,Karnataka,Morning (6 AM - 12 PM),Morning,06:00:00,12:00:00,09:00:00,41,Service Holder,U,N,07:44:00
+56,Credit Card Fraud,10-10-2024,Uttar Pradesh,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,44,Unemployed,M,Y,23:00:00
+57,Phishing,02-11-2024,Gujarat,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,24,Homemaker,U,Y,23:46:00
+58,Malware Attack,13-04-2024,West Bengal,Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,53,Homemaker,U,Y,20:19:00
 59,Credit Card Fraud,20-02-2024,Karnataka,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,44,Service Holder,F,N,02:44:00
 60,Online Scam,13-01-2024,Maharashtra,Morning (6 AM - 12 PM),Morning,06:00:00,12:00:00,09:00:00,47,Unknown,F,Y,09:00:00
 61,Malware Attack,22-05-2024,Assam,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,54,Unemployed,M,N,22:11:00
@@ -72,16 +67,12 @@
 66,Phishing,12-12-2024,Karnataka,Afternoon (12 PM - 6 PM),Afternoon,12:00:00,18:00:00,15:00:00,31,Unknown,F,N,15:38:00
 67,Online Scam,08-03-2024,Uttar Pradesh,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,48,Service Holder,U,Y,00:32:00
 68,Malware Attack,09-04-2024,Tamil Nadu,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,30,Student,F,Y,23:15:00
-68,Malware Attack,09-04-2024,Tamil Nadu,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,30,Student,F,Y,23:15:00
-68,Malware Attack,09-04-2024,Tamil Nadu,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,30,Student,F,Y,23:15:00
-69,Phishing,25-03-2024,Delhi (NCT),Afternoon (12 PM - 6 PM),Afternoon,12:00:00,18:00:00,15:00:00,49,Student,F,Y,16:52:00
 69,Phishing,25-03-2024,Delhi (NCT),Afternoon (12 PM - 6 PM),Afternoon,12:00:00,18:00:00,15:00:00,49,Student,F,Y,16:52:00
 70,Phishing,23-05-2024,Rajasthan,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,38,Student,F,Y,23:21:00
 71,Phishing,10-04-2024,Tamil Nadu,Afternoon (12 PM - 6 PM),Afternoon,12:00:00,18:00:00,15:00:00,57,Business,F,N,15:00:00
 72,Identity Theft,15-09-2024,Rajasthan,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,58,Unemployed,M,Y,23:00:00
 73,Online Scam,30-04-2024,Uttar Pradesh,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,52,Student,U,N,02:00:00
 74,Online Scam,03-11-2024,Tamil Nadu,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,62,Student,F,Y,02:00:00
-75,Online Scam,14-04-2024,Rajasthan,Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,36,Service Holder,M,Y,20:16:00
 75,Online Scam,14-04-2024,Rajasthan,Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,36,Service Holder,M,Y,20:16:00
 76,Malware Attack,03-10-2024,West Bengal,Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,18,Service Holder,F,N,19:08:00
 77,Malware Attack,03-08-2024,Delhi (NCT),Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,44,Student,U,N,20:00:00
@@ -90,12 +81,9 @@
 80,Phishing,17-10-2024,Delhi (NCT),Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,42,Student,F,Y,21:55:00
 81,Online Scam,14-03-2024,West Bengal,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,58,Homemaker,M,N,01:07:00
 82,Credit Card Fraud,09-04-2024,Gujarat,Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,63,Homemaker,F,Y,21:00:00
-82,Credit Card Fraud,09-04-2024,Gujarat,Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,63,Homemaker,F,Y,21:00:00
-82,Credit Card Fraud,09-04-2024,Gujarat,Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,63,Homemaker,F,Y,21:00:00
 83,Online Scam,21-10-2024,Haryana,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,37,Service Holder,F,N,22:25:00
 84,Credit Card Fraud,18-04-2024,Telangana,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,54,Student,M,N,22:30:00
 85,Identity Theft,23-08-2024,West Bengal,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,21,Service Holder,M,N,23:00:00
-86,Malware Attack,31-10-2024,Maharashtra,Morning (6 AM - 12 PM),Morning,06:00:00,12:00:00,09:00:00,39,Student,O,Y,10:00:00
 86,Malware Attack,31-10-2024,Maharashtra,Morning (6 AM - 12 PM),Morning,06:00:00,12:00:00,09:00:00,39,Student,O,Y,10:00:00
 87,Online Scam,04-12-2024,Odisha,Late Night (3 AM - 6 AM),Late Night,03:00:00,06:00:00,04:30:00,60,Student,F,N,04:30:00
 88,Phishing,05-10-2024,Telangana,Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,43,Unemployed,F,N,20:33:00
@@ -113,7 +101,6 @@
 100,Online Scam,26-06-2024,Haryana,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,66,Service Holder,F,N,23:40:00
 101,Malware Attack,06-03-2024,Karnataka,Afternoon (12 PM - 6 PM),Afternoon,12:00:00,18:00:00,15:00:00,63,Homemaker,M,Y,15:44:00
 102,Malware Attack,29-12-2024,Delhi (NCT),Morning (6 AM - 12 PM),Morning,06:00:00,12:00:00,09:00:00,27,Student,F,N,06:58:00
-103,Malware Attack,31-10-2024,Assam,Afternoon (12 PM - 6 PM),Afternoon,12:00:00,18:00:00,15:00:00,42,Homemaker,U,Y,15:00:00
 103,Malware Attack,31-10-2024,Assam,Afternoon (12 PM - 6 PM),Afternoon,12:00:00,18:00:00,15:00:00,42,Homemaker,U,Y,15:00:00
 104,Credit Card Fraud,05-02-2024,Uttar Pradesh,Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,27,Service Holder,F,N,20:00:00
 105,Identity Theft,21-04-2024,Uttar Pradesh,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,37,Unemployed,F,Y,00:43:00
@@ -140,7 +127,6 @@
 126,Credit Card Fraud,04-04-2024,Delhi (NCT),Morning (6 AM - 12 PM),Morning,06:00:00,12:00:00,09:00:00,22,Service Holder,M,N,06:07:00
 127,Phishing,03-08-2024,Maharashtra,Morning (6 AM - 12 PM),Morning,06:00:00,12:00:00,09:00:00,46,Unemployed,F,N,07:52:00
 128,Credit Card Fraud,31-10-2024,Gujarat,Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,42,Student,M,Y,21:17:00
-128,Credit Card Fraud,31-10-2024,Gujarat,Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,42,Student,M,Y,21:17:00
 129,Online Scam,17-10-2024,Uttar Pradesh,Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,41,Unknown,O,Y,20:00:00
 130,Credit Card Fraud,20-12-2024,Uttar Pradesh,Morning (6 AM - 12 PM),Morning,06:00:00,12:00:00,09:00:00,59,Business,U,N,10:52:00
 131,Phishing,15-09-2024,Rest,Afternoon (12 PM - 6 PM),Afternoon,12:00:00,18:00:00,15:00:00,51,Student,F,Y,12:44:00
@@ -165,8 +151,6 @@
 150,Identity Theft,26-09-2024,Karnataka,Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,59,Business,O,N,21:31:00
 151,Identity Theft,01-09-2024,Kerala,Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,64,Unknown,U,N,20:00:00
 152,Online Scam,09-04-2024,Rajasthan,Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,68,Business,M,Y,19:12:00
-152,Online Scam,09-04-2024,Rajasthan,Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,68,Business,M,Y,19:12:00
-152,Online Scam,09-04-2024,Rajasthan,Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,68,Business,M,Y,19:12:00
 153,Credit Card Fraud,14-02-2024,Uttar Pradesh,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,39,Student,F,Y,23:20:00
 154,Online Scam,13-01-2024,Telangana,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,20,Unknown,M,Y,01:12:00
 155,Phishing,23-02-2024,Telangana,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,49,Homemaker,U,N,22:54:00
@@ -175,7 +159,6 @@
 158,Credit Card Fraud,27-06-2024,Delhi (NCT),Morning (6 AM - 12 PM),Morning,06:00:00,12:00:00,09:00:00,68,Service Holder,M,N,09:00:00
 159,Phishing,07-07-2024,Rajasthan,Afternoon (12 PM - 6 PM),Afternoon,12:00:00,18:00:00,15:00:00,54,Service Holder,M,Y,14:51:00
 160,Phishing,25-01-2024,Haryana,Morning (6 AM - 12 PM),Morning,06:00:00,12:00:00,09:00:00,24,Business,F,Y,10:00:00
-161,Malware Attack,15-08-2024,Telangana,Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,47,Business,U,Y,20:00:00
 161,Malware Attack,15-08-2024,Telangana,Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,47,Business,U,Y,20:00:00
 162,Identity Theft,24-11-2024,Punjab,Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,67,Homemaker,U,Y,19:15:00
 163,Online Scam,16-10-2024,Maharashtra,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,52,Unemployed,M,N,00:10:00
@@ -193,29 +176,22 @@
 175,Credit Card Fraud,26-02-2024,Rajasthan,Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,29,Unemployed,M,N,18:17:00
 176,Identity Theft,25-11-2024,Maharashtra,Afternoon (12 PM - 6 PM),Afternoon,12:00:00,18:00:00,15:00:00,44,Student,F,N,14:32:00
 177,Credit Card Fraud,09-04-2024,Haryana,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,39,Unknown,O,Y,23:13:00
-177,Credit Card Fraud,09-04-2024,Haryana,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,39,Unknown,O,Y,23:13:00
-177,Credit Card Fraud,09-04-2024,Haryana,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,39,Unknown,O,Y,23:13:00
 178,Phishing,10-02-2024,Punjab,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,53,Business,O,N,01:05:00
 179,Malware Attack,21-08-2024,Gujarat,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,30,Unemployed,F,N,23:00:00
 180,Phishing,21-04-2024,Maharashtra,Afternoon (12 PM - 6 PM),Afternoon,12:00:00,18:00:00,15:00:00,44,Unknown,U,Y,15:00:00
-181,Identity Theft,25-03-2024,Karnataka,Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,26,Business,F,Y,21:51:00
 181,Identity Theft,25-03-2024,Karnataka,Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,26,Business,F,Y,21:51:00
 182,Online Scam,15-11-2024,Gujarat,Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,22,Homemaker,F,Y,20:37:00
 183,Online Scam,17-10-2024,West Bengal,Afternoon (12 PM - 6 PM),Afternoon,12:00:00,18:00:00,15:00:00,39,Homemaker,O,Y,15:04:00
 184,Identity Theft,29-07-2024,West Bengal,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,44,Student,U,N,01:53:00
 185,Online Scam,31-12-2024,Maharashtra,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,44,Student,O,Y,01:00:00
 186,Online Scam,09-04-2024,Gujarat,Late Night (3 AM - 6 AM),Late Night,03:00:00,06:00:00,04:30:00,63,Student,F,Y,03:04:00
-186,Online Scam,09-04-2024,Gujarat,Late Night (3 AM - 6 AM),Late Night,03:00:00,06:00:00,04:30:00,63,Student,F,Y,03:04:00
-186,Online Scam,09-04-2024,Gujarat,Late Night (3 AM - 6 AM),Late Night,03:00:00,06:00:00,04:30:00,63,Student,F,Y,03:04:00
 187,Online Scam,15-09-2024,Tamil Nadu,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,57,Homemaker,F,Y,01:00:00
 188,Online Scam,08-09-2024,Uttar Pradesh,Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,41,Homemaker,U,N,18:13:00
 189,Phishing,20-10-2024,Delhi (NCT),Afternoon (12 PM - 6 PM),Afternoon,12:00:00,18:00:00,15:00:00,60,Homemaker,U,Y,16:48:00
 190,Malware Attack,31-10-2024,Uttar Pradesh,Afternoon (12 PM - 6 PM),Afternoon,12:00:00,18:00:00,15:00:00,31,Business,M,Y,15:00:00
-190,Malware Attack,31-10-2024,Uttar Pradesh,Afternoon (12 PM - 6 PM),Afternoon,12:00:00,18:00:00,15:00:00,31,Business,M,Y,15:00:00
 191,Malware Attack,12-10-2024,Uttar Pradesh,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,63,Unknown,M,Y,01:00:00
 192,Phishing,08-05-2024,Delhi (NCT),Afternoon (12 PM - 6 PM),Afternoon,12:00:00,18:00:00,15:00:00,53,Service Holder,F,Y,13:31:00
 193,Malware Attack,08-03-2024,Maharashtra,Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,18,Business,M,Y,21:00:00
-194,Phishing,31-10-2024,Delhi (NCT),Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,49,Service Holder,F,Y,02:08:00
 194,Phishing,31-10-2024,Delhi (NCT),Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,49,Service Holder,F,Y,02:08:00
 195,Online Scam,05-10-2024,Telangana,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,55,Student,M,N,00:30:00
 196,Credit Card Fraud,29-07-2024,West Bengal,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,50,Homemaker,F,N,00:30:00
@@ -230,14 +206,12 @@
 205,Identity Theft,12-02-2024,Madhya Pradesh,Morning (6 AM - 12 PM),Morning,06:00:00,12:00:00,09:00:00,46,Homemaker,F,N,06:00:00
 206,Identity Theft,16-11-2024,Tamil Nadu,Morning (6 AM - 12 PM),Morning,06:00:00,12:00:00,09:00:00,44,Service Holder,M,N,09:00:00
 207,Malware Attack,25-03-2024,Uttar Pradesh,Late Night (3 AM - 6 AM),Late Night,03:00:00,06:00:00,04:30:00,33,Homemaker,F,Y,04:00:00
-207,Malware Attack,25-03-2024,Uttar Pradesh,Late Night (3 AM - 6 AM),Late Night,03:00:00,06:00:00,04:30:00,33,Homemaker,F,Y,04:00:00
 208,Phishing,28-10-2024,Karnataka,Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,36,Unemployed,M,N,18:28:00
 209,Identity Theft,21-03-2024,Rajasthan,Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,44,Unemployed,M,N,20:51:00
 210,Malware Attack,26-01-2024,Rajasthan,Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,33,Service Holder,F,Y,19:00:00
 211,Online Scam,27-12-2024,Maharashtra,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,19,Unemployed,F,N,00:30:00
 212,Credit Card Fraud,25-01-2024,Maharashtra,Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,22,Service Holder,M,Y,21:52:00
 213,Identity Theft,18-03-2024,Gujarat,Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,62,Homemaker,M,N,20:00:00
-214,Online Scam,11-10-2024,Rajasthan,Afternoon (12 PM - 6 PM),Afternoon,12:00:00,18:00:00,15:00:00,30,Homemaker,U,Y,13:00:00
 214,Online Scam,11-10-2024,Rajasthan,Afternoon (12 PM - 6 PM),Afternoon,12:00:00,18:00:00,15:00:00,30,Homemaker,U,Y,13:00:00
 215,Credit Card Fraud,03-09-2024,Rajasthan,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,56,Homemaker,F,N,00:47:00
 216,Online Scam,27-01-2024,Punjab,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,61,Student,U,N,23:50:00
@@ -256,17 +230,14 @@
 229,Identity Theft,11-06-2024,West Bengal,Afternoon (12 PM - 6 PM),Afternoon,12:00:00,18:00:00,15:00:00,44,Business,U,N,16:51:00
 230,Online Scam,05-04-2024,Delhi (NCT),Morning (6 AM - 12 PM),Morning,06:00:00,12:00:00,09:00:00,28,Unemployed,M,Y,07:00:00
 231,Malware Attack,11-10-2024,Karnataka,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,29,Business,F,Y,23:29:00
-231,Malware Attack,11-10-2024,Karnataka,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,29,Business,F,Y,23:29:00
 232,Credit Card Fraud,29-12-2024,Haryana,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,32,Unknown,U,N,23:26:00
 233,Online Scam,06-07-2024,Telangana,Afternoon (12 PM - 6 PM),Afternoon,12:00:00,18:00:00,15:00:00,42,Homemaker,M,N,12:00:00
 234,Credit Card Fraud,15-11-2024,Delhi (NCT),Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,57,Homemaker,M,Y,00:30:00
 235,Credit Card Fraud,20-05-2024,Telangana,Afternoon (12 PM - 6 PM),Afternoon,12:00:00,18:00:00,15:00:00,54,Student,M,N,12:00:00
 236,Online Scam,11-10-2024,Tamil Nadu,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,21,Student,U,Y,22:17:00
-236,Online Scam,11-10-2024,Tamil Nadu,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,21,Student,U,Y,22:17:00
 237,Phishing,21-02-2024,Haryana,Afternoon (12 PM - 6 PM),Afternoon,12:00:00,18:00:00,15:00:00,44,Student,U,N,15:40:00
 238,Phishing,29-09-2024,Telangana,Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,69,Unknown,M,N,21:28:00
 239,Identity Theft,25-09-2024,Bihar,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,58,Unemployed,M,N,23:31:00
-240,Credit Card Fraud,15-08-2024,West Bengal,Late Night (3 AM - 6 AM),Late Night,03:00:00,06:00:00,04:30:00,34,Service Holder,U,Y,03:07:00
 240,Credit Card Fraud,15-08-2024,West Bengal,Late Night (3 AM - 6 AM),Late Night,03:00:00,06:00:00,04:30:00,34,Service Holder,U,Y,03:07:00
 241,Identity Theft,15-11-2024,Bihar,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,44,Service Holder,F,Y,02:17:00
 242,Online Scam,02-01-2024,West Bengal,Afternoon (12 PM - 6 PM),Afternoon,12:00:00,18:00:00,15:00:00,26,Service Holder,U,N,17:44:00
@@ -276,7 +247,6 @@
 246,Malware Attack,02-11-2024,Maharashtra,Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,31,Business,F,Y,18:05:00
 247,Malware Attack,11-03-2024,West Bengal,Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,47,Unemployed,M,N,20:11:00
 248,Identity Theft,26-10-2024,Gujarat,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,36,Unknown,F,N,00:52:00
-249,Phishing,15-08-2024,Uttar Pradesh,Afternoon (12 PM - 6 PM),Afternoon,12:00:00,18:00:00,15:00:00,19,Unknown,O,Y,16:00:00
 249,Phishing,15-08-2024,Uttar Pradesh,Afternoon (12 PM - 6 PM),Afternoon,12:00:00,18:00:00,15:00:00,19,Unknown,O,Y,16:00:00
 250,Credit Card Fraud,17-01-2024,Uttar Pradesh,Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,31,Homemaker,F,Y,20:00:00
 251,Malware Attack,16-01-2024,Rest,Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,21,Student,U,N,21:25:00
@@ -294,7 +264,6 @@
 263,Identity Theft,02-11-2024,Uttar Pradesh,Afternoon (12 PM - 6 PM),Afternoon,12:00:00,18:00:00,15:00:00,21,Business,M,Y,17:10:00
 264,Credit Card Fraud,02-03-2024,Gujarat,Afternoon (12 PM - 6 PM),Afternoon,12:00:00,18:00:00,15:00:00,27,Student,F,N,15:00:00
 265,Phishing,11-10-2024,Telangana,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,23,Student,M,Y,22:04:00
-265,Phishing,11-10-2024,Telangana,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,23,Student,M,Y,22:04:00
 266,Identity Theft,11-05-2024,Haryana,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,56,Unemployed,F,N,00:30:00
 267,Identity Theft,26-03-2024,Telangana,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,37,Unknown,F,N,01:51:00
 268,Malware Attack,24-11-2024,Tamil Nadu,Afternoon (12 PM - 6 PM),Afternoon,12:00:00,18:00:00,15:00:00,41,Student,F,Y,14:22:00
@@ -310,7 +279,6 @@
 278,Credit Card Fraud,13-09-2024,Punjab,Afternoon (12 PM - 6 PM),Afternoon,12:00:00,18:00:00,15:00:00,61,Unknown,U,N,13:19:00
 279,Phishing,27-09-2024,Tamil Nadu,Late Night (3 AM - 6 AM),Late Night,03:00:00,06:00:00,04:30:00,61,Unemployed,O,N,04:05:00
 280,Phishing,07-02-2024,Karnataka,Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,56,Service Holder,M,N,20:00:00
-281,Malware Attack,15-08-2024,Jharkhand,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,68,Business,M,Y,00:03:00
 281,Malware Attack,15-08-2024,Jharkhand,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,68,Business,M,Y,00:03:00
 282,Credit Card Fraud,07-11-2024,Uttar Pradesh,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,68,Business,O,Y,00:30:00
 283,Credit Card Fraud,27-12-2024,Maharashtra,Afternoon (12 PM - 6 PM),Afternoon,12:00:00,18:00:00,15:00:00,43,Student,O,N,15:00:00
@@ -340,24 +308,19 @@
 307,Phishing,07-09-2024,Odisha,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,63,Unemployed,O,Y,02:26:00
 308,Credit Card Fraud,14-01-2024,Bihar,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,46,Student,M,Y,01:00:00
 309,Malware Attack,15-08-2024,Bihar,Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,40,Service Holder,U,Y,19:49:00
-309,Malware Attack,15-08-2024,Bihar,Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,40,Service Holder,U,Y,19:49:00
 310,Identity Theft,19-06-2024,Telangana,Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,65,Unemployed,O,N,20:00:00
 311,Identity Theft,20-09-2024,Rajasthan,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,54,Homemaker,M,N,02:30:00
-312,Malware Attack,11-10-2024,Maharashtra,Afternoon (12 PM - 6 PM),Afternoon,12:00:00,18:00:00,15:00:00,49,Homemaker,M,Y,15:00:00
 312,Malware Attack,11-10-2024,Maharashtra,Afternoon (12 PM - 6 PM),Afternoon,12:00:00,18:00:00,15:00:00,49,Homemaker,M,Y,15:00:00
 313,Online Scam,24-12-2024,Maharashtra,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,51,Student,M,Y,00:30:00
 314,Identity Theft,17-07-2024,Assam,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,59,Service Holder,U,Y,00:11:00
 315,Malware Attack,26-12-2024,Jharkhand,Morning (6 AM - 12 PM),Morning,06:00:00,12:00:00,09:00:00,56,Student,M,Y,09:00:00
 316,Credit Card Fraud,12-12-2024,Delhi (NCT),Afternoon (12 PM - 6 PM),Afternoon,12:00:00,18:00:00,15:00:00,22,Service Holder,F,N,13:59:00
 317,Identity Theft,14-04-2024,Karnataka,Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,41,Unknown,F,Y,19:42:00
-317,Identity Theft,14-04-2024,Karnataka,Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,41,Unknown,F,Y,19:42:00
 318,Phishing,17-04-2024,Telangana,Afternoon (12 PM - 6 PM),Afternoon,12:00:00,18:00:00,15:00:00,32,Student,M,Y,17:53:00
-319,Credit Card Fraud,11-10-2024,West Bengal,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,20,Homemaker,U,Y,00:18:00
 319,Credit Card Fraud,11-10-2024,West Bengal,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,20,Homemaker,U,Y,00:18:00
 320,Identity Theft,10-06-2024,Kerala,Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,58,Service Holder,O,N,18:31:00
 321,Credit Card Fraud,05-08-2024,Tamil Nadu,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,45,Student,M,N,00:30:00
 322,Phishing,03-11-2024,Gujarat,Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,23,Business,F,Y,18:39:00
-323,Malware Attack,15-08-2024,Maharashtra,Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,21,Service Holder,M,Y,20:00:00
 323,Malware Attack,15-08-2024,Maharashtra,Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,21,Service Holder,M,Y,20:00:00
 324,Identity Theft,06-03-2024,Tamil Nadu,Afternoon (12 PM - 6 PM),Afternoon,12:00:00,18:00:00,15:00:00,68,Business,M,Y,15:00:00
 325,Credit Card Fraud,12-08-2024,West Bengal,Afternoon (12 PM - 6 PM),Afternoon,12:00:00,18:00:00,15:00:00,23,Student,U,N,15:24:00
@@ -366,17 +329,13 @@
 328,Identity Theft,18-01-2024,Odisha,Afternoon (12 PM - 6 PM),Afternoon,12:00:00,18:00:00,15:00:00,39,Unemployed,F,N,15:58:00
 329,Phishing,07-07-2024,West Bengal,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,44,Homemaker,F,Y,01:40:00
 330,Online Scam,14-04-2024,Maharashtra,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,67,Service Holder,U,Y,01:00:00
-330,Online Scam,14-04-2024,Maharashtra,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,67,Service Holder,U,Y,01:00:00
 331,Online Scam,17-01-2024,Tamil Nadu,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,44,Service Holder,U,Y,00:30:00
 332,Online Scam,26-01-2024,Karnataka,Afternoon (12 PM - 6 PM),Afternoon,12:00:00,18:00:00,15:00:00,49,Student,M,Y,16:00:00
 333,Identity Theft,12-06-2024,Madhya Pradesh,Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,63,Homemaker,O,N,21:00:00
 334,Malware Attack,23-08-2024,Rajasthan,Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,44,Homemaker,F,N,20:00:00
 335,Phishing,09-05-2024,Gujarat,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,59,Service Holder,M,N,02:54:00
 336,Phishing,09-04-2024,Uttar Pradesh,Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,47,Student,U,Y,21:58:00
-336,Phishing,09-04-2024,Uttar Pradesh,Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,47,Student,U,Y,21:58:00
-336,Phishing,09-04-2024,Uttar Pradesh,Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,47,Student,U,Y,21:58:00
 337,Phishing,03-01-2024,Delhi (NCT),Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,59,Unemployed,O,N,02:20:00
-338,Credit Card Fraud,14-04-2024,Uttar Pradesh,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,22,Student,M,Y,22:00:00
 338,Credit Card Fraud,14-04-2024,Uttar Pradesh,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,22,Student,M,Y,22:00:00
 339,Online Scam,08-02-2024,Uttar Pradesh,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,29,Unknown,U,N,22:03:00
 340,Credit Card Fraud,25-12-2024,Kerala,Afternoon (12 PM - 6 PM),Afternoon,12:00:00,18:00:00,15:00:00,68,Student,O,Y,14:00:00
@@ -387,7 +346,6 @@
 345,Online Scam,26-12-2024,Madhya Pradesh,Afternoon (12 PM - 6 PM),Afternoon,12:00:00,18:00:00,15:00:00,32,Unemployed,O,Y,15:00:00
 346,Malware Attack,17-04-2024,Gujarat,Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,42,Unknown,F,Y,20:00:00
 347,Phishing,11-10-2024,Bihar,Afternoon (12 PM - 6 PM),Afternoon,12:00:00,18:00:00,15:00:00,30,Service Holder,F,Y,13:33:00
-347,Phishing,11-10-2024,Bihar,Afternoon (12 PM - 6 PM),Afternoon,12:00:00,18:00:00,15:00:00,30,Service Holder,F,Y,13:33:00
 348,Phishing,12-02-2024,Maharashtra,Afternoon (12 PM - 6 PM),Afternoon,12:00:00,18:00:00,15:00:00,25,Student,F,N,15:52:00
 349,Credit Card Fraud,25-10-2024,Maharashtra,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,41,Unemployed,M,N,00:30:00
 350,Phishing,27-02-2024,Rajasthan,Afternoon (12 PM - 6 PM),Afternoon,12:00:00,18:00:00,15:00:00,28,Homemaker,M,N,12:00:00
@@ -395,15 +353,12 @@
 352,Online Scam,23-01-2024,Maharashtra,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,62,Unknown,U,N,00:30:00
 353,Online Scam,15-06-2024,Bihar,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,54,Service Holder,F,N,00:41:00
 354,Online Scam,09-04-2024,West Bengal,Afternoon (12 PM - 6 PM),Afternoon,12:00:00,18:00:00,15:00:00,18,Service Holder,O,Y,15:00:00
-354,Online Scam,09-04-2024,West Bengal,Afternoon (12 PM - 6 PM),Afternoon,12:00:00,18:00:00,15:00:00,18,Service Holder,O,Y,15:00:00
-354,Online Scam,09-04-2024,West Bengal,Afternoon (12 PM - 6 PM),Afternoon,12:00:00,18:00:00,15:00:00,18,Service Holder,O,Y,15:00:00
 355,Online Scam,15-01-2024,Madhya Pradesh,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,26,Unemployed,F,Y,02:00:00
 356,Phishing,16-09-2024,Karnataka,Afternoon (12 PM - 6 PM),Afternoon,12:00:00,18:00:00,15:00:00,49,Student,M,Y,12:05:00
 357,Malware Attack,25-09-2024,Bihar,Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,62,Homemaker,O,N,18:25:00
 358,Malware Attack,19-08-2024,West Bengal,Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,36,Unknown,M,Y,18:49:00
 359,Malware Attack,17-07-2024,Delhi (NCT),Afternoon (12 PM - 6 PM),Afternoon,12:00:00,18:00:00,15:00:00,59,Homemaker,M,Y,15:00:00
 360,Credit Card Fraud,23-04-2024,Delhi (NCT),Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,46,Unemployed,M,N,23:13:00
-361,Identity Theft,14-04-2024,Karnataka,Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,48,Homemaker,F,Y,18:02:00
 361,Identity Theft,14-04-2024,Karnataka,Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,48,Homemaker,F,Y,18:02:00
 362,Phishing,02-10-2024,Gujarat,Afternoon (12 PM - 6 PM),Afternoon,12:00:00,18:00:00,15:00:00,52,Student,F,Y,15:00:00
 363,Phishing,01-01-2024,West Bengal,Afternoon (12 PM - 6 PM),Afternoon,12:00:00,18:00:00,15:00:00,32,Unknown,M,Y,15:00:00
@@ -414,7 +369,6 @@
 368,Online Scam,04-08-2024,Delhi (NCT),Afternoon (12 PM - 6 PM),Afternoon,12:00:00,18:00:00,15:00:00,70,Homemaker,M,N,12:52:00
 369,Phishing,14-02-2024,Uttar Pradesh,Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,33,Business,M,Y,18:50:00
 370,Online Scam,27-01-2024,Tamil Nadu,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,64,Unemployed,F,N,01:27:00
-371,Online Scam,31-10-2024,Delhi (NCT),Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,54,Unemployed,U,Y,21:58:00
 371,Online Scam,31-10-2024,Delhi (NCT),Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,54,Unemployed,U,Y,21:58:00
 372,Malware Attack,17-12-2024,Telangana,Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,20,Student,M,N,20:00:00
 373,Identity Theft,05-04-2024,Maharashtra,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,25,Service Holder,F,Y,00:30:00
@@ -437,7 +391,6 @@
 390,Phishing,15-09-2024,Gujarat,Afternoon (12 PM - 6 PM),Afternoon,12:00:00,18:00:00,15:00:00,51,Service Holder,O,Y,14:07:00
 391,Credit Card Fraud,12-10-2024,Rajasthan,Afternoon (12 PM - 6 PM),Afternoon,12:00:00,18:00:00,15:00:00,25,Business,M,Y,15:15:00
 392,Online Scam,15-08-2024,Jharkhand,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,63,Unemployed,M,Y,23:04:00
-392,Online Scam,15-08-2024,Jharkhand,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,63,Unemployed,M,Y,23:04:00
 393,Malware Attack,21-11-2024,Telangana,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,18,Business,U,N,22:30:00
 394,Online Scam,14-08-2024,Madhya Pradesh,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,37,Service Holder,M,N,22:30:00
 395,Phishing,13-01-2024,Uttar Pradesh,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,64,Unemployed,F,Y,02:00:00
@@ -455,16 +408,13 @@
 407,Malware Attack,06-04-2024,Rest,Morning (6 AM - 12 PM),Morning,06:00:00,12:00:00,09:00:00,61,Student,U,N,09:00:00
 408,Identity Theft,23-09-2024,Rajasthan,Afternoon (12 PM - 6 PM),Afternoon,12:00:00,18:00:00,15:00:00,35,Homemaker,O,N,13:55:00
 409,Identity Theft,25-03-2024,Odisha,Afternoon (12 PM - 6 PM),Afternoon,12:00:00,18:00:00,15:00:00,68,Business,U,Y,12:00:00
-409,Identity Theft,25-03-2024,Odisha,Afternoon (12 PM - 6 PM),Afternoon,12:00:00,18:00:00,15:00:00,68,Business,U,Y,12:00:00
 410,Identity Theft,02-11-2024,Kerala,Morning (6 AM - 12 PM),Morning,06:00:00,12:00:00,09:00:00,68,Homemaker,M,Y,11:33:00
 411,Credit Card Fraud,24-12-2024,Haryana,Late Night (3 AM - 6 AM),Late Night,03:00:00,06:00:00,04:30:00,56,Student,F,Y,04:30:00
-412,Credit Card Fraud,15-08-2024,Madhya Pradesh,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,54,Unemployed,M,Y,22:58:00
 412,Credit Card Fraud,15-08-2024,Madhya Pradesh,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,54,Unemployed,M,Y,22:58:00
 413,Malware Attack,05-12-2024,Uttar Pradesh,Afternoon (12 PM - 6 PM),Afternoon,12:00:00,18:00:00,15:00:00,62,Student,F,N,15:00:00
 414,Credit Card Fraud,13-01-2024,Uttar Pradesh,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,33,Service Holder,F,Y,00:30:00
 415,Identity Theft,17-01-2024,West Bengal,Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,36,Student,F,Y,20:00:00
 416,Credit Card Fraud,17-01-2024,Delhi (NCT),Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,55,Business,F,Y,20:22:00
-417,Credit Card Fraud,25-03-2024,Bihar,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,38,Unemployed,O,Y,00:03:00
 417,Credit Card Fraud,25-03-2024,Bihar,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,38,Unemployed,O,Y,00:03:00
 418,Phishing,05-11-2024,Telangana,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,18,Service Holder,F,N,01:35:00
 419,Phishing,23-06-2024,Maharashtra,Morning (6 AM - 12 PM),Morning,06:00:00,12:00:00,09:00:00,52,Business,F,N,08:54:00
@@ -501,17 +451,13 @@
 450,Credit Card Fraud,24-03-2024,Delhi (NCT),Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,38,Service Holder,F,Y,23:41:00
 451,Phishing,25-12-2024,Tamil Nadu,Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,44,Unemployed,M,Y,21:55:00
 452,Online Scam,14-04-2024,Assam,Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,39,Business,F,Y,20:58:00
-452,Online Scam,14-04-2024,Assam,Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,39,Business,F,Y,20:58:00
 453,Identity Theft,26-02-2024,Maharashtra,Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,44,Unemployed,O,N,20:26:00
 454,Phishing,11-10-2024,Rest,Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,40,Unemployed,F,Y,18:10:00
-454,Phishing,11-10-2024,Rest,Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,40,Unemployed,F,Y,18:10:00
 455,Malware Attack,07-02-2024,Gujarat,Late Night (3 AM - 6 AM),Late Night,03:00:00,06:00:00,04:30:00,48,Business,M,N,04:30:00
-456,Malware Attack,14-04-2024,Uttar Pradesh,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,61,Student,F,Y,01:00:00
 456,Malware Attack,14-04-2024,Uttar Pradesh,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,61,Student,F,Y,01:00:00
 457,Online Scam,15-01-2024,Maharashtra,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,67,Unemployed,F,Y,23:55:00
 458,Phishing,29-02-2024,Maharashtra,Afternoon (12 PM - 6 PM),Afternoon,12:00:00,18:00:00,15:00:00,54,Service Holder,O,N,14:00:00
 459,Credit Card Fraud,20-10-2024,Tamil Nadu,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,20,Student,M,Y,00:00:00
-460,Identity Theft,14-04-2024,Uttar Pradesh,Afternoon (12 PM - 6 PM),Afternoon,12:00:00,18:00:00,15:00:00,53,Homemaker,F,Y,15:00:00
 460,Identity Theft,14-04-2024,Uttar Pradesh,Afternoon (12 PM - 6 PM),Afternoon,12:00:00,18:00:00,15:00:00,53,Homemaker,F,Y,15:00:00
 461,Online Scam,24-06-2024,Delhi (NCT),Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,37,Student,F,N,19:07:00
 462,Credit Card Fraud,19-02-2024,Maharashtra,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,60,Student,U,Y,23:37:00
@@ -541,31 +487,23 @@
 486,Phishing,09-06-2024,Tamil Nadu,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,53,Service Holder,F,N,22:18:00
 487,Online Scam,28-07-2024,Uttar Pradesh,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,69,Business,M,N,22:00:00
 488,Phishing,09-04-2024,Karnataka,Morning (6 AM - 12 PM),Morning,06:00:00,12:00:00,09:00:00,66,Unemployed,M,Y,06:00:00
-488,Phishing,09-04-2024,Karnataka,Morning (6 AM - 12 PM),Morning,06:00:00,12:00:00,09:00:00,66,Unemployed,M,Y,06:00:00
-488,Phishing,09-04-2024,Karnataka,Morning (6 AM - 12 PM),Morning,06:00:00,12:00:00,09:00:00,66,Unemployed,M,Y,06:00:00
 489,Malware Attack,02-11-2024,Uttar Pradesh,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,57,Business,M,Y,22:30:00
 490,Online Scam,26-03-2024,Karnataka,Afternoon (12 PM - 6 PM),Afternoon,12:00:00,18:00:00,15:00:00,41,Homemaker,O,N,12:00:00
-491,Phishing,31-10-2024,Maharashtra,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,43,Homemaker,M,Y,23:59:00
 491,Phishing,31-10-2024,Maharashtra,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,43,Homemaker,M,Y,23:59:00
 492,Malware Attack,13-04-2024,Delhi (NCT),Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,59,Business,M,Y,18:59:00
 493,Identity Theft,28-05-2024,Karnataka,Afternoon (12 PM - 6 PM),Afternoon,12:00:00,18:00:00,15:00:00,44,Service Holder,F,N,14:00:00
 494,Malware Attack,29-03-2024,Telangana,Afternoon (12 PM - 6 PM),Afternoon,12:00:00,18:00:00,15:00:00,43,Business,U,Y,15:00:00
 495,Identity Theft,24-12-2024,Tamil Nadu,Morning (6 AM - 12 PM),Morning,06:00:00,12:00:00,09:00:00,33,Business,F,Y,07:04:00
 496,Online Scam,15-08-2024,Maharashtra,Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,56,Service Holder,F,Y,20:00:00
-496,Online Scam,15-08-2024,Maharashtra,Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,56,Service Holder,F,Y,20:00:00
 497,Credit Card Fraud,29-03-2024,Haryana,Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,63,Business,F,Y,19:00:00
 498,Credit Card Fraud,28-07-2024,Maharashtra,Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,54,Unknown,F,N,21:15:00
 499,Online Scam,25-11-2024,Haryana,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,39,Unknown,F,N,22:13:00
 500,Identity Theft,03-02-2024,Madhya Pradesh,Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,45,Service Holder,U,N,20:00:00
 501,Identity Theft,31-10-2024,Karnataka,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,36,Business,F,Y,02:57:00
-501,Identity Theft,31-10-2024,Karnataka,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,36,Business,F,Y,02:57:00
 502,Online Scam,01-01-2024,Gujarat,Afternoon (12 PM - 6 PM),Afternoon,12:00:00,18:00:00,15:00:00,60,Student,M,Y,15:00:00
 503,Credit Card Fraud,26-08-2024,Karnataka,Afternoon (12 PM - 6 PM),Afternoon,12:00:00,18:00:00,15:00:00,63,Service Holder,F,Y,12:14:00
 504,Identity Theft,09-04-2024,Uttar Pradesh,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,44,Student,M,Y,00:30:00
-504,Identity Theft,09-04-2024,Uttar Pradesh,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,44,Student,M,Y,00:30:00
-504,Identity Theft,09-04-2024,Uttar Pradesh,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,44,Student,M,Y,00:30:00
 505,Online Scam,13-04-2024,Maharashtra,Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,57,Business,M,Y,21:27:00
-506,Malware Attack,11-10-2024,Maharashtra,Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,48,Homemaker,M,Y,20:00:00
 506,Malware Attack,11-10-2024,Maharashtra,Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,48,Homemaker,M,Y,20:00:00
 507,Credit Card Fraud,08-03-2024,Telangana,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,25,Service Holder,M,Y,01:25:00
 508,Phishing,03-07-2024,Gujarat,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,44,Service Holder,F,N,00:09:00
@@ -576,7 +514,6 @@
 513,Identity Theft,01-02-2024,Gujarat,Afternoon (12 PM - 6 PM),Afternoon,12:00:00,18:00:00,15:00:00,25,Student,O,N,16:27:00
 514,Phishing,31-03-2024,Gujarat,Morning (6 AM - 12 PM),Morning,06:00:00,12:00:00,09:00:00,47,Unemployed,F,Y,09:40:00
 515,Identity Theft,11-04-2024,West Bengal,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,35,Service Holder,F,Y,00:30:00
-516,Identity Theft,31-10-2024,Tamil Nadu,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,57,Service Holder,M,Y,02:39:00
 516,Identity Theft,31-10-2024,Tamil Nadu,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,57,Service Holder,M,Y,02:39:00
 517,Phishing,15-09-2024,Tamil Nadu,Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,48,Service Holder,M,Y,21:02:00
 518,Online Scam,05-04-2024,Madhya Pradesh,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,55,Business,U,Y,23:22:00
@@ -607,7 +544,6 @@
 543,Malware Attack,24-03-2024,Karnataka,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,49,Unknown,O,Y,22:02:00
 544,Malware Attack,21-03-2024,Odisha,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,38,Homemaker,O,N,22:30:00
 545,Phishing,31-10-2024,Madhya Pradesh,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,32,Unemployed,O,Y,00:09:00
-545,Phishing,31-10-2024,Madhya Pradesh,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,32,Unemployed,O,Y,00:09:00
 546,Malware Attack,24-01-2024,Tamil Nadu,Afternoon (12 PM - 6 PM),Afternoon,12:00:00,18:00:00,15:00:00,51,Homemaker,U,N,15:00:00
 547,Malware Attack,19-02-2024,Assam,Morning (6 AM - 12 PM),Morning,06:00:00,12:00:00,09:00:00,56,Homemaker,M,Y,07:00:00
 548,Malware Attack,02-02-2024,Delhi (NCT),Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,67,Service Holder,U,N,00:30:00
@@ -615,8 +551,6 @@
 550,Identity Theft,15-01-2024,Gujarat,Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,50,Unemployed,U,Y,18:57:00
 551,Identity Theft,11-06-2024,Rajasthan,Afternoon (12 PM - 6 PM),Afternoon,12:00:00,18:00:00,15:00:00,25,Unemployed,M,N,15:00:00
 552,Identity Theft,11-10-2024,Uttar Pradesh,Afternoon (12 PM - 6 PM),Afternoon,12:00:00,18:00:00,15:00:00,54,Unknown,O,Y,17:17:00
-552,Identity Theft,11-10-2024,Uttar Pradesh,Afternoon (12 PM - 6 PM),Afternoon,12:00:00,18:00:00,15:00:00,54,Unknown,O,Y,17:17:00
-553,Phishing,25-03-2024,Maharashtra,Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,23,Homemaker,U,Y,19:00:00
 553,Phishing,25-03-2024,Maharashtra,Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,23,Homemaker,U,Y,19:00:00
 554,Identity Theft,13-01-2024,Uttar Pradesh,Late Night (3 AM - 6 AM),Late Night,03:00:00,06:00:00,04:30:00,69,Homemaker,M,Y,04:30:00
 555,Credit Card Fraud,02-10-2024,Uttar Pradesh,Morning (6 AM - 12 PM),Morning,06:00:00,12:00:00,09:00:00,20,Service Holder,F,Y,10:42:00
@@ -626,7 +560,6 @@
 559,Phishing,16-09-2024,Bihar,Afternoon (12 PM - 6 PM),Afternoon,12:00:00,18:00:00,15:00:00,43,Unknown,F,Y,15:00:00
 560,Online Scam,16-04-2024,Delhi (NCT),Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,28,Unknown,M,N,19:19:00
 561,Malware Attack,21-04-2024,Maharashtra,Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,62,Unknown,M,Y,19:00:00
-562,Online Scam,31-10-2024,Gujarat,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,44,Student,U,Y,00:30:00
 562,Online Scam,31-10-2024,Gujarat,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,44,Student,U,Y,00:30:00
 563,Phishing,07-09-2024,Bihar,Afternoon (12 PM - 6 PM),Afternoon,12:00:00,18:00:00,15:00:00,27,Unemployed,M,Y,14:54:00
 564,Malware Attack,28-04-2024,West Bengal,Morning (6 AM - 12 PM),Morning,06:00:00,12:00:00,09:00:00,49,Student,M,N,08:48:00
@@ -654,16 +587,10 @@
 586,Identity Theft,29-12-2024,Assam,Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,44,Homemaker,M,N,20:15:00
 587,Identity Theft,19-02-2024,Madhya Pradesh,Afternoon (12 PM - 6 PM),Afternoon,12:00:00,18:00:00,15:00:00,27,Student,F,Y,17:01:00
 588,Identity Theft,31-10-2024,Rajasthan,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,23,Student,O,Y,02:22:00
-588,Identity Theft,31-10-2024,Rajasthan,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,23,Student,O,Y,02:22:00
 589,Phishing,27-04-2024,Odisha,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,62,Business,U,N,23:27:00
 590,Malware Attack,09-04-2024,Bihar,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,36,Business,M,Y,23:52:00
-590,Malware Attack,09-04-2024,Bihar,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,36,Business,M,Y,23:52:00
-590,Malware Attack,09-04-2024,Bihar,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,36,Business,M,Y,23:52:00
-591,Credit Card Fraud,25-03-2024,West Bengal,Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,70,Student,M,Y,19:31:00
 591,Credit Card Fraud,25-03-2024,West Bengal,Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,70,Student,M,Y,19:31:00
 592,Phishing,10-03-2024,Uttar Pradesh,Morning (6 AM - 12 PM),Morning,06:00:00,12:00:00,09:00:00,21,Unemployed,M,N,09:00:00
-593,Malware Attack,09-04-2024,Gujarat,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,30,Service Holder,U,Y,00:33:00
-593,Malware Attack,09-04-2024,Gujarat,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,30,Service Holder,U,Y,00:33:00
 593,Malware Attack,09-04-2024,Gujarat,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,30,Service Holder,U,Y,00:33:00
 594,Identity Theft,29-03-2024,Maharashtra,Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,25,Student,F,Y,20:00:00
 595,Malware Attack,08-03-2024,Tamil Nadu,Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,64,Unemployed,F,Y,20:23:00
@@ -686,7 +613,6 @@
 612,Online Scam,21-08-2024,Rajasthan,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,60,Service Holder,F,N,23:40:00
 613,Online Scam,07-11-2024,Maharashtra,Afternoon (12 PM - 6 PM),Afternoon,12:00:00,18:00:00,15:00:00,28,Unemployed,M,Y,13:39:00
 614,Phishing,25-03-2024,Maharashtra,Afternoon (12 PM - 6 PM),Afternoon,12:00:00,18:00:00,15:00:00,39,Service Holder,M,Y,12:49:00
-614,Phishing,25-03-2024,Maharashtra,Afternoon (12 PM - 6 PM),Afternoon,12:00:00,18:00:00,15:00:00,39,Service Holder,M,Y,12:49:00
 615,Credit Card Fraud,17-11-2024,Jharkhand,Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,22,Unemployed,M,N,18:55:00
 616,Online Scam,31-03-2024,West Bengal,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,61,Business,M,Y,23:22:00
 617,Credit Card Fraud,28-10-2024,Rajasthan,Late Night (3 AM - 6 AM),Late Night,03:00:00,06:00:00,04:30:00,39,Unknown,O,N,04:44:00
@@ -704,18 +630,13 @@
 629,Online Scam,06-11-2024,Tamil Nadu,Morning (6 AM - 12 PM),Morning,06:00:00,12:00:00,09:00:00,63,Business,O,N,09:00:00
 630,Credit Card Fraud,26-12-2024,Rajasthan,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,35,Unemployed,U,Y,00:57:00
 631,Credit Card Fraud,09-04-2024,Jharkhand,Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,35,Business,O,Y,20:00:00
-631,Credit Card Fraud,09-04-2024,Jharkhand,Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,35,Business,O,Y,20:00:00
-631,Credit Card Fraud,09-04-2024,Jharkhand,Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,35,Business,O,Y,20:00:00
 632,Online Scam,17-06-2024,Punjab,Afternoon (12 PM - 6 PM),Afternoon,12:00:00,18:00:00,15:00:00,20,Unemployed,M,Y,15:58:00
 633,Identity Theft,20-06-2024,Uttar Pradesh,Morning (6 AM - 12 PM),Morning,06:00:00,12:00:00,09:00:00,42,Homemaker,M,N,07:00:00
 634,Online Scam,21-04-2024,Uttar Pradesh,Late Night (3 AM - 6 AM),Late Night,03:00:00,06:00:00,04:30:00,22,Unknown,F,Y,05:01:00
 635,Credit Card Fraud,25-03-2024,West Bengal,Afternoon (12 PM - 6 PM),Afternoon,12:00:00,18:00:00,15:00:00,66,Unemployed,F,Y,15:00:00
-635,Credit Card Fraud,25-03-2024,West Bengal,Afternoon (12 PM - 6 PM),Afternoon,12:00:00,18:00:00,15:00:00,66,Unemployed,F,Y,15:00:00
 636,Malware Attack,07-11-2024,Maharashtra,Afternoon (12 PM - 6 PM),Afternoon,12:00:00,18:00:00,15:00:00,29,Unemployed,F,Y,15:00:00
 637,Malware Attack,29-03-2024,Odisha,Late Night (3 AM - 6 AM),Late Night,03:00:00,06:00:00,04:30:00,20,Service Holder,M,Y,04:30:00
 638,Online Scam,17-11-2024,Maharashtra,Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,44,Unemployed,F,N,18:06:00
-639,Credit Card Fraud,09-04-2024,Maharashtra,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,23,Unemployed,M,Y,00:04:00
-639,Credit Card Fraud,09-04-2024,Maharashtra,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,23,Unemployed,M,Y,00:04:00
 639,Credit Card Fraud,09-04-2024,Maharashtra,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,23,Unemployed,M,Y,00:04:00
 640,Identity Theft,26-02-2024,Maharashtra,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,55,Unemployed,M,N,22:03:00
 641,Malware Attack,15-11-2024,Gujarat,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,65,Unemployed,F,Y,00:00:00
@@ -724,10 +645,8 @@
 644,Credit Card Fraud,13-07-2024,Gujarat,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,29,Business,F,N,22:22:00
 645,Credit Card Fraud,26-01-2024,Jharkhand,Afternoon (12 PM - 6 PM),Afternoon,12:00:00,18:00:00,15:00:00,56,Service Holder,M,Y,14:00:00
 646,Identity Theft,31-10-2024,Tamil Nadu,Afternoon (12 PM - 6 PM),Afternoon,12:00:00,18:00:00,15:00:00,36,Service Holder,F,Y,15:43:00
-646,Identity Theft,31-10-2024,Tamil Nadu,Afternoon (12 PM - 6 PM),Afternoon,12:00:00,18:00:00,15:00:00,36,Service Holder,F,Y,15:43:00
 647,Phishing,24-11-2024,Bihar,Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,26,Homemaker,U,Y,21:51:00
 648,Online Scam,13-03-2024,Uttar Pradesh,Morning (6 AM - 12 PM),Morning,06:00:00,12:00:00,09:00:00,55,Unknown,F,N,10:00:00
-649,Online Scam,15-08-2024,Uttar Pradesh,Morning (6 AM - 12 PM),Morning,06:00:00,12:00:00,09:00:00,45,Student,O,Y,07:00:00
 649,Online Scam,15-08-2024,Uttar Pradesh,Morning (6 AM - 12 PM),Morning,06:00:00,12:00:00,09:00:00,45,Student,O,Y,07:00:00
 650,Credit Card Fraud,05-12-2024,West Bengal,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,21,Homemaker,F,N,00:30:00
 651,Identity Theft,31-03-2024,West Bengal,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,63,Unknown,F,Y,00:27:00
@@ -746,15 +665,12 @@
 664,Malware Attack,10-10-2024,Gujarat,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,59,Business,M,Y,23:00:00
 665,Phishing,10-12-2024,Odisha,Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,27,Business,M,N,21:49:00
 666,Identity Theft,09-04-2024,Delhi (NCT),Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,68,Homemaker,M,Y,21:00:00
-666,Identity Theft,09-04-2024,Delhi (NCT),Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,68,Homemaker,M,Y,21:00:00
-666,Identity Theft,09-04-2024,Delhi (NCT),Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,68,Homemaker,M,Y,21:00:00
 667,Credit Card Fraud,03-01-2024,Delhi (NCT),Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,40,Unemployed,M,N,00:30:00
 668,Phishing,06-03-2024,Punjab,Morning (6 AM - 12 PM),Morning,06:00:00,12:00:00,09:00:00,44,Unemployed,F,Y,11:39:00
 669,Online Scam,09-02-2024,Haryana,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,48,Homemaker,U,N,00:32:00
 670,Credit Card Fraud,10-10-2024,Madhya Pradesh,Afternoon (12 PM - 6 PM),Afternoon,12:00:00,18:00:00,15:00:00,44,Student,U,Y,13:52:00
 671,Credit Card Fraud,06-02-2024,Bihar,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,46,Homemaker,F,N,01:33:00
 672,Online Scam,25-01-2024,Karnataka,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,68,Homemaker,M,Y,01:28:00
-673,Online Scam,14-04-2024,Assam,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,56,Business,M,Y,22:05:00
 673,Online Scam,14-04-2024,Assam,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,56,Business,M,Y,22:05:00
 674,Malware Attack,28-02-2024,Delhi (NCT),Afternoon (12 PM - 6 PM),Afternoon,12:00:00,18:00:00,15:00:00,50,Business,U,N,15:00:00
 675,Phishing,12-04-2024,West Bengal,Afternoon (12 PM - 6 PM),Afternoon,12:00:00,18:00:00,15:00:00,52,Homemaker,F,N,15:00:00
@@ -768,14 +684,12 @@
 683,Credit Card Fraud,17-01-2024,Tamil Nadu,Afternoon (12 PM - 6 PM),Afternoon,12:00:00,18:00:00,15:00:00,43,Homemaker,M,Y,15:00:00
 684,Identity Theft,17-02-2024,Telangana,Afternoon (12 PM - 6 PM),Afternoon,12:00:00,18:00:00,15:00:00,66,Service Holder,O,N,16:43:00
 685,Identity Theft,25-03-2024,Rajasthan,Afternoon (12 PM - 6 PM),Afternoon,12:00:00,18:00:00,15:00:00,44,Service Holder,O,Y,15:00:00
-685,Identity Theft,25-03-2024,Rajasthan,Afternoon (12 PM - 6 PM),Afternoon,12:00:00,18:00:00,15:00:00,44,Service Holder,O,Y,15:00:00
 686,Online Scam,04-08-2024,Bihar,Afternoon (12 PM - 6 PM),Afternoon,12:00:00,18:00:00,15:00:00,43,Student,M,N,15:05:00
 687,Online Scam,08-03-2024,Uttar Pradesh,Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,34,Homemaker,F,Y,18:38:00
 688,Credit Card Fraud,08-01-2024,Bihar,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,64,Business,O,N,22:22:00
 689,Identity Theft,17-04-2024,Bihar,Afternoon (12 PM - 6 PM),Afternoon,12:00:00,18:00:00,15:00:00,44,Business,U,Y,17:05:00
 690,Phishing,24-02-2024,Tamil Nadu,Afternoon (12 PM - 6 PM),Afternoon,12:00:00,18:00:00,15:00:00,44,Student,M,Y,16:59:00
 691,Online Scam,24-06-2024,Jharkhand,Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,32,Homemaker,M,N,19:41:00
-692,Credit Card Fraud,14-04-2024,Delhi (NCT),Morning (6 AM - 12 PM),Morning,06:00:00,12:00:00,09:00:00,18,Business,M,Y,07:19:00
 692,Credit Card Fraud,14-04-2024,Delhi (NCT),Morning (6 AM - 12 PM),Morning,06:00:00,12:00:00,09:00:00,18,Business,M,Y,07:19:00
 693,Credit Card Fraud,24-12-2024,Telangana,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,54,Unknown,M,Y,00:30:00
 694,Malware Attack,13-04-2024,Rest,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,34,Unemployed,M,Y,00:40:00
@@ -801,26 +715,19 @@
 714,Phishing,02-10-2024,Haryana,Late Night (3 AM - 6 AM),Late Night,03:00:00,06:00:00,04:30:00,20,Unknown,U,Y,03:09:00
 715,Online Scam,14-01-2024,Uttar Pradesh,Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,25,Student,M,Y,18:25:00
 716,Credit Card Fraud,09-04-2024,Delhi (NCT),Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,23,Service Holder,M,Y,18:54:00
-716,Credit Card Fraud,09-04-2024,Delhi (NCT),Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,23,Service Holder,M,Y,18:54:00
-716,Credit Card Fraud,09-04-2024,Delhi (NCT),Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,23,Service Holder,M,Y,18:54:00
 717,Credit Card Fraud,25-12-2024,Uttar Pradesh,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,69,Homemaker,O,Y,23:37:00
 718,Malware Attack,10-06-2024,Maharashtra,Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,64,Student,F,N,20:04:00
-719,Phishing,11-10-2024,Assam,Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,45,Homemaker,F,Y,18:47:00
 719,Phishing,11-10-2024,Assam,Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,45,Homemaker,F,Y,18:47:00
 720,Credit Card Fraud,06-03-2024,Kerala,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,55,Homemaker,M,Y,00:30:00
 721,Malware Attack,27-06-2024,Assam,Late Night (3 AM - 6 AM),Late Night,03:00:00,06:00:00,04:30:00,68,Business,M,N,04:19:00
 722,Identity Theft,30-07-2024,Delhi (NCT),Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,52,Unknown,U,N,20:24:00
-723,Identity Theft,25-03-2024,Rajasthan,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,35,Unemployed,M,Y,02:00:00
 723,Identity Theft,25-03-2024,Rajasthan,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,35,Unemployed,M,Y,02:00:00
 724,Credit Card Fraud,29-07-2024,West Bengal,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,49,Unknown,O,N,00:27:00
 725,Malware Attack,07-01-2024,Tamil Nadu,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,37,Unemployed,F,N,00:11:00
 726,Credit Card Fraud,15-09-2024,Maharashtra,Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,46,Homemaker,F,Y,19:35:00
 727,Identity Theft,24-02-2024,Gujarat,Afternoon (12 PM - 6 PM),Afternoon,12:00:00,18:00:00,15:00:00,27,Student,F,Y,16:26:00
 728,Identity Theft,09-04-2024,West Bengal,Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,19,Business,F,Y,21:27:00
-728,Identity Theft,09-04-2024,West Bengal,Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,19,Business,F,Y,21:27:00
-728,Identity Theft,09-04-2024,West Bengal,Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,19,Business,F,Y,21:27:00
 729,Malware Attack,30-08-2024,Maharashtra,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,20,Unknown,F,N,22:23:00
-730,Phishing,25-03-2024,Haryana,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,50,Student,F,Y,01:39:00
 730,Phishing,25-03-2024,Haryana,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,50,Student,F,Y,01:39:00
 731,Phishing,30-10-2024,Delhi (NCT),Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,39,Student,U,N,20:00:00
 732,Identity Theft,08-01-2024,Delhi (NCT),Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,69,Student,F,N,23:16:00
@@ -838,7 +745,6 @@
 744,Malware Attack,17-01-2024,Delhi (NCT),Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,37,Homemaker,U,Y,21:58:00
 745,Credit Card Fraud,18-08-2024,Haryana,Late Night (3 AM - 6 AM),Late Night,03:00:00,06:00:00,04:30:00,55,Homemaker,F,N,04:30:00
 746,Identity Theft,14-04-2024,Uttar Pradesh,Morning (6 AM - 12 PM),Morning,06:00:00,12:00:00,09:00:00,61,Student,O,Y,09:00:00
-746,Identity Theft,14-04-2024,Uttar Pradesh,Morning (6 AM - 12 PM),Morning,06:00:00,12:00:00,09:00:00,61,Student,O,Y,09:00:00
 747,Phishing,03-02-2024,Haryana,Afternoon (12 PM - 6 PM),Afternoon,12:00:00,18:00:00,15:00:00,28,Service Holder,U,N,15:00:00
 748,Identity Theft,07-07-2024,Maharashtra,Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,18,Homemaker,M,Y,20:00:00
 749,Phishing,21-04-2024,Karnataka,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,41,Homemaker,F,Y,00:30:00
@@ -848,21 +754,16 @@
 753,Malware Attack,07-07-2024,Karnataka,Afternoon (12 PM - 6 PM),Afternoon,12:00:00,18:00:00,15:00:00,69,Service Holder,F,Y,12:26:00
 754,Phishing,22-11-2024,Uttar Pradesh,Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,40,Service Holder,F,N,18:31:00
 755,Credit Card Fraud,11-10-2024,Tamil Nadu,Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,44,Business,M,Y,19:50:00
-755,Credit Card Fraud,11-10-2024,Tamil Nadu,Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,44,Business,M,Y,19:50:00
 756,Online Scam,18-08-2024,Uttar Pradesh,Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,59,Unemployed,U,N,19:37:00
 757,Identity Theft,07-09-2024,Assam,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,60,Student,F,Y,00:30:00
 758,Malware Attack,15-08-2024,Rajasthan,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,47,Business,F,Y,02:06:00
-758,Malware Attack,15-08-2024,Rajasthan,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,47,Business,F,Y,02:06:00
 759,Credit Card Fraud,25-03-2024,Maharashtra,Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,68,Homemaker,M,Y,18:30:00
-759,Credit Card Fraud,25-03-2024,Maharashtra,Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,68,Homemaker,M,Y,18:30:00
-760,Online Scam,14-04-2024,Haryana,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,60,Student,F,Y,02:06:00
 760,Online Scam,14-04-2024,Haryana,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,60,Student,F,Y,02:06:00
 761,Credit Card Fraud,05-10-2024,Karnataka,Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,22,Business,U,N,18:12:00
 762,Credit Card Fraud,10-03-2024,Telangana,Afternoon (12 PM - 6 PM),Afternoon,12:00:00,18:00:00,15:00:00,31,Service Holder,F,N,12:00:00
 763,Phishing,30-08-2024,Maharashtra,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,26,Business,M,N,01:22:00
 764,Malware Attack,23-02-2024,West Bengal,Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,28,Service Holder,M,N,21:00:00
 765,Identity Theft,07-09-2024,Bihar,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,61,Service Holder,F,Y,22:43:00
-766,Online Scam,25-03-2024,Rajasthan,Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,32,Unemployed,U,Y,18:53:00
 766,Online Scam,25-03-2024,Rajasthan,Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,32,Unemployed,U,Y,18:53:00
 767,Phishing,15-01-2024,Gujarat,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,20,Homemaker,M,Y,22:46:00
 768,Malware Attack,03-11-2024,Uttar Pradesh,Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,51,Student,F,Y,20:17:00
@@ -881,7 +782,6 @@
 781,Malware Attack,03-02-2024,Bihar,Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,42,Unemployed,O,N,21:55:00
 782,Credit Card Fraud,14-01-2024,Bihar,Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,24,Student,F,Y,19:49:00
 783,Malware Attack,25-03-2024,West Bengal,Afternoon (12 PM - 6 PM),Afternoon,12:00:00,18:00:00,15:00:00,64,Business,U,Y,16:00:00
-783,Malware Attack,25-03-2024,West Bengal,Afternoon (12 PM - 6 PM),Afternoon,12:00:00,18:00:00,15:00:00,64,Business,U,Y,16:00:00
 784,Credit Card Fraud,26-03-2024,West Bengal,Morning (6 AM - 12 PM),Morning,06:00:00,12:00:00,09:00:00,29,Student,M,N,11:52:00
 785,Credit Card Fraud,21-01-2024,Uttar Pradesh,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,25,Homemaker,M,N,00:15:00
 786,Online Scam,20-10-2024,Delhi (NCT),Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,62,Homemaker,U,Y,22:15:00
@@ -894,13 +794,11 @@
 793,Phishing,31-12-2024,Tamil Nadu,Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,49,Unknown,F,Y,18:18:00
 794,Malware Attack,05-07-2024,West Bengal,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,35,Business,M,N,01:18:00
 795,Credit Card Fraud,14-04-2024,Gujarat,Afternoon (12 PM - 6 PM),Afternoon,12:00:00,18:00:00,15:00:00,22,Student,F,Y,17:42:00
-795,Credit Card Fraud,14-04-2024,Gujarat,Afternoon (12 PM - 6 PM),Afternoon,12:00:00,18:00:00,15:00:00,22,Student,F,Y,17:42:00
 796,Malware Attack,14-01-2024,Assam,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,24,Homemaker,F,Y,00:30:00
 797,Phishing,07-11-2024,Haryana,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,46,Homemaker,O,Y,01:01:00
 798,Identity Theft,12-10-2024,Uttar Pradesh,Morning (6 AM - 12 PM),Morning,06:00:00,12:00:00,09:00:00,51,Business,M,Y,11:55:00
 799,Credit Card Fraud,04-01-2024,West Bengal,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,49,Service Holder,F,N,01:00:00
 800,Online Scam,30-03-2024,Rajasthan,Late Night (3 AM - 6 AM),Late Night,03:00:00,06:00:00,04:30:00,64,Unemployed,F,N,04:30:00
-801,Malware Attack,14-04-2024,Haryana,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,55,Business,O,Y,22:00:00
 801,Malware Attack,14-04-2024,Haryana,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,55,Business,O,Y,22:00:00
 802,Identity Theft,08-02-2024,Gujarat,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,32,Unemployed,U,N,02:00:00
 803,Phishing,13-01-2024,Kerala,Afternoon (12 PM - 6 PM),Afternoon,12:00:00,18:00:00,15:00:00,44,Service Holder,M,Y,15:00:00
@@ -909,11 +807,9 @@
 806,Online Scam,22-04-2024,Rajasthan,Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,37,Unknown,F,N,20:00:00
 807,Online Scam,17-05-2024,Kerala,Morning (6 AM - 12 PM),Morning,06:00:00,12:00:00,09:00:00,67,Student,M,N,10:00:00
 808,Phishing,14-04-2024,Delhi (NCT),Morning (6 AM - 12 PM),Morning,06:00:00,12:00:00,09:00:00,57,Service Holder,F,Y,06:00:00
-808,Phishing,14-04-2024,Delhi (NCT),Morning (6 AM - 12 PM),Morning,06:00:00,12:00:00,09:00:00,57,Service Holder,F,Y,06:00:00
 809,Phishing,24-09-2024,Gujarat,Morning (6 AM - 12 PM),Morning,06:00:00,12:00:00,09:00:00,41,Business,U,N,09:00:00
 810,Online Scam,14-08-2024,Haryana,Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,58,Business,O,N,20:00:00
 811,Identity Theft,20-06-2024,Rajasthan,Afternoon (12 PM - 6 PM),Afternoon,12:00:00,18:00:00,15:00:00,26,Homemaker,F,N,16:51:00
-812,Online Scam,11-10-2024,Maharashtra,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,23,Unemployed,U,Y,02:49:00
 812,Online Scam,11-10-2024,Maharashtra,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,23,Unemployed,U,Y,02:49:00
 813,Credit Card Fraud,28-06-2024,Karnataka,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,59,Service Holder,M,N,22:18:00
 814,Online Scam,24-09-2024,Delhi (NCT),Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,56,Service Holder,U,N,23:41:00
@@ -941,7 +837,6 @@
 836,Malware Attack,08-10-2024,Haryana,Morning (6 AM - 12 PM),Morning,06:00:00,12:00:00,09:00:00,52,Unknown,U,N,06:13:00
 837,Malware Attack,05-12-2024,Delhi (NCT),Morning (6 AM - 12 PM),Morning,06:00:00,12:00:00,09:00:00,26,Homemaker,M,N,07:00:00
 838,Identity Theft,14-04-2024,Maharashtra,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,44,Student,M,Y,00:13:00
-838,Identity Theft,14-04-2024,Maharashtra,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,44,Student,M,Y,00:13:00
 839,Online Scam,13-11-2024,Karnataka,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,50,Business,M,N,22:00:00
 840,Phishing,15-09-2024,Odisha,Morning (6 AM - 12 PM),Morning,06:00:00,12:00:00,09:00:00,21,Service Holder,F,Y,10:22:00
 841,Phishing,31-03-2024,Maharashtra,Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,31,Unemployed,F,Y,19:36:00
@@ -966,10 +861,8 @@
 860,Identity Theft,06-03-2024,Tamil Nadu,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,70,Student,F,Y,22:04:00
 861,Identity Theft,09-08-2024,Haryana,Afternoon (12 PM - 6 PM),Afternoon,12:00:00,18:00:00,15:00:00,60,Service Holder,F,N,15:13:00
 862,Identity Theft,25-03-2024,Delhi (NCT),Afternoon (12 PM - 6 PM),Afternoon,12:00:00,18:00:00,15:00:00,27,Business,O,Y,15:46:00
-862,Identity Theft,25-03-2024,Delhi (NCT),Afternoon (12 PM - 6 PM),Afternoon,12:00:00,18:00:00,15:00:00,27,Business,O,Y,15:46:00
 863,Online Scam,04-03-2024,Maharashtra,Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,57,Service Holder,M,N,20:00:00
 864,Phishing,22-04-2024,Maharashtra,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,44,Business,M,N,00:30:00
-865,Online Scam,31-10-2024,Maharashtra,Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,59,Business,F,Y,20:00:00
 865,Online Scam,31-10-2024,Maharashtra,Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,59,Business,F,Y,20:00:00
 866,Online Scam,05-03-2024,Rajasthan,Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,47,Unemployed,F,N,20:00:00
 867,Credit Card Fraud,02-11-2024,Maharashtra,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,44,Homemaker,U,Y,00:30:00
@@ -1007,11 +900,8 @@
 899,Credit Card Fraud,16-06-2024,Tamil Nadu,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,67,Unknown,U,N,00:30:00
 900,Identity Theft,29-03-2024,Karnataka,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,66,Unknown,M,Y,02:31:00
 901,Identity Theft,09-04-2024,Jharkhand,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,69,Unknown,F,Y,00:07:00
-901,Identity Theft,09-04-2024,Jharkhand,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,69,Unknown,F,Y,00:07:00
-901,Identity Theft,09-04-2024,Jharkhand,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,69,Unknown,F,Y,00:07:00
 902,Malware Attack,29-12-2024,West Bengal,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,48,Service Holder,U,N,22:30:00
 903,Malware Attack,04-05-2024,Assam,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,57,Service Holder,M,N,00:50:00
-904,Online Scam,31-10-2024,Uttar Pradesh,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,25,Unknown,M,Y,00:30:00
 904,Online Scam,31-10-2024,Uttar Pradesh,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,25,Unknown,M,Y,00:30:00
 905,Credit Card Fraud,24-04-2024,Uttar Pradesh,Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,66,Unemployed,M,N,18:16:00
 906,Identity Theft,17-10-2024,Karnataka,Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,49,Homemaker,O,Y,20:00:00
@@ -1026,21 +916,17 @@
 915,Credit Card Fraud,17-04-2024,Uttar Pradesh,Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,70,Unemployed,O,Y,20:00:00
 916,Credit Card Fraud,31-12-2024,Madhya Pradesh,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,22,Student,M,Y,00:05:00
 917,Malware Attack,15-08-2024,Tamil Nadu,Afternoon (12 PM - 6 PM),Afternoon,12:00:00,18:00:00,15:00:00,44,Service Holder,F,Y,13:00:00
-917,Malware Attack,15-08-2024,Tamil Nadu,Afternoon (12 PM - 6 PM),Afternoon,12:00:00,18:00:00,15:00:00,44,Service Holder,F,Y,13:00:00
 918,Malware Attack,24-12-2024,Tamil Nadu,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,66,Service Holder,F,Y,00:24:00
 919,Identity Theft,14-02-2024,Gujarat,Afternoon (12 PM - 6 PM),Afternoon,12:00:00,18:00:00,15:00:00,55,Service Holder,U,Y,16:07:00
 920,Malware Attack,04-07-2024,Rajasthan,Morning (6 AM - 12 PM),Morning,06:00:00,12:00:00,09:00:00,69,Student,U,N,09:00:00
 921,Identity Theft,01-01-2024,West Bengal,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,31,Unknown,M,Y,00:57:00
 922,Malware Attack,11-02-2024,Tamil Nadu,Late Night (3 AM - 6 AM),Late Night,03:00:00,06:00:00,04:30:00,60,Student,M,N,04:30:00
 923,Malware Attack,09-04-2024,Karnataka,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,44,Business,O,Y,00:30:00
-923,Malware Attack,09-04-2024,Karnataka,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,44,Business,O,Y,00:30:00
-923,Malware Attack,09-04-2024,Karnataka,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,44,Business,O,Y,00:30:00
 924,Phishing,01-04-2024,Rajasthan,Afternoon (12 PM - 6 PM),Afternoon,12:00:00,18:00:00,15:00:00,47,Business,F,N,15:00:00
 925,Malware Attack,01-04-2024,Bihar,Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,24,Business,U,N,21:58:00
 926,Malware Attack,07-07-2024,Assam,Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,26,Service Holder,M,Y,18:16:00
 927,Malware Attack,05-07-2024,Kerala,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,44,Student,O,N,02:57:00
 928,Phishing,25-01-2024,Jharkhand,Afternoon (12 PM - 6 PM),Afternoon,12:00:00,18:00:00,15:00:00,63,Unemployed,M,Y,14:24:00
-929,Online Scam,14-04-2024,Karnataka,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,44,Student,M,Y,22:30:00
 929,Online Scam,14-04-2024,Karnataka,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,44,Student,M,Y,22:30:00
 930,Online Scam,01-12-2024,Maharashtra,Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,68,Business,U,N,20:00:00
 931,Malware Attack,14-02-2024,Delhi (NCT),Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,54,Unknown,F,Y,22:09:00
@@ -1060,8 +946,6 @@
 945,Phishing,10-08-2024,Punjab,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,27,Business,F,N,00:37:00
 946,Credit Card Fraud,20-06-2024,West Bengal,Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,49,Unemployed,F,N,21:04:00
 947,Identity Theft,09-04-2024,Kerala,Afternoon (12 PM - 6 PM),Afternoon,12:00:00,18:00:00,15:00:00,42,Service Holder,M,Y,12:25:00
-947,Identity Theft,09-04-2024,Kerala,Afternoon (12 PM - 6 PM),Afternoon,12:00:00,18:00:00,15:00:00,42,Service Holder,M,Y,12:25:00
-947,Identity Theft,09-04-2024,Kerala,Afternoon (12 PM - 6 PM),Afternoon,12:00:00,18:00:00,15:00:00,42,Service Holder,M,Y,12:25:00
 948,Online Scam,24-03-2024,West Bengal,Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,51,Service Holder,O,Y,19:59:00
 949,Malware Attack,01-09-2024,Rajasthan,Morning (6 AM - 12 PM),Morning,06:00:00,12:00:00,09:00:00,48,Service Holder,F,N,08:32:00
 950,Identity Theft,26-01-2024,Jharkhand,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,25,Unemployed,M,Y,22:00:00
@@ -1075,26 +959,19 @@
 958,Online Scam,23-09-2024,Delhi (NCT),Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,37,Business,U,N,01:02:00
 959,Malware Attack,06-12-2024,Haryana,Afternoon (12 PM - 6 PM),Afternoon,12:00:00,18:00:00,15:00:00,51,Unemployed,F,N,17:22:00
 960,Phishing,09-04-2024,Telangana,Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,35,Unemployed,M,Y,20:00:00
-960,Phishing,09-04-2024,Telangana,Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,35,Unemployed,M,Y,20:00:00
-960,Phishing,09-04-2024,Telangana,Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,35,Unemployed,M,Y,20:00:00
 961,Online Scam,04-03-2024,Maharashtra,Late Night (3 AM - 6 AM),Late Night,03:00:00,06:00:00,04:30:00,63,Student,U,N,05:00:00
 962,Malware Attack,24-05-2024,Tamil Nadu,Morning (6 AM - 12 PM),Morning,06:00:00,12:00:00,09:00:00,44,Unemployed,U,N,07:03:00
 963,Online Scam,25-04-2024,West Bengal,Morning (6 AM - 12 PM),Morning,06:00:00,12:00:00,09:00:00,64,Unemployed,F,N,09:00:00
 964,Identity Theft,10-05-2024,Maharashtra,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,36,Homemaker,F,N,01:16:00
 965,Malware Attack,13-03-2024,Tamil Nadu,Late Night (3 AM - 6 AM),Late Night,03:00:00,06:00:00,04:30:00,67,Business,M,N,03:00:00
 966,Credit Card Fraud,09-04-2024,Madhya Pradesh,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,49,Homemaker,O,Y,23:00:00
-966,Credit Card Fraud,09-04-2024,Madhya Pradesh,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,49,Homemaker,O,Y,23:00:00
-966,Credit Card Fraud,09-04-2024,Madhya Pradesh,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,49,Homemaker,O,Y,23:00:00
 967,Credit Card Fraud,27-03-2024,Telangana,Morning (6 AM - 12 PM),Morning,06:00:00,12:00:00,09:00:00,52,Business,M,N,09:37:00
 968,Malware Attack,12-10-2024,Odisha,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,37,Service Holder,F,Y,00:59:00
-969,Identity Theft,09-04-2024,Gujarat,Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,37,Unemployed,M,Y,19:00:00
-969,Identity Theft,09-04-2024,Gujarat,Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,37,Unemployed,M,Y,19:00:00
 969,Identity Theft,09-04-2024,Gujarat,Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,37,Unemployed,M,Y,19:00:00
 970,Phishing,04-02-2024,Haryana,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,62,Business,M,N,00:00:00
 971,Credit Card Fraud,09-02-2024,Delhi (NCT),Late Night (3 AM - 6 AM),Late Night,03:00:00,06:00:00,04:30:00,46,Service Holder,U,N,04:30:00
 972,Phishing,15-01-2024,Telangana,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,21,Service Holder,M,Y,23:20:00
 973,Malware Attack,02-05-2024,Bihar,Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,47,Unknown,U,N,20:00:00
-974,Malware Attack,31-10-2024,Gujarat,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,26,Unemployed,M,Y,01:09:00
 974,Malware Attack,31-10-2024,Gujarat,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,26,Unemployed,M,Y,01:09:00
 975,Phishing,05-11-2024,Tamil Nadu,Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,33,Business,M,N,18:13:00
 976,Credit Card Fraud,19-01-2024,Gujarat,Late Night (3 AM - 6 AM),Late Night,03:00:00,06:00:00,04:30:00,34,Unemployed,F,N,05:13:00
@@ -1112,7 +989,6 @@
 988,Malware Attack,07-09-2024,Madhya Pradesh,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,49,Unemployed,O,Y,00:30:00
 989,Online Scam,17-10-2024,Telangana,Afternoon (12 PM - 6 PM),Afternoon,12:00:00,18:00:00,15:00:00,26,Business,M,Y,15:00:00
 990,Online Scam,17-01-2024,Maharashtra,Afternoon (12 PM - 6 PM),Afternoon,12:00:00,18:00:00,15:00:00,23,Business,F,Y,12:00:00
-991,Online Scam,25-03-2024,Delhi (NCT),Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,18,Service Holder,U,Y,18:00:00
 991,Online Scam,25-03-2024,Delhi (NCT),Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,18,Service Holder,U,Y,18:00:00
 992,Identity Theft,24-12-2024,Punjab,Afternoon (12 PM - 6 PM),Afternoon,12:00:00,18:00:00,15:00:00,42,Business,M,Y,12:00:00
 993,Identity Theft,29-11-2024,Bihar,Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,21,Unknown,O,N,20:00:00
