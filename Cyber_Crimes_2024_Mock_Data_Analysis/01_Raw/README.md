@@ -1,4 +1,4 @@
-# 📂 Raw Layer  
+# 📂 Raw Layer 🥉
 
 - This folder stores the original, unprocessed datasets exactly as collected from source systems.  
 - Data is maintained in its **native form** to preserve integrity and ensure full **traceability** back to the source.  
