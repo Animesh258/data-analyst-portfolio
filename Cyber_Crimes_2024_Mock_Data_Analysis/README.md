@@ -4,25 +4,26 @@ data-analyst-portfolio
 │   LICENSE
 │   README.md
 │
-└───Cyber\_Crimes\_2024\_Mock\_Data\_Analysis
+└───Cyber_Crimes_2024_Mock_Data_Analysis
 │   README.md
 │
-├───01\_Raw
-│       Raw\_Cybercrime\_2024.csv
-│       Raw\_Holiday\_Lookup\_2024.csv
+├───01_Raw
+│       Raw_Cybercrime_2024.csv
+│       Raw_Holiday_Lookup_2024.csv
 │       README.md
 │
-├───02\_Curated
-│       01\_DataCleaning\_Transformation\_Cybercrime\_2024.xlsx
-│       02\_Curated\_Cybercrime\_2024.csv
+├───02_Curated
+│       01_DataCleaning_Transformation_Cybercrime_2024.xlsx
+│       02_Curated_Cybercrime_2024.csv
 │
-├───03\_EDA
-│       01\_EDA\_Cybercrime\_2024.xlsx
-│       02\_EDA\_Conclusions\_Cybercrime\_2024.md
+├───03_EDA
+│       01_EDA_Cybercrime_2024.xlsx
+│       02_EDA_Conclusions_Cybercrime_2024.md
 │
-└───04\_Dashboard
-01\_Dashboard\_Cybercrime\_2024.xlsx
-02\_Dashboard\_Insights\_Cybercrime\_2024.md
+└───04_Dashboard
+        01_Dashboard_Cybercrime_2024.xlsx
+        02_Dashboard_Insights_Cybercrime_2024.md
+
 
 ```
 

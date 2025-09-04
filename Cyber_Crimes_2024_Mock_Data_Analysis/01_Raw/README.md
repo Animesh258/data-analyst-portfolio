@@ -62,9 +62,8 @@ It provides transparency on data generation, structure, and limitations.
 
 | File Name                      | Description                          | Format | Location                       | Last Updated |
 |--------------------------------|--------------------------------------|--------|--------------------------------|--------------|
-| Raw_Cybercrime_2024.csv        | Mock cybercrime dataset for 2024     | CSV    | `01_Raw/`                      | 01-Jan-2025  |
-| Raw_Holiday_Lookup_2024.csv    | Holiday lookup table for 2024        | CSV    | `01_Raw/`                      | 01-Jan-2025  |
-| Data_Sources_and_Metadata.md   | Source details & metadata document   | MD     | `01_Raw/`                      | 01-Jan-2025  |
+| Raw_Cybercrime_2024.csv        | Mock cybercrime dataset for 2024     | CSV    | `01_Raw/`                      | 04-Sep-2025  |
+| Raw_Holiday_Lookup_2024.csv    | Holiday lookup table for 2024        | CSV    | `01_Raw/`                      | 04-Sep-2025  |
 
 ---
 
