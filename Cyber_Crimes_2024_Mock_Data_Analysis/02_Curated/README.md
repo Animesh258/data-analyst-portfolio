@@ -1,4 +1,6 @@
-# 📂 Curated Layer 🥈 
+> 💡 Tip: You can expand/collapse each section using the ▶ arrow.
+
+# 📂 Curated Layer 🥈
 
 - This folder contains the **cleaned, standardized, and enriched datasets** derived from the raw layer.
 - The curation process was carried out in **two phases**:
@@ -9,14 +11,79 @@
 
 ---
 
-## 🔄 Data Profiling & Cleaning Story  
+## 📑 Quick Navigation
 
-### Phase 1: Raw → Staging  
+  <details open>
+      <summary>🧭 <i>Jump to Section</i></summary>
+
+- [🔄 Data Profiling & Cleaning Story](#-data-profiling--cleaning-story)
+  - [Phase 1: Raw → Staging](#phase-1-raw--staging)
+
+      <details open>
+        <summary> 👀 Details 📜 </summary>
+
+      - [`crime_type` – Standardized (Fuzzy Match)](#crime_type---standardized-fuzzy-match)
+      - [`crime_date` – Date format parsing with Locale](#crime_date---date-format-parsing-with-locale)
+      - [`time_of_day` – Standardize to HHMM format](#time_of_day---standardize-to-hhmm-format)
+      - [`state` – Spelling Error fixing](#state---spelling-error-fixing)
+      - [`victim_profession` – Standardized (Fuzzy Match)](#victim_profession---standardized-fuzzy-match)
+      - [`victim_gender` – Standardized to MFO](#victim_gender---standardized-to-mfo)
+      - [`is_holiday` – Standardized to YN](#is_holiday---standardized-to-yn)
+      - [`victim_income`, `remarks` – Dropped](#victim_income-remarks---dropped)
+
+      </details>
+
+  - [📊 Data Profiling Summary (Post-Staging, Pre-Curated)](#-data-profiling-summary-post-staging-pre-curated)
+
+    <details open>
+      <summary> 👀 Details 📜 </summary>
+
+    - [🧩 Section A – Completeness & Uniqueness](#-section-a--completeness--uniqueness)
+    - [✅ Section B – Validations](#-section-b--validations)
+    - [🔧 Section C – Feature Engineering Readiness](#-section-c--feature-engineering-readiness)
+    - [⚫ Section D – Missing Value Summary](#-section-d--missing-value-summary)
+    - [📑 Section E – Reference / Lookup Tables Profiling](#-section-e--reference--lookup-tables-profiling)
+
+    </details>
+
+  - [Phase 2: Staging → Curated](#phase-2-staging--curated)
+
+    <details open>
+      <summary> 👀 Details 📜 </summary>
+
+    - [`crime_id` – Remove Duplicates](#crime_id---remove-duplicates)
+    - [`victim_age`, `victim_profession`, `victim_gender`, `time_of_day` – Imputed](#victim_age-victim_profession-victim_gender-time_of_day---imputed)
+    - [`time_of_day` – Validated](#time_of_day---validated)
+    - [`is_holiday` – Validated](#is_holiday---validated)
+    - [`Holiday Lookup (2024)` – Reference Table Validation](#holiday-lookup-2024---reference-table-validation)
+
+    </details>
+
+- [📑 Appendix](#-appendix)
+- [📂 Files in this Layer](#-files-in-this-layer)
+- [🚧 Assumptions & Limitations](#-assumptions--limitations)
+- [✅ Outcome](#-outcome)
+
+  </details>
+
+---
+
+## 🔄 Data Profiling & Cleaning Story
+
+### Phase 1: Raw → Staging
 **Objective**: Bring the messy raw files into a staging zone where the basics are consistent and trustworthy.
 
 ---
 
-**Field**: `crime_type`  
+  <details open>
+    <summary> 🧹 <b><i>Cleaning Steps (Phase 1)</b></i></summary>
+
+#### `crime_type` - Standardized (Fuzzy Match)
+
+  <details>
+    <summary>🔠 Details</summary>
+  
+  **Field**: `crime_type`  
 
 - **Observation**:  
   Multiple variations of the same crime type were present.  
@@ -24,7 +91,6 @@
   1. Extra whitespaces in different positions.  
   2. Mixed letter casing.  
   3. Minor spelling mistakes.
-
 
     <img src="assets/phase1_crime_type_issue.png" alt="crime_type_issue" width="700" />
 
@@ -43,17 +109,25 @@
 
     <img src="assets/phase1_crime_type_resolved.png" alt="crime_type_resolved" width="600" />
 
+  <sub>[↩️ Back to crime_type](#crime_type---standardized-fuzzy-match)</sub>
 
+  </details>
+
+  <sub>[⬆️ Back to TOC](#-quick-navigation) | [🔄 Back to Phase 1](#phase-1-raw--staging)</sub>
 ---
 
-**Field**: `crime_date`  
+#### `crime_date` - Date format parsing with Locale
+
+  <details>
+    <summary>📅 Details</summary>
+
+**Field**: `crime_date`
 
 - **Observation**:  
   Mixed date formats caused errors during type conversion.  
   Formats identified:  
   1. `MM/DD/YYYY` (US)  
   2. `YYYY-MM-DD` (Canada/Invariant)  
-
 
     <img src="assets/phase1_crime_date_issue.png" alt="crime_date_issue" width="800" />
 
@@ -69,13 +143,22 @@
   A consistent date column standardized to `MM/DD/YYYY`.  
   Example conversions:  
   - `12/31/2024` → Dec 31, 2024  
-  - `2024-12-31` → Dec 31, 2024  
-
+  - `2024-12-31` → Dec 31, 2024
 
     <img src="assets/phase1_crime_date_resolved.png" alt="crime_date_resolved" width="800" />
 
+  <sub>[↩️ Back to crime_type](#crime_type---standardized-fuzzy-match)</sub>
+
+  </details>
+
+  <sub>[⬆️ Back to TOC](#-quick-navigation) | [🔄 Back to Phase 1](#phase-1-raw--staging)</sub>
 
 ---
+
+#### `time_of_day` - Standardize to HH:MM format
+
+  <details>
+    <summary>⏰ Details</summary>
 
 **Field**: `time_of_day`  
 
@@ -101,7 +184,6 @@
 - **Outcome (Part 1)**:  
   Column largely standardized to **24-hour HH:MM format**.  
 
----
 
 - **New Observation**:  
   After fixing the above issues, I noticed some **invalid times** remained (e.g., `99:00`, `45:99`).  
@@ -120,7 +202,18 @@
 
     <img src="assets/phase1_time_of_day_resolved.png" alt="time_of_day_resolved" width="400" />
 
+  <sub>[↩️ Back to crime_date](#crime_date---date-format-parsing-with-locale)</sub>
+
+  </details>
+
+<sub>[⬆️ Back to TOC](#-quick-navigation) | [🔄 Back to Phase 1](#phase-1-raw--staging)</sub>
+
 ---
+
+#### `time_bucket` - Sanitized (Replaced unwanted special characters)
+
+  <details>
+    <summary>🌞 Details</summary>
 
 **Field**: `time_bucket`  
 
@@ -141,7 +234,18 @@
 
     <img src="assets/phase1_time_bucket_resolved.png" alt="time_bucket_resolved" width="400" />
 
+  <sub>[↩️ Back to time_of_day](#time_of_day---standardize-to-hhmm-format)</sub>
+
+  </details>
+
+<sub>[⬆️ Back to TOC](#-quick-navigation) | [🔄 Back to Phase 1](#phase-1-raw--staging)</sub>
+
 ---
+
+#### `state` - Spelling Error fixing
+
+  <details>
+    <summary>🗺️ Details</summary>
 
 **Field**: `state`  
 
@@ -157,7 +261,18 @@
 
     <img src="assets/phase1_state_resolved.png" alt="state_resolved" width="400" />
 
+  <sub>[↩️ Back to state](#state---spelling-error-fixing)</sub>
+
+  </details>
+
+<sub>[⬆️ Back to TOC](#-quick-navigation) | [🔄 Back to Phase 1](#phase-1-raw--staging)</sub>
+
 ---
+
+#### `victim_profession` - Standardized (Fuzzy Match)
+
+  <details>
+    <summary>💼 Details</summary>
 
 **Field**: `victim_profession`  
 
@@ -182,7 +297,18 @@
 
     <img src="assets/phase1_victim_profession_resolved.png" alt="victim_profession_resolved" width="400" />
 
+  <sub>[↩️ Back to victim_profession](#victim_profession---standardized-fuzzy-match)</sub>
+
+  </details>
+
+<sub>[⬆️ Back to TOC](#-quick-navigation) | [🔄 Back to Phase 1](#phase-1-raw--staging)</sub>
+
 ---
+
+#### `victim_gender` - Standardized to M/F/O
+
+  <details>
+    <summary>🚻 Details</summary>
 
 **Field**: `victim_gender`  
 
@@ -206,7 +332,18 @@
 
     <img src="assets/phase1_victim_gender_resolved.png" alt="victim_gender_resolved" width="400" />
 
+  <sub>[↩️ Back to victim_gender](#victim_gender---standardized-to-mfo)</sub>
+
+  </details>
+
+<sub>[⬆️ Back to TOC](#-quick-navigation) | [🔄 Back to Phase 1](#phase-1-raw--staging)</sub>
+
 ---
+
+#### `is_holiday` - Standardized to Y/N
+
+  <details>
+    <summary>🎉 Details</summary>
 
 **Field**: `is_holiday`  
 
@@ -228,7 +365,18 @@
 
     <img src="assets/phase1_is_holiday_resolved.png" alt="is_holiday_resolved" width="400" />
 
+  <sub>[↩️ Back to is_holiday](#is_holiday---standardized-to-yn)</sub>
+
+  </details>
+
+<sub>[⬆️ Back to TOC](#-quick-navigation) | [🔄 Back to Phase 1](#phase-1-raw--staging)</sub>
+
 ---
+
+#### `victim_income`, `remarks` - Dropped
+
+  <details>
+    <summary>🗑️ Details</summary>
 
 **Fields Dropped**: `victim_income`, `remarks`  
 
@@ -247,24 +395,27 @@
 - **Final Outcome**:  
   Removal of low-value fields improved dataset quality and focus.  
 
----
+  </details>
 
-## 📑 Appendix  
+  <sub>[↩️ Back to victim_income](#victim_income-remarks---dropped)</sub>
 
-- **Appendix A**: Standard Crime Types Reference List
+</details>
 
-    <img src="assets/appendix_standard_crime_type.png" alt="standard_crime_type" width="300"/>
-
-- **Appendix B**: Standard Professions Reference List  
-
-    <img src="assets/appendix_standard_professions.png" alt="standard_professions" width="300"/>
+<sub>[⬆️ Back to TOC](#-quick-navigation) | [🔄 Back to Phase 1](#phase-1-raw--staging)</sub>
 
 ---
 
 ### 📊 Data Profiling Summary (Post-Staging, Pre-Curated)
   Here’s the profiling summary before Phase 2
 
-#### 🧩 Section A – Completeness & Uniqueness  
+  <details open>
+    <summary> 📉 <b><i>Data Profiling Report</b></i></summary>
+
+#### 🧩 Section A – Completeness & Uniqueness
+
+  <details open>
+    <summary> 🔎 Findings </summary><br></br>
+
 
 | Field             | Total Count | Distinct Count | Duplicate Rows | Null % | Error % | Note / Next Step                                                                 |
 |-------------------|-------------|----------------|----------------|--------|---------|----------------------------------------------------------------------------------|
@@ -279,18 +430,34 @@
 | is_holiday        | 1,050       | 2              | 1,048          | 0%     | 0%      | Validated with Holiday Lookup.                                                    |
 | time_bucket       | 1,050       | 5              | 1,045          | 0%     | 0%      | Validated against time bucket reference.                                          |
 
+
+</details>
+
+  <sub>[⬆️ Back to TOC](#-quick-navigation) | [🔄 Back to Data Profiling Summary](#-data-profiling-summary-post-staging-pre-curated)</sub>
+
 ---
 
 #### ✅ Section B – Validations
+
+  <details open>
+    <summary> ✅ Checks </summary><br></br>
 
 | Check Performed        | Method / Reference                                           | Result                                  | Comments                                                       |
 |------------------------|--------------------------------------------------------------|-----------------------------------------|----------------------------------------------------------------|
 | Holiday Flag Validation| Cross-check `crime_date` with `Raw_Holiday_Lookup_2024.csv` | ⚠️ Mismatches detected → Correct: 1013, Incorrect: 111 | ✅ Corrected `is_holiday` flag to align with lookup.              |
 | Time Bucket Validation | Compare `time_of_day` vs assigned `time_bucket`             | ⚠️ Few mismatches found                 | ✅ Replaced `time_of_day` with `time_bucket_mid` for mismatches.  |
 
+
+</details>
+
+  <sub>[⬆️ Back to TOC](#-quick-navigation) | [🔄 Back to Data Profiling Summary](#-data-profiling-summary-post-staging-pre-curated)</sub>
+
 ---
 
-#### 🛠️ Section C – Feature Engineering Readiness  
+#### 🔧 Section C – Feature Engineering Readiness
+
+  <details open>
+    <summary> 🛠️ Prep </summary><br></br>
 
 | Derived Field        | Source Fields                        | Notes                                                                    |
 |----------------------|--------------------------------------|--------------------------------------------------------------------------|
@@ -299,9 +466,17 @@
 | time_bucket_end      | time_bucket                          | ✅ Parsed bucket end time (`hh:mm`).                                     |
 | time_bucket_mid      | time_bucket_start & time_bucket_end  | ✅ Derived midpoint time → used for imputing missing `time_of_day`.      |
 
+
+</details>
+
+  <sub>[⬆️ Back to TOC](#-quick-navigation) | [🔄 Back to Data Profiling Summary](#-data-profiling-summary-post-staging-pre-curated)</sub>
+
 ---
 
-#### 🕳️ Section D – Missing Value Summary  
+#### ⚫ Section D – Missing Value Summary
+
+  <details open>
+    <summary> 🕳️ Gaps </summary><br></br>
 
 | Field             | Null % | Imputation Strategy                        |
 |-------------------|--------|--------------------------------------------|
@@ -310,23 +485,45 @@
 | victim_profession | 9%     | ✅ Impute with `"Unknown"`.               |
 | time_of_day       | 23%    | ✅ Impute with `time_bucket_mid`.         |
 
+
+</details>
+
+  <sub>[⬆️ Back to TOC](#-quick-navigation) | [🔄 Back to Data Profiling Summary](#-data-profiling-summary-post-staging-pre-curated)</sub>
+
 ---
 
-#### 📑 Section E – Reference / Lookup Tables Profiling  
+#### 📑 Section E – Reference / Lookup Tables Profiling
+
+  <details open>
+    <summary> 📑 Tables </summary><br></br>
 
 | Table          | Field                 | Issue Found                            | Cleaning / Transformation                         | Next Step                        |
 |----------------|-----------------------|----------------------------------------|--------------------------------------------------|----------------------------------|
 | Holiday Lookup | Date_Formatted (later renamed to `Date`) | Duplicate dates with multiple holidays | Grouped by Date → combined holiday names & types (`Text.Combine`) | Maintain distinct Date rows for join |
 
+</details>
+
+</details>
+
+<sub>[⬆️ Back to TOC](#-quick-navigation) | [🔄 Back to Data Profiling Summary](#-data-profiling-summary-post-staging-pre-curated)</sub>
+
 ---
 
 
-### Phase 2: Staging → Curated  
+### Phase 2: Staging → Curated
 **Objective**: Once the basics were fixed, I moved into validation, enrichment, and getting the dataset truly “analysis-ready”.  
 
 ---
 
-**Field**: `crime_id`  
+  <details open>
+    <summary> 🏗️ <b><i>Enrichment Steps (Phase 2)</b></i></summary>
+
+#### `crime_id` - Remove Duplicates
+
+  <details>
+    <summary>🆔 Details</summary>
+
+**Field**: `crime_id`
 
 - **Observation**:  
   Found ≈50 duplicate rows in the dataset.
@@ -341,7 +538,18 @@
 
     <img src="assets/phase2_crime_id_resolved.png" alt="crime_id_resolved" width="600" />
 
+  <sub>[↩️ Back to crime_id](#crime_id---remove-duplicates)</sub>
+
+  </details>
+
+  <sub>[⬆️ Back to TOC](#-quick-navigation) | [🔄 Back to Phase 2](#phase-2-staging--curated)</sub>
+
 ---
+
+#### `victim_age`, `victim_profession`, `victim_gender`, `time_of_day` - Imputed
+
+  <details>
+    <summary>🔧 Details</summary>
 
 **Fields Imputed**: `victim_age`, `victim_profession`, `victim_gender`, `time_of_day`
 
@@ -362,7 +570,17 @@
   All four fields are now complete and standardized.  
     <img src="assets/phase2_missing_values_resolved.png" alt="missing_values_resolved" width="800"/>
 
+    <sub>[↩️ Back to Imputation](#victim_age-victim_profession-victim_gender-time_of_day---imputed)</sub>
+
+  </details>
+
+  <sub>[⬆️ Back to TOC](#-quick-navigation) | [🔄 Back to Phase 2](#phase-2-staging--curated)</sub>
+
 ---
+#### `time_of_day` - Validated
+
+  <details>
+    <summary>⏳ Details</summary>
 
 **Field**: `time_of_day`  
 
@@ -376,7 +594,17 @@
 - **Final Outcome**:  
   A fully validated and consistent `time_of_day` field.
 
+  <sub>[↩️ Back to time_of_day](#time_of_day---validated)</sub>
+
+  </details>
+
+  <sub>[⬆️ Back to TOC](#-quick-navigation) | [🔄 Back to Phase 2](#phase-2-staging--curated)</sub>
+
 ---
+#### `is_holiday` - Validated
+
+  <details>
+    <summary>⛱️ Details</summary>
 
 **Field**: `is_holiday`  
 
@@ -393,7 +621,17 @@
 - **Final Outcome**:  
   A fully validated and consistent `is_holiday` flag.
 
+  <sub>[↩️ Back to is_holiday](#is_holiday---validated)</sub>
+
+  </details>
+
+  <sub>[⬆️ Back to TOC](#-quick-navigation) | [🔄 Back to Phase 2](#phase-2-staging--curated)</sub>
+
 ---
+#### `Holiday Lookup (2024)` - Reference Table Validation
+
+  <details>
+    <summary>🔭 Details</summary>
 
 **Reference Table**: `Holiday Lookup (2024)`  
 
@@ -417,6 +655,39 @@
 
     <img src="assets/phase2_holiday_lookup_resolved.png" alt="holiday_lookup_resolved" width="650"/>
 
+  </details>
+
+  <sub>[↩️ Back to Holiday Lookup](#holiday-lookup-2024---reference-table-validation)</sub>
+
+  </details>
+
+  <sub>[⬆️ Back to TOC](#-quick-navigation) | [🔄 Back to Phase 2](#phase-2-staging--curated)</sub>
+
+---
+
+## 📑 Appendix
+
+  <details>
+    <summary> 📋 Reference Tables </summary>
+
+- **Appendix A**: Standard Crime Types
+
+    Reference table used for Fuzzy Match to clean and standardize crime_type.<br></br>
+
+    <img src="assets/appendix_standard_crime_type.png" alt="standard_crime_type" width="300"/>
+    <br></br>
+
+- **Appendix B**: Standard Professions
+
+    Reference table used for Fuzzy Match to clean and standardize victim_profession.<br></br>
+
+    <img src="assets/appendix_standard_professions.png" alt="standard_professions" width="300"/>
+    <br></br>
+
+  </details>
+
+  <sub>[⬆️ Back to TOC](#-quick-navigation) | [🔄 Back to Appendix](#-appendix)</sub>
+
 ---
 
 
@@ -424,8 +695,11 @@
 
 | File Name                                   | Description                                    | Format | Location           | Last Updated |
 |---------------------------------------------|------------------------------------------------|--------|--------------------|--------------|
-| 01_DataCleaning_Transformation_Cybercrime_2024.xlsx | Excel file with cleaning & transformation steps | XLSX   | `02_Curated/`      | 02-Jan-2025  |
-| 02_Curated_Cybercrime_2024.csv              | Final curated dataset (post-cleaning)          | CSV    | `02_Curated/`      | 02-Jan-2025  |
+| 01_DataCleaning_Transformation_Cybercrime_2024.xlsx | Excel file with cleaning & transformation steps | XLSX   | `02_Curated/`      | 05-Sep-2025  |
+| 02_Curated_Cybercrime_2024.csv              | Final curated dataset (post-cleaning)          | CSV    | `02_Curated/`      | 05-Sep-2025  |
+
+
+<sub>[⬆️ Back to TOC](#-quick-navigation)</sub>
 
 ---
 
@@ -436,6 +710,8 @@
 - Holiday lookup limited to curated list; may not reflect all regional holidays.  
 - Dataset remains **synthetic** and for portfolio purposes only.  
 
+<sub>[⬆️ Back to TOC](#-quick-navigation)</sub>
+
 ---
 
 ## ✅ Outcome  
@@ -445,5 +721,7 @@
 - Feeds into:  
   - **03_EDA** → data exploration  
   - **04_Dashboard** → final reporting  
+
+<sub>[⬆️ Back to TOC](#-quick-navigation)</sub>
 
 ---
