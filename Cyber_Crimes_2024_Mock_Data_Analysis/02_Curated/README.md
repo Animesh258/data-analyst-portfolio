@@ -92,11 +92,12 @@
   2. Mixed letter casing.  
   3. Minor spelling mistakes.
 
-    <p align="center">
-      <img src="assets/phase1_crime_type_issue.png" alt="crime_type_issue" width="700" style="border: 2px solid #ccc; border-radius: 12px; padding: 6px;">
-      <br>
-      <em>Figure 1: Issues in crime_type field</em>
-    </p>
+    <table align="center">
+      <tr>
+        <td align="center"><img src="assets/phase1_crime_type_issue.png" alt="crime_type_issue" width="700"></td>
+      </tr>
+      <tr><td align="center"><em>Figure 1: Issues in crime_type field</em></td></tr>
+    </table>
 
 
 - **Assessment**:  
@@ -110,11 +111,12 @@
 - **Final Outcome**:
   A clean, standardized `crime_type` column, ensuring consistency across the dataset.
 
-  <p align="center">
-    <img src="assets/phase1_crime_type_resolved.png" alt="crime_type_resolved" width="600" style="border: 2px solid #ccc; border-radius: 12px; padding: 6px;">
-    <br>
-    <em>Figure 2: Resolved issues in crime_type field</em>
-  </p>
+    <table align="center"><table align="center">
+      <tr>
+        <td align="center"><img src="assets/phase1_crime_type_resolved.png" alt="crime_type_resolved" width="600"></td>
+      </tr>
+      <tr><td align="center"><em>Figure 2: Resolved issues in crime_type field</em></td></tr>
+    </table>
 
 
   <sub>[↩️ Back to crime_type](#crime_type---standardized-fuzzy-match)</sub>
@@ -137,11 +139,12 @@
   1. `MM/DD/YYYY` (US)  
   2. `YYYY-MM-DD` (Canada/Invariant)  
 
-  <p align="center">
-    <img src="assets/phase1_crime_date_issue.png" alt="crime_date_issue" width="800" style="border: 2px solid #ccc; border-radius: 12px; padding: 6px;">
-    <br>
-    <em>Figure 3: Issues in crime_date field</em>
-  </p>
+    <table align="center">
+      <tr>
+        <td align="center"><img src="assets/phase1_crime_date_issue.png" alt="crime_date_issue" width="800"></td>
+      </tr>
+      <tr><td align="center"><em>Figure 3: Issues in crime_date field</em></td></tr>
+    </table>
 
 
 - **Assessment**:  
@@ -157,11 +160,12 @@
   - `12/31/2024` → Dec 31, 2024  
   - `2024-12-31` → Dec 31, 2024
 
-  <p align="center">
-    <img src="assets/phase1_crime_date_resolved.png" alt="crime_date_resolved" width="800" style="border: 2px solid #ccc; border-radius: 12px; padding: 6px;">
-    <br>
-    <em>Figure 4: Resolved issues in crime_date field</em>
-  </p>
+    <table align="center">
+      <tr>
+        <td align="center"><img src="assets/phase1_crime_date_resolved.png" alt="crime_date_resolved" width="800"></td>
+      </tr>
+      <tr><td align="center"><em>Figure 4: Resolved issues in crime_date field</em></td></tr>
+    </table>
 
   <sub>[↩️ Back to crime_type](#crime_type---standardized-fuzzy-match)</sub>
 
@@ -185,13 +189,12 @@
   - Empty cells  
   - Mixed AM/PM and 24-hour formats  
 
-
-  <p align="center">
-    <img src="assets/phase1_time_of_day_issue.png" alt="time_of_day_issue" width="800" style="border: 2px solid #ccc; border-radius: 12px; padding: 6px;">
-    <br>
-    <em>Figure 5: Issues in time_of_day field</em>
-  </p>
-
+    <table align="center">
+      <tr>
+        <td align="center"><img src="assets/phase1_time_of_day_issue.png" alt="time_of_day_issue" width="800"></td>
+      </tr>
+      <tr><td align="center"><em>Figure 5: Issues in time_of_day field</em></td></tr>
+    </table>
 
 - **Assessment**:  
   Without standardization, time-based analysis (e.g., crime distribution by hour) would be unreliable.  
@@ -208,21 +211,13 @@
 - **New Observation**:  
   After fixing the above issues, I noticed some **invalid times** remained (e.g., `99:00`, `45:99`).  
 
-  <table align="center">
-    <tr>
-      <td align="center" valign="middle">
-        <img src="assets/phase1_time_of_day_invalid.png" alt="time_of_day_invalid" width="400" style="border: 2px solid #ccc; border-radius: 12px; padding: 6px;">
-      </td>
-      <td align="center" valign="middle">
-        <img src="assets/phase1_time_of_day_invalid_error.png" alt="time_of_day_invalid_error" width="800" style="border: 2px solid #ccc; border-radius: 12px; padding: 6px;">
-      </td>
-    </tr>
-    <tr>
-      <td colspan="2" align="center">
-        <em>Figure 6: Invalid values in time_of_day and error details</em>
-      </td>
-    </tr>
-  </table>
+    <table align="center">
+      <tr>
+        <td align="center" valign="middle"><img src="assets/phase1_time_of_day_invalid.png" alt="time_of_day_invalid" width="400"></td>
+        <td align="center" valign="middle"><img src="assets/phase1_time_of_day_invalid_error.png" alt="time_of_day_invalid_error" width="800"></td>
+      </tr>
+      <tr><td colspan="2" align="center"><em>Figure 6: Invalid values in time_of_day and error details</em></td></tr>
+    </table>
 
 - **Resolution Steps (Part 2)**:  
   1. Identified invalid values that could not be parsed.  
@@ -232,11 +227,12 @@
 - **Final Outcome**:  
   A fully standardized **24-hour time column** with invalid values nullified and ready for further profiling in Phase 2.  
 
-  <p align="center">
-    <img src="assets/phase1_time_of_day_resolved.png" alt="time_of_day_resolved" width="400" style="border: 2px solid #ccc; border-radius: 12px; padding: 6px;">
-    <br>
-    <em>Figure 7: Resolved issues in time_of_day field</em>
-  </p>
+    <table align="center">
+      <tr>
+        <td align="center"><img src="assets/phase1_time_of_day_resolved.png" alt="time_of_day_resolved" width="400"></td>
+      </tr>
+      <tr><td align="center"><em>Figure 7: Resolved issues in time_of_day field</em></td></tr>
+    </table>
 
   <sub>[↩️ Back to crime_date](#crime_date---date-format-parsing-with-locale)</sub>
 
@@ -256,11 +252,12 @@
 - **Observation**:  
   Found unwanted special character `â€“` instead of the expected hyphen `-`.  
 
-    <p align="center">
-      <img src="assets/phase1_time_bucket_issue.png" alt="time_bucket_issue" width="400" style="border: 2px solid #ccc; border-radius: 12px; padding: 6px;">
-      <br>
-      <em>Figure 8: Issues in time_bucket field</em>
-    </p>
+    <table align="center">
+      <tr>
+        <td align="center"><img src="assets/phase1_time_bucket_issue.png" alt="time_bucket_issue" width="400"></td>
+      </tr>
+      <tr><td align="center"><em>Figure 8: Issues in time_bucket field</em></td></tr>
+    </table>
 
 - **Assessment**:  
   The presence of hidden/special characters breaks grouping and makes buckets like `Morning â€“ Afternoon` appear as separate from `Morning - Afternoon`.  
@@ -272,11 +269,12 @@
 - **Final Outcome**:  
   Clean, uniform `time_bucket` values without hidden/special characters.  
 
-  <p align="center">
-    <img src="assets/phase1_time_bucket_resolved.png" alt="time_bucket_resolved" width="400" style="border: 2px solid #ccc; border-radius: 12px; padding: 6px;">
-    <br>
-    <em>Figure 9: Resolved issues in time_bucket field</em>
-  </p>
+    <table align="center">
+      <tr>
+        <td align="center"><img src="assets/phase1_time_bucket_resolved.png" alt="time_bucket_resolved" width="400"></td>
+      </tr>
+      <tr><td align="center"><em>Figure 9: Resolved issues in time_bucket field</em></td></tr>
+    </table>
 
   <sub>[↩️ Back to time_of_day](#time_of_day---standardize-to-hhmm-format)</sub>
 
@@ -296,11 +294,12 @@
 - **Observation**:  
   All state names were consistent except one error: `Gujrat` instead of `Gujarat`.  
 
-    <p align="center">
-      <img src="assets/phase1_state_issue.png" alt="state_issue" width="500" style="border: 2px solid #ccc; border-radius: 12px; padding: 6px;">
-      <br>
-      <em>Figure 10: Issues in state field</em>
-    </p>
+    <table align="center">
+      <tr>
+        <td align="center"><img src="assets/phase1_state_issue.png" alt="state_issue" width="500"></td>
+      </tr>
+      <tr><td align="center"><em>Figure 10: Issues in state field</em></td></tr>
+    </table>
 
 
 - **Resolution Steps**:  
@@ -308,11 +307,12 @@
 - **Final Outcome**:  
   Standardized state names across the dataset.  
 
-    <p align="center">
-      <img src="assets/phase1_state_resolved.png" alt="state_resolved" width="400" style="border: 2px solid #ccc; border-radius: 12px; padding: 6px;">
-      <br>
-      <em>Figure 11: Resolved issues in state field</em>
-    </p>
+    <table align="center">
+      <tr>
+        <td align="center"><img src="assets/phase1_state_resolved.png" alt="state_resolved" width="400"></td>
+      </tr>
+      <tr><td align="center"><em>Figure 11: Resolved issues in state field</em></td></tr>
+    </table>
 
   <sub>[↩️ Back to state](#state---spelling-error-fixing)</sub>
 
@@ -335,11 +335,12 @@
   2. Extra spaces in compound words.  
   3. Empty values.
 
-    <p align="center">
-      <img src="assets/phase1_victim_profession_issue.png" alt="victim_profession_issue" width="400" style="border: 2px solid #ccc; border-radius: 12px; padding: 6px;">
-      <br>
-      <em>Figure 12: Issues in victim_profession field</em>
-    </p>
+    <table align="center">
+      <tr>
+        <td align="center"><img src="assets/phase1_victim_profession_issue.png" alt="victim_profession_issue" width="400"></td>
+      </tr>
+      <tr><td align="center"><em>Figure 12: Issues in victim_profession field</em></td></tr>
+    </table>
 
 - **Assessment**:  
   Such inconsistencies would cause fragmented grouping in analysis (e.g., `Student`, `student`, `Stu dent`).  
@@ -352,11 +353,12 @@
 - **Final Outcome**:  
   A clean, consistent `victim_profession` column suitable for aggregation and analysis.
 
-    <p align="center">
-      <img src="assets/phase1_victim_profession_resolved.png" alt="victim_profession_resolved" width="400" style="border: 2px solid #ccc; border-radius: 12px; padding: 6px;">
-      <br>
-      <em>Figure 13: Resolved issues in victim_profession field</em>
-    </p>
+    <table align="center">
+      <tr>
+        <td align="center"><img src="assets/phase1_victim_profession_resolved.png" alt="victim_profession_resolved" width="400"></td>
+      </tr>
+      <tr><td align="center"><em>Figure 13: Resolved issues in victim_profession field</em></td></tr>
+    </table>
 
   <sub>[↩️ Back to victim_profession](#victim_profession---standardized-fuzzy-match)</sub>
 
@@ -379,11 +381,12 @@
   2. Both short & full forms present (`M` / `Male`, `F` / `Female`).  
   3. Blank values present.  
 
-    <p align="center">
-      <img src="assets/phase1_victim_gender_issue.png" alt="victim_gender_issue" width="400" style="border: 2px solid #ccc; border-radius: 12px; padding: 6px;">
-      <br>
-      <em>Figure 14: Issues in victim_gender field</em>
-    </p>
+    <table align="center">
+      <tr>
+        <td align="center"><img src="assets/phase1_victim_gender_issue.png" alt="victim_gender_issue" width="400"></td>
+      </tr>
+      <tr><td align="center"><em>Figure 14: Issues in victim_gender field</em></td></tr>
+    </table>
 
 - **Assessment**:  
   Without standardization, gender-based analysis would fragment across multiple values (e.g., `M` and `Male` treated as different categories).  
@@ -395,12 +398,12 @@
 - **Final Outcome**:  
   Achieved consistent gender values in `M/F/O` format.  
 
-    <p align="center">
-      <img src="assets/phase1_victim_gender_resolved.png" alt="victim_gender_resolved" width="400" style="border: 2px solid #ccc; border-radius: 12px; padding: 6px;">
-      <br>
-      <em>Figure 15: Resolved issues in victim_gender field</em>
-    </p>
-
+    <table align="center">
+      <tr>
+        <td align="center"><img src="assets/phase1_victim_gender_resolved.png" alt="victim_gender_resolved" width="400"></td>
+      </tr>
+      <tr><td align="center"><em>Figure 15: Resolved issues in victim_gender field</em></td></tr>
+    </table>
 
   <sub>[↩️ Back to victim_gender](#victim_gender---standardized-to-mfo)</sub>
 
@@ -422,11 +425,12 @@
   1. Mixed casing.  
   2. Only full forms (`Yes` / `No`) present, but standardization to `Y/N` preferred.  
 
-    <p align="center">
-      <img src="assets/phase1_is_holiday_issue.png" alt="is_holiday_issue" width="400" style="border: 2px solid #ccc; border-radius: 12px; padding: 6px;">
-      <br>
-      <em>Figure 16: Issues in is_holiday field</em>
-    </p>
+    <table align="center">
+      <tr>
+        <td align="center"><img src="assets/phase1_is_holiday_issue.png" alt="is_holiday_issue" width="400"></td>
+      </tr>
+      <tr><td align="center"><em>Figure 16: Issues in is_holiday field</em></td></tr>
+    </table>
 
 - **Assessment**:  
   Using full forms with mixed casing could lead to fragmented filters. A compact `Y/N` coding is cleaner and easier to use in analysis.  
@@ -437,11 +441,12 @@
 - **Final Outcome**:  
   Standardized `is_holiday` field with consistent `Y/N` values.  
 
-    <p align="center">
-      <img src="assets/phase1_is_holiday_resolved.png" alt="is_holiday_resolved" width="400" style="border: 2px solid #ccc; border-radius: 12px; padding: 6px;">
-      <br>
-      <em>Figure 17: Resolved issues in is_holiday field</em>
-    </p>
+    <table align="center">
+      <tr>
+        <td align="center"><img src="assets/phase1_is_holiday_resolved.png" alt="is_holiday_resolved" width="400"></td>
+      </tr>
+      <tr><td align="center"><em>Figure 17: Resolved issues in is_holiday field</em></td></tr>
+    </table>
 
   <sub>[↩️ Back to is_holiday](#is_holiday---standardized-to-yn)</sub>
 
@@ -461,19 +466,21 @@
 - **Observation**:  
   - `victim_income` → Contained ~96% null values.
     
-      <p align="center">
-        <img src="assets/phase1_victim_income_quality.png" alt="victim_income" width="400" style="border: 2px solid #ccc; border-radius: 12px; padding: 6px;">
-        <br>
-        <em>Figure 18: Quality issues in victim_income field</em>
-      </p>
+    <table align="center">
+      <tr>
+        <td align="center"><img src="assets/phase1_victim_income_quality.png" alt="victim_income" width="400"></td>
+      </tr>
+      <tr><td align="center"><em>Figure 18: Quality issues in victim_income field</em></td></tr>
+    </table>
   
   - `remarks` → Free-text, inconsistent, and not useful for analysis.
   
-      <p align="center">
-        <img src="assets/phase1_remarks_quality.png" alt="remarks_quality" width="600" style="border: 2px solid #ccc; border-radius: 12px; padding: 6px;">
-        <br>
-        <em>Figure 19: Quality issues in remarks field</em>
-      </p>
+    <table align="center">
+      <tr>
+        <td align="center"><img src="assets/phase1_remarks_quality.png" alt="remarks_quality" width="600"></td>
+      </tr>
+      <tr><td align="center"><em>Figure 19: Quality issues in remarks field</em></td></tr>
+    </table>
 
 - **Resolution**:  
   Both fields were dropped to keep the dataset lean and relevant.
@@ -614,11 +621,12 @@
 - **Observation**:  
   Found ≈50 duplicate rows in the dataset.
 
-    <p align="center">
-      <img src="assets/phase2_crime_id_issue.png" alt="crime_id_issue" width="600" style="border: 2px solid #ccc; border-radius: 12px; padding: 6px;">
-      <br>
-      <em>Figure 20: Duplicates in crime_id field</em>
-    </p>
+    <table align="center">
+      <tr>
+        <td align="center"><img src="assets/phase2_crime_id_issue.png" alt="crime_id_issue" width="600"></td>
+      </tr>
+      <tr><td align="center"><em>Figure 20: Duplicates in crime_id field</em></td></tr>
+    </table>
 
 - **Resolution Steps**:  
   Applied Table.Distinct to retain only unique crime_id values..  
@@ -626,11 +634,12 @@
 - **Final Outcome**:  
   Cleaned dataset with all duplicates removed. 
 
-    <p align="center">
-      <img src="assets/phase2_crime_id_resolved.png" alt="crime_id_resolved" width="600" style="border: 2px solid #ccc; border-radius: 12px; padding: 6px;">
-      <br>
-      <em>Figure 21: Removed duplicates in crime_id field</em>
-    </p>
+    <table align="center">
+      <tr>
+        <td align="center"><img src="assets/phase2_crime_id_resolved.png" alt="crime_id_resolved" width="600"></td>
+      </tr>
+      <tr><td align="center"><em>Figure 21: Resolved issues in crime_id field</em></td></tr>
+    </table>
 
   <sub>[↩️ Back to crime_id](#crime_id---remove-duplicates)</sub>
 
@@ -649,11 +658,12 @@
 
 - **Observation**:  
   Multiple fields had missing values across age, profession, gender, and time_of_day.  
-  <p align="center">
-    <img src="assets/phase2_missing_values_observation.png" alt="missing_values_observation"  width="800" style="border: 2px solid #ccc; border-radius: 12px; padding: 6px;">
-    <br>
-    <em>Figure 22: Missing Valus</em>
-  </p>
+    <table align="center">
+      <tr>
+        <td align="center"><img src="assets/phase2_missing_values_observation.png" alt="missing_values_observation" width="800"></td>
+      </tr>
+      <tr><td align="center"><em>Figure 22: Missing values</em></td></tr>
+    </table>
 
 - **Resolution Steps**:  
 
@@ -667,11 +677,12 @@
 - **Final Outcome**:  
   All four fields are now complete and standardized.  
 
-    <p align="center">
-      <img src="assets/phase2_missing_values_resolved.png" alt="missing_values_resolved" width="600" style="border: 2px solid #ccc; border-radius: 12px; padding: 6px;">
-      <br>
-      <em>Figure 23: Imputed missing values</em>
-    </p>
+    <table align="center">
+      <tr>
+        <td align="center"><img src="assets/phase2_missing_values_resolved.png" alt="missing_values_resolved" width="800"></td>
+      </tr>
+      <tr><td align="center"><em>Figure 23: Imputed missing values</em></td></tr>
+    </table>
 
     <sub>[↩️ Back to Imputation](#victim_age-victim_profession-victim_gender-time_of_day---imputed)</sub>
 
@@ -689,11 +700,12 @@
 
 - **Observation**:  
   Inconsistent with the **time_bucket** field. Some mismatches detected.  
-    <p align="center">
-      <img src="assets/phase2_time_bucket_validation.png" alt="time_bucket_validation" width="600" style="border: 2px solid #ccc; border-radius: 12px; padding: 6px;">
-      <br>
-      <em>Figure 24: Validation of time_bucket field</em>
-    </p>
+    <table align="center">
+      <tr>
+        <td align="center"><img src="assets/phase2_time_bucket_validation.png" alt="time_bucket_validation" width="600"></td>
+      </tr>
+      <tr><td align="center"><em>Figure 24: Validation of time_bucket field</em></td></tr>
+    </table>
 
 - **Resolution Steps**:  
   1. Validated time against [bucket_start, bucket_end]. 
@@ -717,11 +729,12 @@
 
 - **Observation**:  
   Inconsistent with the **Holiday Lookup 2024** table. Some mismatches detected.  
-    <p align="center">
-      <img src="assets/phase2_is_holiday_validation.png" alt="is_holiday_observation" width="600" style="border: 2px solid #ccc; border-radius: 12px; padding: 6px;">
-      <br>
-      <em>Figure 25: Validation of is_holiday field</em>
-    </p>
+    <table align="center">
+      <tr>
+        <td align="center"><img src="assets/phase2_is_holiday_validation.png" alt="is_holiday_observation" width="600"></td>
+      </tr>
+      <tr><td align="center"><em>Figure 25: Validation of is_holiday field</em></td></tr>
+    </table>
 
 - **Resolution Steps**:  
   1. Performed left join with Holiday Lookup 2024.  
@@ -750,11 +763,12 @@
   Duplicate dates found — same `Date` mapped to multiple holiday names/types.  
   This could cause inconsistencies while validating `is_holiday`.  
 
-    <p align="center">
-      <img src="assets/phase2_holiday_lookup_observation.png" alt="holiday_lookup_observation" width="650" style="border: 2px solid #ccc; border-radius: 12px; padding: 6px;">
-      <br>
-      <em>Figure 26: Holiday lookup observation</em>
-    </p>
+    <table align="center">
+      <tr>
+        <td align="center"><img src="assets/phase2_holiday_lookup_observation.png" alt="holiday_lookup_observation" width="650"></td>
+      </tr>
+      <tr><td align="center"><em>Figure 26: Holiday lookup observation</em></td></tr>
+    </table>
 
 - **Resolution Steps**:  
   1. Loaded `Raw_Holiday_Lookup_2024.csv` into Power Query.  
@@ -768,11 +782,12 @@
 - **Final Outcome**:  
   Cleaned `Holiday Lookup` table with unique dates and consolidated holiday details.  
 
-    <p align="center">
-      <img src="assets/phase2_holiday_lookup_resolved.png" alt="holiday_lookup_resolved" width="650" style="border: 2px solid #ccc; border-radius: 12px; padding: 6px;">
-      <br>
-      <em>Figure 27: Holiday lookup resolved</em>
-    </p>
+    <table align="center">
+      <tr>
+        <td align="center"><img src="assets/phase2_holiday_lookup_resolved.png" alt="holiday_lookup_resolved" width="650"></td>
+      </tr>
+      <tr><td align="center"><em>Figure 27: Holiday lookup resolved</em></td></tr>
+    </table>
 
     <sub>[↩️ Back to Holiday Lookup](#holiday-lookup-2024---reference-table-validation)</sub>
 
@@ -793,21 +808,23 @@
 
     Reference table used for Fuzzy Match to clean and standardize crime_type.<br></br>
 
-    <p align="center">
-      <img src="assets/appendix_standard_crime_type.png" alt="standard_crime_type" width="300" style="border: 2px solid #ccc; border-radius: 12px; padding: 6px;">
-      <br>
-      <em>Figure 28: Appendix A - Standard Crime Types</em>
-    </p>
+    <table align="center">
+      <tr>
+        <td align="center"><img src="assets/appendix_standard_crime_type.png" alt="standard_crime_type" width="300"></td>
+      </tr>
+      <tr><td align="center"><em>Figure 28: Appendix A - Standard Crime Types</em></td></tr>
+    </table>
 
 - **Appendix B**: Standard Professions
 
     Reference table used for Fuzzy Match to clean and standardize victim_profession.<br></br>
 
-    <p align="center">
-      <img src="assets/appendix_standard_professions.png" alt="standard_professions" width="300" style="border: 2px solid #ccc; border-radius: 12px; padding: 6px;">
-      <br>
-      <em>Figure 29: Appendix B - Standard Victim Professions</em>
-    </p>
+    <table align="center">
+      <tr>
+        <td align="center"><img src="assets/appendix_standard_professions.png" alt="standard_professions" width="300"></td>
+      </tr>
+      <tr><td align="center"><em>Figure 29: Appendix B - Standard Victim Professions</em></td></tr>
+    </table>
 
   </details>
 
