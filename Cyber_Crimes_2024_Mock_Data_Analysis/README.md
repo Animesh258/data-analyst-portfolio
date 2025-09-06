@@ -19,11 +19,9 @@ This project demonstrates a complete **data pipeline workflow** — from raw dat
 ┃   ┗ 📜 [README.md](./02_Curated/README.md)  
 ┣ 📂 [03_EDA](./03_EDA)  
 ┃   ┣ 📊 [01_EDA_Cybercrime_2024.xlsx](./03_EDA/01_EDA_Cybercrime_2024.xlsx)  
-┃   ┣ 📝 [02_EDA_Conclusions_Cybercrime_2024.md](./03_EDA/02_EDA_Conclusions_Cybercrime_2024.md)  
 ┃   ┗ 📜 [README.md](./03_EDA/README.md)  
 ┣ 📂 [04_Dashboard](./04_Dashboard)  
 ┃   ┣ 📊 [01_Dashboard_Cybercrime_2024.xlsx](./04_Dashboard/01_Dashboard_Cybercrime_2024.xlsx)  
-┃   ┣ 📝 [02_Dashboard_Insights_Cybercrime_2024.md](./04_Dashboard/02_Dashboard_Insights_Cybercrime_2024.md)  
 ┃   ┗ 📜 [README.md](./04_Dashboard/README.md)  
 ┗ 📜 [README.md](./README.md) 
 
@@ -69,7 +67,7 @@ This project demonstrates a complete **data pipeline workflow** — from raw dat
 ## 📜 Notes
 
 - Dataset is **mock/simulated**, not actual crime data.  
-- Dashboard model (Gold layer in Power Query) → *Work in Progress*.  
+- Dashboard model (Gold layer in Power Query).  
 
 ---
 

@@ -50,11 +50,12 @@ It provides transparency on data generation, structure, and limitations.
   - `Date_formatted` → full date (`01-01-2024`)  
   - `Day` → day of week  
   - `Name_of_Holiday` → holiday name  
-  - `holiday_type` → type of holiday (e.g., Public, Restricted) 
+  - `holiday_type` → type of holiday (e.g., Public, Restricted)  
 
 - **Usage in Project**:  
-  Used **only in data profiling & validation phase** to check if a crime date coincides with a holiday.  
-  Not loaded into staging or final curated dataset.
+  - Initially used only in the **data profiling & validation phase** to cross-check the `is_holiday` flag in the raw crimes dataset.  
+  - Later, the dataset was **promoted to the Curated Layer** (`03_Curated_Holidays_2024.csv`) to serve as a proper **Holiday Dimension (`dim_holidays`)** in the final data model.  
+  - This allows richer analysis (e.g., *holiday-wise crime trends, crime counts by holiday type*), instead of relying only on a Yes/No flag.
 
 ---
 
