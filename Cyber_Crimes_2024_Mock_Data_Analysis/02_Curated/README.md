@@ -835,10 +835,11 @@
 
 ## 📂 Files in this Layer  
 
-| File Name                                   | Description                                    | Format | Location           | Last Updated |
-|---------------------------------------------|------------------------------------------------|--------|--------------------|--------------|
-| 01_DataCleaning_Transformation_Cybercrime_2024.xlsx | Excel file with cleaning & transformation steps | XLSX   | `02_Curated/`      | 05-Sep-2025  |
-| 02_Curated_Cybercrime_2024.csv              | Final curated dataset (post-cleaning)          | CSV    | `02_Curated/`      | 05-Sep-2025  |
+| File Name                                           | Description                                           | Format | Location      | Last Updated |
+|-----------------------------------------------------|-------------------------------------------------------|--------|---------------|--------------|
+| 01_DataCleaning_Transformation_Cybercrime_2024.xlsx | Excel file with cleaning & transformation steps       | XLSX   | `02_Curated/` | 05-Sep-2025  |
+| 02_Curated_Cybercrime_2024.csv                      | Final curated crimes dataset (post-cleaning)          | CSV    | `02_Curated/` | 05-Sep-2025  |
+| 03_Curated_Holidays_2024.csv                        | Cleaned holiday lookup (supporting dimension table)   | CSV    | `02_Curated/` | 06-Sep-2025  |
 
 
 <sub>[⬆️ Back to TOC](#-quick-navigation)</sub>
@@ -859,7 +860,9 @@
 ## ✅ Outcome  
 
 - Staging dataset resolved raw structural issues.  
-- Curated dataset produced as **single trusted source** for downstream analysis.  
+- Curated datasets produced as **trusted sources** for downstream analysis:  
+  - **Curated_Crimes_2024** → main fact table for analysis  
+  - **Curated_Holidays_2024** → supporting dimension table for holiday mapping  
 - Feeds into:  
   - **03_EDA** → data exploration  
   - **04_Dashboard** → final reporting  
