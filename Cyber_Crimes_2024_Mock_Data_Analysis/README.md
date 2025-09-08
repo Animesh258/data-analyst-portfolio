@@ -16,6 +16,7 @@ This project demonstrates a complete **data pipeline workflow** — from raw dat
 ┣ 📂 [02_Curated](./02_Curated)  
 ┃   ┣ 📊 [01_DataCleaning_Transformation_Cybercrime_2024.xlsx](./02_Curated/01_DataCleaning_Transformation_Cybercrime_2024.xlsx)  
 ┃   ┣ 📑 [02_Curated_Cybercrime_2024.csv](./02_Curated/02_Curated_Cybercrime_2024.csv)  
+┃   ┣ 📑 [03_Curated_Holidays_2024.csv](./02_Curated/03_Curated_Holidays_2024.csv)  
 ┃   ┗ 📜 [README.md](./02_Curated/README.md)  
 ┣ 📂 [03_EDA](./03_EDA)  
 ┃   ┣ 📊 [01_EDA_Cybercrime_2024.xlsx](./03_EDA/01_EDA_Cybercrime_2024.xlsx)  
@@ -38,7 +39,7 @@ This project demonstrates a complete **data pipeline workflow** — from raw dat
    - Data cleaning, transformation, and enrichment.  
    - Output in Excel + curated CSV.  
 
-3. **EDA**  
+3. **EDA (SandBox)**  
    - Exploratory Data Analysis in Excel.  
    - Key conclusions documented.  
 
