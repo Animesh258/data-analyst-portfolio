@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Azure Source Layer Icons</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 20px;
+        }
+        h1 {
+            text-align: center;
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+            gap: 15px;
+            margin-top: 20px;
+        }
+        .icon-card {
+            text-align: center;
+            padding: 10px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            transition: box-shadow 0.2s;
+            background: #ffeb3bc2;
+        }
+        .icon-card:hover {
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+        }
+        .icon-card img {
+            width: 60px;
+            height: 60px;
+            margin-bottom: 8px;
+        }
+        .icon-card span {
+            padding-bottom: 20px;
+            font-size: 12px;
+            display: block;
+            word-wrap: break-word;
+        }
+    </style>
+</head>
+<body>
+
+<h1>India States Silhouette</h1>
+
+<div class="grid" id="icon-grid"></div>
+
+<script>
+    // Filtered Source Layer Icons
+    const icons = [
+        { path: 'AndhraPradesh.svg', name: 'Andhra Pradesh' }
+    ];
+
+    const grid = document.getElementById('icon-grid');
+
+    icons.forEach(icon => {
+        const card = document.createElement('div');
+        card.className = 'icon-card';
+
+        const img = document.createElement('img');
+        img.src = icon.path; // Make sure the SVGs are in the same folder or adjust the path
+        img.alt = icon.name;
+        img.title = icon.path;
+
+        const span1 = document.createElement('span');
+        span1.textContent = icon.name;
+
+        card.appendChild(img);
+        card.appendChild(span1);
+        grid.appendChild(card);
+    });
+</script>
