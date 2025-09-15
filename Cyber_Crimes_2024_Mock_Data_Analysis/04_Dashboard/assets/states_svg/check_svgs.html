@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Azure Source Layer Icons</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 20px;
+        }
+        h1 {
+            text-align: center;
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+            gap: 15px;
+            margin-top: 20px;
+        }
+        .icon-card {
+            text-align: center;
+            padding: 10px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            transition: box-shadow 0.2s;
+            background: #ffeb3bc2;
+        }
+        .icon-card:hover {
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+        }
+        .icon-card img {
+            width: 60px;
+            height: 60px;
+            margin-bottom: 8px;
+        }
+        .icon-card span {
+            padding-bottom: 20px;
+            font-size: 12px;
+            display: block;
+            word-wrap: break-word;
+        }
+    </style>
+</head>
+<body>
+
+<h1>India States Silhouette</h1>
+
+<div class="grid" id="icon-grid"></div>
+
+<script>
+    // Filtered Source Layer Icons
+    const icons = [
+        { path: 'AndhraPradesh.svg', name: 'Andhra Pradesh' }
+        ,{ path: 'ArunachalPradesh.svg', name: 'Arunachal Pradesh' }
+        ,{ path: 'Assam.svg', name: 'Assam' }
+        ,{ path: 'Bihar.svg', name: 'Bihar' }
+        ,{ path: 'Chhattisgarh.svg', name: 'Chhattisgarh' }
+        ,{ path: 'Delhi.svg', name: 'Delhi (NCT)' }
+        ,{ path: 'Goa.svg', name: 'Goa' }
+        ,{ path: 'Gujarat.svg', name: 'Gujarat' }
+        ,{ path: 'Haryana.svg', name: 'Haryana' }
+        ,{ path: 'HimachalPradesh.svg', name: 'Himachal Pradesh' }
+        ,{ path: 'Jharkhand.svg', name: 'Jharkhand' }
+        ,{ path: 'Karnataka.svg', name: 'Karnataka' }
+        ,{ path: 'Kerala.svg', name: 'Kerala' }
+        ,{ path: 'MadhyaPradesh.svg', name: 'Madhya Pradesh' }
+        ,{ path: 'Maharashtra.svg', name: 'Maharashtra' }
+        ,{ path: 'Manipur.svg', name: 'Manipur' }
+        ,{ path: 'Meghalaya.svg', name: 'Meghalaya' }
+        ,{ path: 'Mizoram.svg', name: 'Mizoram' }
+        ,{ path: 'Nagaland.svg', name: 'Nagaland' }
+        ,{ path: 'Odisha.svg', name: 'Odisha' }
+        ,{ path: 'Punjab.svg', name: 'Punjab' }
+        ,{ path: 'Rajasthan.svg', name: 'Rajasthan' }
+        ,{ path: 'Sikkim.svg', name: 'Sikkim' }
+        ,{ path: 'TamilNadu.svg', name: 'Tamil Nadu' }
+        ,{ path: 'Telangana.svg', name: 'Telangana' }
+        ,{ path: 'Tripura.svg', name: 'Tripura' }
+        ,{ path: 'Uttarakhand.svg', name: 'Uttarakhand' }
+        ,{ path: 'UttarPradesh.svg', name: 'Uttar Pradesh' }
+        ,{ path: 'WestBengal.svg', name: 'West Bengal' }
+    ];
+
+    const grid = document.getElementById('icon-grid');
+
+    icons.forEach(icon => {
+        const card = document.createElement('div');
+        card.className = 'icon-card';
+
+        const img = document.createElement('img');
+        img.src = icon.path; // Make sure the SVGs are in the same folder or adjust the path
+        img.alt = icon.name;
+        img.title = icon.path;
+
+        const span1 = document.createElement('span');
+        span1.textContent = icon.name;
+
+        card.appendChild(img);
+        card.appendChild(span1);
+        grid.appendChild(card);
+    });
+</script>
