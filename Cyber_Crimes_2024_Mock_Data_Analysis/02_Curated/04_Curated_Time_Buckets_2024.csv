@@ -1,0 +1,6 @@
+﻿time_bucket_code,time_bucket,time_bucket_label,time_bucket_start,time_bucket_end,time_bucket_mid,bucket_symbol,bucket_label_pretty
+L,Late Night (3 AM - 6 AM),Late Night,03:00:00,06:00:00,04:30:00,⛅,Late Night ⛅
+M,Morning (6 AM - 12 PM),Morning,06:00:00,12:00:00,09:00:00,🌙,Morning 🌙
+A,Afternoon (12 PM - 6 PM),Afternoon,12:00:00,18:00:00,15:00:00,☕,Afternoon ☕
+E,Evening (6 PM - 10 PM),Evening,18:00:00,22:00:00,20:00:00,🌞,Evening 🌞
+N,Night (10 PM - 3 AM),Night,22:00:00,03:00:00,00:30:00,☠️,Night ☠️

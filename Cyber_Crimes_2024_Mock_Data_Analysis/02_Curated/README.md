@@ -552,12 +552,18 @@
   <details open>
     <summary> 🛠️ Prep </summary><br></br>
 
-| Derived Field        | Source Fields                        | Notes                                                                    |
-|----------------------|--------------------------------------|--------------------------------------------------------------------------|
-| time_bucket_label    | time_bucket                          | ✅ Extracted readable label (Morning, Evening, etc.).                    |
-| time_bucket_start    | time_bucket                          | ✅ Parsed bucket start time (`hh:mm`).                                   |
-| time_bucket_end      | time_bucket                          | ✅ Parsed bucket end time (`hh:mm`).                                     |
-| time_bucket_mid      | time_bucket_start & time_bucket_end  | ✅ Derived midpoint time → used for imputing missing `time_of_day`.      |
+  📌 **Note:** The following derived fields are **no longer stored in the main cybercrime table**.  
+They are now centralized in a **separate lookup table**, with only `time_bucket_code` retained in the curated cybercrime table.  
+
+| Derived Field        | Source Fields                        | Notes                                                                                   |
+|----------------------|--------------------------------------|-----------------------------------------------------------------------------------------|
+| time_bucket_label    | time_bucket                          | ✅ Extracted readable label (Morning, Evening, etc.).                                   |
+| time_bucket_start    | time_bucket                          | ✅ Parsed bucket start time (`hh:mm`).                                                  |
+| time_bucket_end      | time_bucket                          | ✅ Parsed bucket end time (`hh:mm`).                                                    |
+| time_bucket_mid      | time_bucket_start & time_bucket_end  | ✅ Derived midpoint time → used for imputing missing `time_of_day`.                     |
+| time_bucket_code     | time_bucket                          | ✅ Extracted First Letter for Standardization (M/A/E/N/L).                              |
+| bucket_symbol        | time_bucket_code                     | ✅ Added friendly emoji symbol for visualization.                                       |
+| bucket_label_pretty  | time_bucket_label + bucket_symbol    | ✅ Concatenated for clean chart labels.                                                 |
 
 
 </details>
@@ -837,9 +843,10 @@
 
 | File Name                                           | Description                                           | Format | Location      | Last Updated |
 |-----------------------------------------------------|-------------------------------------------------------|--------|---------------|--------------|
-| 01_DataCleaning_Transformation_Cybercrime_2024.xlsx | Excel file with cleaning & transformation steps       | XLSX   | `02_Curated/` | 05-Sep-2025  |
-| 02_Curated_Cybercrime_2024.csv                      | Final curated crimes dataset (post-cleaning)          | CSV    | `02_Curated/` | 05-Sep-2025  |
-| 03_Curated_Holidays_2024.csv                        | Cleaned holiday lookup (supporting dimension table)   | CSV    | `02_Curated/` | 06-Sep-2025  |
+| 01_DataCleaning_Transformation_Cybercrime_2024.xlsx | Excel file with cleaning & transformation steps       | XLSX   | `02_Curated/` | 17-Sep-2025  |
+| 02_Curated_Cybercrime_2024.csv                      | Final curated crimes dataset (post-cleaning)          | CSV    | `02_Curated/` | 17-Sep-2025  |
+| 03_Curated_Holidays_2024.csv                        | Cleaned holiday lookup (supporting dimension table)   | CSV    | `02_Curated/` | 17-Sep-2025  |
+| 04_Curated_Time_Buckets_2024.csv                    | Derived time bucket lookup (curated dimension table)  | CSV    | `02_Curated/` | 17-Sep-2025  |
 
 
 <sub>[⬆️ Back to TOC](#-quick-navigation)</sub>
@@ -862,7 +869,8 @@
 - Staging dataset resolved raw structural issues.  
 - Curated datasets produced as **trusted sources** for downstream analysis:  
   - **Curated_Crimes_2024** → main fact table for analysis  
-  - **Curated_Holidays_2024** → supporting dimension table for holiday mapping  
+  - **Curated_Holidays_2024** → supporting dimension table for holiday mapping
+  - **Curated_Time_Buckets_2024** → supporting dimension table for time bucket mapping  
 - Feeds into:  
   - **03_EDA** → data exploration  
   - **04_Dashboard** → final reporting  
