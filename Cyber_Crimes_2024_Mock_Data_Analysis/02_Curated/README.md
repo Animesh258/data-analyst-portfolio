@@ -841,13 +841,15 @@ They are now centralized in a **separate lookup table**, with only `time_bucket_
 
 ## 📂 Files in this Layer  
 
-| File Name                                           | Description                                           | Format | Location      | Last Updated |
-|-----------------------------------------------------|-------------------------------------------------------|--------|---------------|--------------|
-| 01_DataCleaning_Transformation_Cybercrime_2024.xlsx | Excel file with cleaning & transformation steps       | XLSX   | `02_Curated/` | 17-Sep-2025  |
-| 02_Curated_Cybercrime_2024.csv                      | Final curated crimes dataset (post-cleaning)          | CSV    | `02_Curated/` | 17-Sep-2025  |
-| 03_Curated_Holidays_2024.csv                        | Cleaned holiday lookup (supporting dimension table)   | CSV    | `02_Curated/` | 17-Sep-2025  |
-| 04_Curated_Time_Buckets_2024.csv                    | Derived time bucket lookup (curated dimension table)  | CSV    | `02_Curated/` | 17-Sep-2025  |
+| File Name                                           | Description                                           | Format | Location      |
+|-----------------------------------------------------|-------------------------------------------------------|--------|---------------|
+| 01_DataCleaning_Transformation_Cybercrime_2024.xlsx | Excel file with cleaning & transformation steps       | XLSX   | `02_Curated/` |
+| 02_Curated_Cybercrime_2024.csv                      | Final curated crimes dataset (post-cleaning)          | CSV    | `02_Curated/` |
+| 03_Curated_Holidays_2024.csv                        | Cleaned holiday lookup (supporting dimension table)   | CSV    | `02_Curated/` |
+| 04_Curated_Time_Buckets_2024.csv                    | Derived time bucket lookup (curated dimension table)  | CSV    | `02_Curated/` |
+| README.md                                           | Documentation (this document)                         | md     | `02_Curated/` |
 
+> ℹ️ **Note:** An `assets/` folder exists in this directory to store images and screenshots referenced in this README. It is not part of the analysis workflow, so it is intentionally excluded from the above file listing.  
 
 <sub>[⬆️ Back to TOC](#-quick-navigation)</sub>
 
@@ -873,7 +875,7 @@ They are now centralized in a **separate lookup table**, with only `time_bucket_
   - **Curated_Time_Buckets_2024** → supporting dimension table for time bucket mapping  
 - Feeds into:  
   - **03_EDA** → data exploration  
-  - **04_Dashboard** → final reporting  
+  - **04_Dashboard** → data model preparation for final reporting  
 
 <sub>[⬆️ Back to TOC](#-quick-navigation)</sub>
 
