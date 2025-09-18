@@ -18,7 +18,7 @@
   <summary>🧭 <i>Jump to Section</i></summary>  
 
 - [📊 Workbook Pages & Structure](#-workbook-pages--structure)  
-- [🗄️ Data Model (Star Schema)](#-data-model-sheets-star-schema)  
+- [🛢️ Data Model (Star Schema)](#%EF%B8%8F-data-model-star-schema)  
 - [🎛️ Interactivity & Features](#%EF%B8%8F-interactivity--features)  
 - [🔗 Relationship with Other Layers](#-relationship-with-other-layers)  
 - [📂 Files in this Layer](#-files-in-this-layer)  
@@ -57,6 +57,9 @@
 ### 🤫 Hidden Utility Sheets  
 - **🚫 state_lookup** → Hidden sheet for dynamic state silhouette selection (used in most/least affected state visuals).  
 
+
+<sub>[⬆️ Back to TOC](#-quick-navigation)</sub>
+
 ---  
 
 ## 🛢️ Data Model (Star Schema)  
@@ -76,7 +79,7 @@ The **dashboard layer is powered by a star schema model**, developed in the Powe
 
   <table align="center">
     <tr>
-      <td align="center"><img src="assets/gold_layer_data_model_start_schma.png" alt="Data Model Diagram" width="700"></td>
+      <td align="center"><img src="assets/data_model_diagram.png" alt="Data Model Diagram" width="700"></td>
     </tr>
     <tr><td align="center"><em>Figure 1: Data Model (Start Schema Diagram)</em></td></tr>
   </table>
@@ -85,6 +88,9 @@ This design ensures:
 - High **query performance** and optimized aggregation.  
 - **Clear separation** between facts and dimensions.  
 - Alignment with **Gold Layer principles** of Medallion Architecture.  
+
+
+<sub>[⬆️ Back to TOC](#-quick-navigation)</sub>
 
 ---  
 
@@ -95,6 +101,9 @@ This design ensures:
 - **Navigation**: Back-to-home icons, cross-page jumps.  
 - **Dynamic KPIs**: Auto-adjust with slicer context.  
 
+
+<sub>[⬆️ Back to TOC](#-quick-navigation)</sub>
+
 ---  
 
 ## 🔗 Relationship with Other Layers  
@@ -102,6 +111,9 @@ This design ensures:
 - **Raw Layer (🥉 Bronze)** → Original unprocessed data  (No direct relationship).  
 - **Curated Layer (🥈 Silver)** → Cleaned & standardized datasets, serving as inputs to the model.  
 - **EDA Layer (⚪ Sandbox, in-progress)** → Explains the **justification for design choices** (KPIs, slicers, charts) made in this dashboard layer.  
+
+
+<sub>[⬆️ Back to TOC](#-quick-navigation)</sub>
 
 ---  
 
@@ -114,6 +126,9 @@ This design ensures:
 
 > ℹ️ **Note:** An `assets/` folder exists in this directory to store images and screenshots referenced in this README. It is not part of the analysis workflow, so it is intentionally excluded from the above file listing.  
 
+
+<sub>[⬆️ Back to TOC](#-quick-navigation)</sub>
+
 ---  
 
 ## 🚧 Assumptions & Limitations  
@@ -122,6 +137,9 @@ This design ensures:
 - Dataset (~1,000 mock rows) is scaled for demonstration; real-world scenarios may need **Power BI / SQL integration** for scale.  
 - No automated refresh pipeline configured (manual updates required).  
 
+
+<sub>[⬆️ Back to TOC](#-quick-navigation)</sub>
+
 ---  
 
 ## ✅ Outcome  
@@ -129,4 +147,8 @@ This design ensures:
 - A **Gold Layer** that combines a **star schema data model** with multiple **interactive dashboards**.  
 - Delivers **business-ready insights** by leveraging the trusted curated datasets modeled into facts and dimensions.  
 - Serves as the **final consumption and decision-support layer** in the Medallion-inspired architecture.  
+
+
+<sub>[⬆️ Back to TOC](#-quick-navigation)</sub>
+
 ---
