@@ -11,15 +11,15 @@
   2. **Presentation dashboards** (Excel-based) for business consumption.
 
 
----s
+---
 ## 📑 Quick Navigation  
 
 <details open>  
   <summary>🧭 <i>Jump to Section</i></summary>  
 
-- [📊 Pages & Structure](#-pages--structure)  
-- [🗄️ Data Model (Star Schema)](#-data-model-star-schema)  
-- [🎛️ Interactivity & Features](#-interactivity--features)  
+- [📊 Workbook Pages & Structure](#-workbook-pages--structure)  
+- [🗄️ Data Model (Star Schema)](#-data-model-sheets-star-schema)  
+- [🎛️ Interactivity & Features](#%EF%B8%8F-interactivity--features)  
 - [🔗 Relationship with Other Layers](#-relationship-with-other-layers)  
 - [📂 Files in this Layer](#-files-in-this-layer)  
 - [🚧 Assumptions & Limitations](#-assumptions--limitations)  
@@ -28,7 +28,9 @@
 </details>  
 
 ---  
-## 📊 Dashboard Pages & Structure  (Please refer to the sheet details below)
+## 📊 Workbook Pages & Structure
+
+📌 *Refer to the sheet details below.*  
 
 ### ⚡ Entry Point  
 - **🏠 Dashboard_Home** → Visual landing page with navigation links to all other sheets (except hidden ones); designed to mimic a website homepage.  
@@ -74,7 +76,7 @@ The **dashboard layer is powered by a star schema model**, developed in the Powe
 
   <table align="center">
     <tr>
-      <td align="center"><img src="assets/gold_layer_data_model_start_schma.png" alt="crime_type_issue" width="700"></td>
+      <td align="center"><img src="assets/gold_layer_data_model_start_schma.png" alt="Data Model Diagram" width="700"></td>
     </tr>
     <tr><td align="center"><em>Figure 1: Data Model (Start Schema Diagram)</em></td></tr>
   </table>
