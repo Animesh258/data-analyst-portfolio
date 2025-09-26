@@ -512,14 +512,14 @@
 
 | Field             | Total Count | Distinct Count | Duplicate Rows | Null % | Error % | Note / Next Step                                                                 |
 |-------------------|-------------|----------------|----------------|--------|---------|----------------------------------------------------------------------------------|
-| crime_id          | 1,050       | 1,000          | 50 🚩     | 0%     | 0%      | Expectation: `crime_id` should be unique → Dropped duplicate rows.               |
+| crime_id          | 1,050       | 1,000          | `50` 🚩     | 0%     | 0%      | Expectation: `crime_id` should be unique → Dropped duplicate rows.               |
 | crime_type        | 1,050       | 5              | 1,045          | 0%     | 0%      | OK. Distribution aligned.                                                         |
-| crime_date        | 1,050       | 296            | 754            | 0%     | 0%      | Some repeated dates — expected due to multiple crimes per day.                    |
-| time_of_day       | 1,050       | 457            | 593            | 23% 🚩 | 0%      | Missing values → Impute using derived `time_bucket_mid`.                          |
+| crime_date        | 1,050       | 288            | 762            | 0%     | 0%      | Some repeated dates — expected due to multiple crimes per day.                    |
+| time_of_day       | 1,050       | 457            | 593            | `23%` 🚩 | 0%      | Missing values → Impute using derived `time_bucket_mid`.                          |
 | state             | 1,050       | 18             | 1,032          | 0%     | 0%      | Distribution consistent.                                                          |
-| victim_age        | 1,050       | 53             | 997            | 08%  🚩 | 0%      | Missing → Impute with median.                                                     |
-| victim_profession | 1,050       | 6              | 1,044          | 09%  🚩 | 0%      | Missing → Replace with `"Unknown"`.                                               |
-| victim_gender     | 1,050       | 4              | 1,046          | 20% 🚩 | 0%      | Standardized to F/M/O. Missing values → Impute with `U = Unknown`.                |
+| victim_age        | 1,050       | 53             | 997            | `08%`  🚩 | 0%      | Missing → Impute with median.                                                     |
+| victim_profession | 1,050       | 6              | 1,044          | `09%`  🚩 | 0%      | Missing → Replace with `"Unknown"`.                                               |
+| victim_gender     | 1,050       | 4              | 1,046          | `20%` 🚩 | 0%      | Standardized to `F`/`M`/`O`. Missing values → Impute with `U = Unknown`.                |
 | is_holiday        | 1,050       | 2              | 1,048          | 0%     | 0%      | Validated with Holiday Lookup.                                                    |
 | time_bucket       | 1,050       | 5              | 1,045          | 0%     | 0%      | Validated against time bucket reference.                                          |
 
@@ -537,8 +537,8 @@
 
 | Check Performed        | Method / Reference                                           | Result                                  | Comments                                                       |
 |------------------------|--------------------------------------------------------------|-----------------------------------------|----------------------------------------------------------------|
-| Holiday Flag Validation| Cross-check `crime_date` with `Raw_Holiday_Lookup_2024.csv` | ⚠️ Mismatches detected → Correct: 1013, Incorrect: 111 | ✅ Corrected `is_holiday` flag to align with lookup.              |
-| Time Bucket Validation | Compare `time_of_day` vs assigned `time_bucket`             | ⚠️ Few mismatches found                 | ✅ Replaced `time_of_day` with `time_bucket_mid` for mismatches.  |
+| Holiday Flag Validation| Cross-check `crime_date` with `Raw_Holiday_Lookup_2024.csv` | ⚠️ Mismatches detected</br>&emsp;<span style="color:green;">✔</span> Valid - 912</br>&emsp;<span style="color:red;">✘</span> Invalid - 88| ✅ Corrected `is_holiday` flag to align with lookup.              |
+| Time Bucket Validation | Compare `time_of_day` vs assigned `time_bucket`             | ⚠️ Few mismatches found</br>&emsp;<span style="color:green;">✔</span> Valid - 974</br>&emsp;<span style="color:red;">✘</span> Invalid - 26| ✅ Replaced `time_of_day` with `time_bucket_mid` for mismatches.  |
 
 
 </details>
@@ -557,11 +557,11 @@ They are now centralized in a **separate lookup table**, with only `time_bucket_
 
 | Derived Field        | Source Fields                        | Notes                                                                                   |
 |----------------------|--------------------------------------|-----------------------------------------------------------------------------------------|
-| time_bucket_label    | time_bucket                          | ✅ Extracted readable label (Morning, Evening, etc.).                                   |
+| time_bucket_label    | time_bucket                          | ✅ Extracted readable label (`Morning`, `Evening`, etc.).                                   |
 | time_bucket_start    | time_bucket                          | ✅ Parsed bucket start time (`hh:mm`).                                                  |
 | time_bucket_end      | time_bucket                          | ✅ Parsed bucket end time (`hh:mm`).                                                    |
 | time_bucket_mid      | time_bucket_start & time_bucket_end  | ✅ Derived midpoint time → used for imputing missing `time_of_day`.                     |
-| time_bucket_code     | time_bucket                          | ✅ Extracted First Letter for Standardization (M/A/E/N/L).                              |
+| time_bucket_code     | time_bucket                          | ✅ Extracted First Letter for Standardization (`M`/`A`/`E`/`N`/`L`).                              |
 | bucket_symbol        | time_bucket_code                     | ✅ Added friendly emoji symbol for visualization.                                       |
 | bucket_label_pretty  | time_bucket_label + bucket_symbol    | ✅ Concatenated for clean chart labels.                                                 |
 

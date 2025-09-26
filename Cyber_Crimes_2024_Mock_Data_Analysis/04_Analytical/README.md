@@ -1,11 +1,11 @@
 > 💡 Tip: You can expand/collapse each section using the ▶ arrow.
 
-# 📂 Dashboard Layer 🥇
+# 📂 Analytical Layer 🥇
 
 - This layer is inspired by the **Medellin Architecture "Gold Layer"** principle, ensuring a trusted, consumption-ready dataset.
 - In this layer, the curated datasets are integrated into a **star schema** data model.
 - The **data model (fact and dimension tables)** serves as the backbone for all analytics in this project.
-- On top of this model, interactive dashboards are built to present KPIs, charts, and visual storytelling for stakeholders.
+- On top of this model, **interactive dashboards** are built to present KPIs, charts, and visual storytelling for stakeholders.
 - This layer therefore combines both::
   1. A **semantic model (star schema)** for efficient Analysis.
   2. **Presentation dashboards** (Excel-based) for business consumption.
@@ -33,7 +33,7 @@
 📌 *Refer to the sheet details below.*  
 
 ### ⚡ Entry Point  
-- **🏠 Dashboard_Home** → Visual landing page with navigation links to all other sheets (except hidden ones); designed to mimic a website homepage.  
+- **🏠 Home** → Visual landing page with navigation links to all other sheets (except hidden ones); designed to mimic a website homepage.  
 
 ### 💹 Dashboard Pages  
 - **📈 Dashboard_Overview** → High-level summary of overall crime trends with KPIs and time-series charts.  
@@ -64,7 +64,7 @@
 
 ## 🛢️ Data Model (Star Schema)  
 
-The **dashboard layer is powered by a star schema model**, developed in the Power Pivot editor.  
+The **Analytical layer is powered by a star schema model**, developed in the Power Pivot editor.  
 
 - **Fact Table**  
   - `fct_cybercrimes` → Central transaction table containing reported cybercrime events.  
@@ -110,7 +110,7 @@ This design ensures:
 
 - **Raw Layer (🥉 Bronze)** → Original unprocessed data  (No direct relationship).  
 - **Curated Layer (🥈 Silver)** → Cleaned & standardized datasets, serving as inputs to the model.  
-- **EDA Layer (⚪ Sandbox, in-progress)** → Explains the **justification for design choices** (KPIs, slicers, charts) made in this dashboard layer.  
+- **EDA Layer (⚪ Sandbox, in-progress)** → Explains the **justification for design choices** (KPIs, slicers, charts) made in this Analytical layer.  
 
 
 <sub>[⬆️ Back to TOC](#-quick-navigation)</sub>
@@ -121,8 +121,8 @@ This design ensures:
 
 | File Name                           | Description                                           | Format | Location        |
 |-------------------------------------|-------------------------------------------------------|--------|-----------------|
-| 01_Dashboard_Cybercrime_2024.xlsx   | Final Excel dashboard (with star schema model)        | XLSX   | `04_Dashboard/` |
-| README.md                           | Documentation (this document)                         | md     | `04_Dashboard/` |
+| 01_Analytical_Cybercrime_2024.xlsx  | Final Excel Dashboards (with star schema model)       | XLSX   | `04_Analytical/` |
+| README.md                           | Documentation (this document)                         | md     | `04_Analytical/` |
 
 > ℹ️ **Note:** An `assets/` folder exists in this directory to store images and screenshots referenced in this README. It is not part of the analysis workflow, so it is intentionally excluded from the above file listing.  
 
@@ -133,7 +133,7 @@ This design ensures:
 
 ## 🚧 Assumptions & Limitations  
 
-- Dashboard optimized for **Excel 2024+**.  
+- Dashboards are optimized for **Excel 2024+**.  
 - Dataset (~1,000 mock rows) is scaled for demonstration; real-world scenarios may need **Power BI / SQL integration** for scale.  
 - No automated refresh pipeline configured (manual updates required).  
 

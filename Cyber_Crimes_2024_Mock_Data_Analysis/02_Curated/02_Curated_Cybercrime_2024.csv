@@ -1,280 +1,280 @@
 ﻿crime_id,crime_type,crime_date,state,time_bucket_code,victim_age,victim_profession,victim_gender,is_holiday,time_of_day
-1,Online Scam,31-03-2024,Madhya Pradesh,M,44,Homemaker,O,Y,09:45:00
+1,Online Scam,15-08-2024,Madhya Pradesh,M,44,Homemaker,O,Y,09:45:00
 2,Identity Theft,01-10-2024,Karnataka,A,49,Unknown,F,N,15:59:00
-3,Online Scam,05-04-2024,Gujarat,E,31,Student,F,Y,21:00:00
-4,Malware Attack,05-04-2024,Assam,A,25,Business,F,Y,15:00:00
-5,Credit Card Fraud,17-10-2024,Bihar,L,24,Student,M,Y,03:07:00
-6,Malware Attack,02-11-2024,Maharashtra,M,44,Homemaker,M,Y,06:00:00
+3,Online Scam,25-08-2024,Gujarat,E,31,Student,F,N,21:00:00
+4,Malware Attack,02-10-2024,Assam,A,25,Business,F,Y,15:00:00
+5,Credit Card Fraud,10-11-2024,Bihar,L,24,Student,M,N,03:07:00
+6,Malware Attack,07-09-2024,Maharashtra,M,44,Homemaker,M,Y,06:00:00
 7,Identity Theft,03-04-2024,Karnataka,A,33,Student,M,N,13:18:00
-8,Credit Card Fraud,03-11-2024,Gujarat,N,18,Unemployed,U,Y,00:30:00
+8,Credit Card Fraud,26-08-2024,Gujarat,N,18,Unemployed,U,Y,00:30:00
 9,Identity Theft,08-10-2024,Karnataka,L,52,Homemaker,M,N,04:30:00
 10,Credit Card Fraud,04-10-2024,Maharashtra,N,32,Business,U,N,01:00:00
-11,Malware Attack,09-12-2024,Bihar,N,53,Unemployed,F,N,01:00:00
-12,Malware Attack,31-03-2024,Maharashtra,M,63,Homemaker,F,Y,07:00:00
+11,Malware Attack,08-12-2024,Bihar,N,53,Unemployed,F,N,01:00:00
+12,Malware Attack,07-09-2024,Maharashtra,M,63,Homemaker,F,Y,07:00:00
 13,Credit Card Fraud,04-05-2024,Uttar Pradesh,N,49,Unemployed,O,N,00:15:00
-14,Phishing,09-04-2024,Delhi (NCT),A,38,Business,U,Y,12:36:00
+14,Phishing,03-11-2024,Delhi (NCT),A,38,Business,U,Y,12:36:00
 15,Identity Theft,23-11-2024,Gujarat,N,44,Student,M,N,00:30:00
 16,Credit Card Fraud,06-09-2024,Uttar Pradesh,E,24,Unemployed,M,N,19:57:00
 17,Malware Attack,07-09-2024,Telangana,L,44,Service Holder,F,Y,03:31:00
-18,Malware Attack,05-04-2024,Uttar Pradesh,M,30,Homemaker,M,Y,09:00:00
-19,Identity Theft,04-01-2024,Tamil Nadu,M,21,Student,O,N,08:05:00
+18,Malware Attack,26-08-2024,Uttar Pradesh,M,30,Homemaker,M,Y,09:00:00
+19,Identity Theft,07-01-2024,Tamil Nadu,M,21,Student,O,N,08:05:00
 20,Credit Card Fraud,31-08-2024,Telangana,A,44,Service Holder,M,N,15:25:00
-21,Malware Attack,17-04-2024,Karnataka,A,30,Student,O,Y,14:09:00
-22,Credit Card Fraud,15-02-2024,Karnataka,L,38,Business,O,N,03:09:00
+21,Malware Attack,14-01-2024,Karnataka,A,30,Student,O,Y,14:09:00
+22,Credit Card Fraud,18-02-2024,Karnataka,L,38,Business,O,N,03:09:00
 23,Phishing,13-10-2024,Delhi (NCT),M,44,Student,F,N,09:27:00
-24,Identity Theft,23-05-2024,Delhi (NCT),A,61,Unknown,M,Y,15:00:00
+24,Identity Theft,31-10-2024,Delhi (NCT),A,61,Unknown,M,Y,15:00:00
 25,Credit Card Fraud,23-11-2024,Karnataka,E,39,Homemaker,F,N,18:15:00
-26,Credit Card Fraud,25-03-2024,Tamil Nadu,A,58,Unemployed,O,Y,15:00:00
+26,Credit Card Fraud,25-12-2024,Tamil Nadu,A,58,Unemployed,O,Y,15:00:00
 27,Malware Attack,31-10-2024,Delhi (NCT),N,44,Business,M,Y,00:03:00
 28,Credit Card Fraud,01-06-2024,West Bengal,N,20,Business,F,N,22:59:00
 29,Malware Attack,19-08-2024,Maharashtra,L,65,Student,M,Y,03:00:00
-30,Identity Theft,27-06-2024,Maharashtra,A,27,Service Holder,F,N,15:00:00
+30,Identity Theft,30-06-2024,Maharashtra,A,27,Service Holder,F,N,15:00:00
 31,Credit Card Fraud,13-07-2024,Telangana,N,44,Service Holder,F,N,23:00:00
 32,Online Scam,10-07-2024,West Bengal,N,47,Business,O,N,00:30:00
 33,Online Scam,06-08-2024,Uttar Pradesh,E,36,Service Holder,M,N,20:00:00
-34,Identity Theft,17-06-2024,Delhi (NCT),N,18,Student,U,Y,00:30:00
-35,Phishing,10-06-2024,Rajasthan,A,21,Student,U,N,13:06:00
+34,Identity Theft,03-11-2024,Delhi (NCT),N,18,Student,U,Y,00:30:00
+35,Phishing,09-06-2024,Rajasthan,A,21,Student,U,N,13:06:00
 36,Online Scam,02-04-2024,Delhi (NCT),N,37,Unemployed,M,N,22:54:00
-37,Online Scam,07-07-2024,Tamil Nadu,N,26,Service Holder,F,Y,22:31:00
-38,Credit Card Fraud,25-07-2024,Telangana,N,38,Homemaker,F,N,22:34:00
-39,Online Scam,29-08-2024,Maharashtra,N,47,Unknown,M,N,00:30:00
-40,Online Scam,21-04-2024,Telangana,A,70,Unemployed,F,Y,13:58:00
+37,Online Scam,15-09-2024,Tamil Nadu,N,26,Service Holder,F,Y,22:31:00
+38,Credit Card Fraud,28-07-2024,Telangana,N,38,Homemaker,F,N,22:34:00
+39,Online Scam,01-09-2024,Maharashtra,N,47,Unknown,M,N,00:30:00
+40,Online Scam,14-01-2024,Telangana,A,70,Unemployed,F,Y,13:58:00
 41,Online Scam,01-01-2024,Delhi (NCT),A,44,Unemployed,O,Y,15:15:00
-42,Identity Theft,16-09-2024,Bihar,N,32,Unemployed,U,Y,23:11:00
+42,Identity Theft,07-11-2024,Bihar,N,32,Unemployed,U,Y,23:11:00
 43,Credit Card Fraud,19-10-2024,Delhi (NCT),E,60,Homemaker,F,N,20:00:00
 44,Online Scam,06-09-2024,Karnataka,E,44,Service Holder,M,N,18:44:00
 45,Identity Theft,08-05-2024,Assam,E,46,Business,F,Y,20:16:00
 46,Credit Card Fraud,17-08-2024,Maharashtra,N,48,Student,F,N,02:55:00
 47,Malware Attack,30-11-2024,Uttar Pradesh,E,22,Business,U,N,21:00:00
-48,Malware Attack,18-07-2024,West Bengal,N,25,Unemployed,U,N,23:07:00
+48,Malware Attack,21-07-2024,West Bengal,N,25,Unemployed,U,N,23:07:00
 49,Malware Attack,31-10-2024,Haryana,A,44,Unemployed,F,Y,15:00:00
-50,Malware Attack,08-04-2024,Madhya Pradesh,E,44,Unknown,O,N,20:00:00
-51,Malware Attack,11-04-2024,Tamil Nadu,A,55,Business,F,Y,15:00:00
+50,Malware Attack,07-04-2024,Madhya Pradesh,E,44,Unknown,O,N,20:00:00
+51,Malware Attack,14-04-2024,Tamil Nadu,A,55,Business,F,Y,15:00:00
 52,Phishing,25-10-2024,West Bengal,A,69,Student,F,N,15:08:00
-53,Phishing,20-10-2024,Telangana,E,69,Student,U,Y,18:18:00
+53,Phishing,09-04-2024,Telangana,E,69,Student,U,Y,18:18:00
 54,Identity Theft,02-07-2024,Karnataka,N,44,Unemployed,U,N,00:30:00
 55,Malware Attack,13-10-2024,Karnataka,M,41,Service Holder,U,N,07:44:00
-56,Credit Card Fraud,10-10-2024,Uttar Pradesh,N,44,Unemployed,M,Y,23:00:00
+56,Credit Card Fraud,12-10-2024,Uttar Pradesh,N,44,Unemployed,M,Y,23:00:00
 57,Phishing,02-11-2024,Gujarat,N,24,Homemaker,U,Y,23:46:00
-58,Malware Attack,13-04-2024,West Bengal,E,53,Homemaker,U,Y,20:19:00
+58,Malware Attack,10-10-2024,West Bengal,E,53,Homemaker,U,Y,20:19:00
 59,Credit Card Fraud,20-02-2024,Karnataka,N,44,Service Holder,F,N,02:44:00
-60,Online Scam,13-01-2024,Maharashtra,M,47,Unknown,F,Y,09:00:00
+60,Online Scam,07-09-2024,Maharashtra,M,47,Unknown,F,Y,09:00:00
 61,Malware Attack,22-05-2024,Assam,N,54,Unemployed,M,N,22:11:00
-62,Online Scam,13-04-2024,Madhya Pradesh,N,30,Student,O,Y,23:32:00
+62,Online Scam,26-01-2024,Madhya Pradesh,N,30,Student,O,Y,23:32:00
 63,Malware Attack,06-03-2024,Bihar,L,27,Business,U,Y,04:02:00
-64,Phishing,26-12-2024,Bihar,A,22,Business,F,Y,12:58:00
-65,Identity Theft,10-10-2024,Delhi (NCT),A,44,Service Holder,F,Y,15:59:00
-66,Phishing,12-12-2024,Karnataka,A,31,Unknown,F,N,15:38:00
-67,Online Scam,08-03-2024,Uttar Pradesh,N,48,Service Holder,U,Y,00:32:00
-68,Malware Attack,09-04-2024,Tamil Nadu,N,30,Student,F,Y,23:15:00
+64,Phishing,07-11-2024,Bihar,A,22,Business,F,Y,12:58:00
+65,Identity Theft,25-03-2024,Delhi (NCT),A,44,Service Holder,F,Y,15:59:00
+66,Phishing,15-12-2024,Karnataka,A,31,Unknown,F,N,15:38:00
+67,Online Scam,12-10-2024,Uttar Pradesh,N,48,Service Holder,U,Y,00:32:00
+68,Malware Attack,15-09-2024,Tamil Nadu,N,30,Student,F,Y,23:15:00
 69,Phishing,25-03-2024,Delhi (NCT),A,49,Student,F,Y,16:52:00
-70,Phishing,23-05-2024,Rajasthan,N,38,Student,F,Y,23:21:00
+70,Phishing,31-10-2024,Rajasthan,N,38,Student,F,Y,23:21:00
 71,Phishing,10-04-2024,Tamil Nadu,A,57,Business,F,N,15:00:00
-72,Identity Theft,15-09-2024,Rajasthan,N,58,Unemployed,M,Y,23:00:00
+72,Identity Theft,15-08-2024,Rajasthan,N,58,Unemployed,M,Y,23:00:00
 73,Online Scam,30-04-2024,Uttar Pradesh,N,52,Student,U,N,02:00:00
-74,Online Scam,03-11-2024,Tamil Nadu,N,62,Student,F,Y,02:00:00
+74,Online Scam,07-09-2024,Tamil Nadu,N,62,Student,F,Y,02:00:00
 75,Online Scam,14-04-2024,Rajasthan,E,36,Service Holder,M,Y,20:16:00
-76,Malware Attack,03-10-2024,West Bengal,E,18,Service Holder,F,N,19:08:00
+76,Malware Attack,06-10-2024,West Bengal,E,18,Service Holder,F,N,19:08:00
 77,Malware Attack,03-08-2024,Delhi (NCT),E,44,Student,U,N,20:00:00
-78,Malware Attack,14-01-2024,Delhi (NCT),N,69,Student,F,Y,00:30:00
+78,Malware Attack,25-03-2024,Delhi (NCT),N,69,Student,F,Y,00:30:00
 79,Identity Theft,11-04-2024,West Bengal,M,44,Business,F,Y,10:00:00
-80,Phishing,17-10-2024,Delhi (NCT),E,42,Student,F,Y,21:55:00
-81,Online Scam,14-03-2024,West Bengal,N,58,Homemaker,M,N,01:07:00
-82,Credit Card Fraud,09-04-2024,Gujarat,E,63,Homemaker,F,Y,21:00:00
-83,Online Scam,21-10-2024,Haryana,N,37,Service Holder,F,N,22:25:00
-84,Credit Card Fraud,18-04-2024,Telangana,N,54,Student,M,N,22:30:00
+80,Phishing,03-11-2024,Delhi (NCT),E,42,Student,F,Y,21:55:00
+81,Online Scam,17-03-2024,West Bengal,N,58,Homemaker,M,N,01:07:00
+82,Credit Card Fraud,26-08-2024,Gujarat,E,63,Homemaker,F,Y,21:00:00
+83,Online Scam,20-10-2024,Haryana,N,37,Service Holder,F,Y,22:25:00
+84,Credit Card Fraud,21-04-2024,Telangana,N,54,Student,M,Y,22:30:00
 85,Identity Theft,23-08-2024,West Bengal,N,21,Service Holder,M,N,23:00:00
 86,Malware Attack,31-10-2024,Maharashtra,M,39,Student,O,Y,10:00:00
 87,Online Scam,04-12-2024,Odisha,L,60,Student,F,N,04:30:00
 88,Phishing,05-10-2024,Telangana,E,43,Unemployed,F,N,20:33:00
 89,Malware Attack,13-12-2024,Karnataka,E,61,Business,M,N,20:00:00
-90,Identity Theft,13-04-2024,Telangana,E,34,Student,O,Y,19:08:00
+90,Identity Theft,09-04-2024,Telangana,E,34,Student,O,Y,19:08:00
 91,Malware Attack,01-12-2024,Uttar Pradesh,L,53,Student,F,N,04:30:00
-92,Phishing,24-12-2024,Uttar Pradesh,N,46,Unemployed,U,Y,01:25:00
-93,Online Scam,15-09-2024,Maharashtra,N,23,Student,M,Y,02:00:00
-94,Phishing,10-10-2024,Karnataka,N,49,Homemaker,M,Y,00:30:00
+92,Phishing,26-08-2024,Uttar Pradesh,N,46,Unemployed,U,Y,01:25:00
+93,Online Scam,07-09-2024,Maharashtra,N,23,Student,M,Y,02:00:00
+94,Phishing,18-08-2024,Karnataka,N,49,Homemaker,M,N,00:30:00
 95,Identity Theft,08-06-2024,Maharashtra,N,53,Service Holder,O,N,01:23:00
-96,Malware Attack,08-01-2024,Bihar,E,64,Homemaker,M,N,21:44:00
+96,Malware Attack,07-01-2024,Bihar,E,64,Homemaker,M,N,21:44:00
 97,Credit Card Fraud,14-09-2024,Tamil Nadu,N,57,Business,U,N,23:52:00
 98,Online Scam,07-12-2024,Maharashtra,E,27,Unknown,M,N,19:46:00
 99,Identity Theft,19-04-2024,Punjab,N,55,Unemployed,U,N,23:11:00
 100,Online Scam,26-06-2024,Haryana,N,66,Service Holder,F,N,23:40:00
-101,Malware Attack,06-03-2024,Karnataka,A,63,Homemaker,M,Y,15:44:00
+101,Malware Attack,14-01-2024,Karnataka,A,63,Homemaker,M,Y,15:44:00
 102,Malware Attack,29-12-2024,Delhi (NCT),M,27,Student,F,N,06:58:00
-103,Malware Attack,31-10-2024,Assam,A,42,Homemaker,U,Y,15:00:00
-104,Credit Card Fraud,05-02-2024,Uttar Pradesh,E,27,Service Holder,F,N,20:00:00
-105,Identity Theft,21-04-2024,Uttar Pradesh,N,37,Unemployed,F,Y,00:43:00
-106,Identity Theft,04-11-2024,Uttar Pradesh,N,63,Business,O,N,00:06:00
-107,Identity Theft,17-07-2024,Maharashtra,A,42,Service Holder,O,Y,15:00:00
+103,Malware Attack,03-11-2024,Assam,A,42,Homemaker,U,Y,15:00:00
+104,Credit Card Fraud,04-02-2024,Uttar Pradesh,E,27,Service Holder,F,N,20:00:00
+105,Identity Theft,12-10-2024,Uttar Pradesh,N,37,Unemployed,F,Y,00:43:00
+106,Identity Theft,03-11-2024,Uttar Pradesh,N,63,Business,O,Y,00:06:00
+107,Identity Theft,07-09-2024,Maharashtra,A,42,Service Holder,O,Y,15:00:00
 108,Online Scam,07-11-2024,Uttar Pradesh,A,61,Service Holder,U,Y,16:31:00
-109,Online Scam,20-10-2024,Gujarat,E,34,Student,M,Y,20:00:00
-110,Online Scam,25-04-2024,Telangana,L,37,Unemployed,F,N,05:00:00
-111,Online Scam,23-05-2024,Karnataka,N,35,Homemaker,F,Y,00:26:00
-112,Phishing,22-04-2024,Jharkhand,E,27,Unemployed,O,N,20:49:00
+109,Online Scam,02-11-2024,Gujarat,E,34,Student,M,Y,20:00:00
+110,Online Scam,28-04-2024,Telangana,L,37,Unemployed,F,N,05:00:00
+111,Online Scam,14-01-2024,Karnataka,N,35,Homemaker,F,Y,00:26:00
+112,Phishing,21-04-2024,Jharkhand,E,27,Unemployed,O,Y,20:49:00
 113,Online Scam,18-06-2024,Maharashtra,E,34,Service Holder,M,N,20:00:00
-114,Credit Card Fraud,23-05-2024,Telangana,N,57,Service Holder,F,Y,00:30:00
-115,Online Scam,13-04-2024,Telangana,A,30,Unknown,F,Y,13:08:00
+114,Credit Card Fraud,09-04-2024,Telangana,N,57,Service Holder,F,Y,00:30:00
+115,Online Scam,09-04-2024,Telangana,A,30,Unknown,F,Y,13:08:00
 116,Identity Theft,12-03-2024,Bihar,A,37,Student,F,N,15:43:00
-117,Online Scam,21-04-2024,Telangana,M,38,Student,F,Y,08:05:00
+117,Online Scam,09-04-2024,Telangana,M,38,Student,F,Y,08:05:00
 118,Credit Card Fraud,05-11-2024,Assam,A,33,Student,M,N,13:59:00
-119,Identity Theft,03-10-2024,West Bengal,N,32,Business,U,N,00:30:00
+119,Identity Theft,06-10-2024,West Bengal,N,32,Business,U,N,00:30:00
 120,Identity Theft,16-06-2024,Gujarat,E,21,Unemployed,U,N,20:16:00
 121,Phishing,01-11-2024,Haryana,N,23,Homemaker,M,N,00:30:00
-122,Online Scam,12-02-2024,Telangana,A,21,Service Holder,F,N,14:00:00
+122,Online Scam,11-02-2024,Telangana,A,21,Service Holder,F,N,14:00:00
 123,Phishing,12-06-2024,Punjab,N,43,Student,M,N,23:42:00
 124,Identity Theft,21-05-2024,Gujarat,M,28,Unemployed,F,N,06:16:00
-125,Phishing,11-04-2024,Tamil Nadu,E,38,Unemployed,F,Y,18:09:00
-126,Credit Card Fraud,04-04-2024,Delhi (NCT),M,22,Service Holder,M,N,06:07:00
+125,Phishing,25-12-2024,Tamil Nadu,E,38,Unemployed,F,Y,18:09:00
+126,Credit Card Fraud,07-04-2024,Delhi (NCT),M,22,Service Holder,M,N,06:07:00
 127,Phishing,03-08-2024,Maharashtra,M,46,Unemployed,F,N,07:52:00
 128,Credit Card Fraud,31-10-2024,Gujarat,E,42,Student,M,Y,21:17:00
-129,Online Scam,17-10-2024,Uttar Pradesh,E,41,Unknown,O,Y,20:00:00
+129,Online Scam,26-08-2024,Uttar Pradesh,E,41,Unknown,O,Y,20:00:00
 130,Credit Card Fraud,20-12-2024,Uttar Pradesh,M,59,Business,U,N,10:52:00
-131,Phishing,15-09-2024,Rest,A,51,Student,F,Y,12:44:00
-132,Phishing,17-04-2024,Karnataka,E,27,Unemployed,U,Y,18:00:00
-133,Identity Theft,02-05-2024,Rajasthan,E,30,Unknown,M,N,21:06:00
-134,Credit Card Fraud,11-04-2024,West Bengal,A,35,Business,U,Y,15:09:00
+131,Phishing,26-01-2024,Rest,A,51,Student,F,Y,12:44:00
+132,Phishing,18-08-2024,Karnataka,E,27,Unemployed,U,N,18:00:00
+133,Identity Theft,05-05-2024,Rajasthan,E,30,Unknown,M,N,21:06:00
+134,Credit Card Fraud,14-04-2024,West Bengal,A,35,Business,U,Y,15:09:00
 135,Identity Theft,14-01-2024,Karnataka,E,47,Unemployed,M,Y,20:45:00
 136,Identity Theft,26-08-2024,Delhi (NCT),A,18,Service Holder,F,Y,15:00:00
-137,Credit Card Fraud,19-02-2024,Maharashtra,N,43,Homemaker,F,Y,01:04:00
-138,Identity Theft,09-05-2024,Rajasthan,M,44,Business,U,N,09:00:00
+137,Credit Card Fraud,18-02-2024,Maharashtra,N,43,Homemaker,F,N,01:04:00
+138,Identity Theft,12-05-2024,Rajasthan,M,44,Business,U,N,09:00:00
 139,Phishing,21-01-2024,Karnataka,N,36,Homemaker,M,N,01:00:00
-140,Online Scam,01-04-2024,Jharkhand,L,51,Business,F,N,04:30:00
+140,Online Scam,31-03-2024,Jharkhand,L,51,Business,F,Y,04:30:00
 141,Online Scam,12-06-2024,Haryana,E,64,Business,M,N,21:34:00
 142,Online Scam,27-03-2024,West Bengal,N,51,Homemaker,U,N,01:01:00
-143,Credit Card Fraud,05-02-2024,Uttar Pradesh,E,27,Student,O,N,20:00:00
-144,Identity Theft,13-05-2024,Gujarat,E,26,Unknown,F,N,20:00:00
-145,Malware Attack,14-10-2024,Telangana,E,44,Student,U,N,20:00:00
+143,Credit Card Fraud,04-02-2024,Uttar Pradesh,E,27,Student,O,N,20:00:00
+144,Identity Theft,12-05-2024,Gujarat,E,26,Unknown,F,N,20:00:00
+145,Malware Attack,13-10-2024,Telangana,E,44,Student,U,N,20:00:00
 146,Credit Card Fraud,17-08-2024,West Bengal,N,47,Business,M,N,01:00:00
-147,Credit Card Fraud,13-01-2024,Rajasthan,E,57,Business,U,Y,19:00:00
-148,Identity Theft,17-01-2024,Gujarat,A,44,Business,O,Y,14:37:00
-149,Online Scam,02-12-2024,Gujarat,M,44,Unemployed,M,N,08:00:00
-150,Identity Theft,26-09-2024,Karnataka,E,59,Business,O,N,21:31:00
+147,Credit Card Fraud,26-01-2024,Rajasthan,E,57,Business,U,Y,19:00:00
+148,Identity Theft,15-08-2024,Gujarat,A,44,Business,O,Y,14:37:00
+149,Online Scam,01-12-2024,Gujarat,M,44,Unemployed,M,N,08:00:00
+150,Identity Theft,29-09-2024,Karnataka,E,59,Business,O,N,21:31:00
 151,Identity Theft,01-09-2024,Kerala,E,64,Unknown,U,N,20:00:00
-152,Online Scam,09-04-2024,Rajasthan,E,68,Business,M,Y,19:12:00
+152,Online Scam,19-08-2024,Rajasthan,E,68,Business,M,Y,19:12:00
 153,Credit Card Fraud,14-02-2024,Uttar Pradesh,N,39,Student,F,Y,23:20:00
-154,Online Scam,13-01-2024,Telangana,N,20,Unknown,M,Y,01:12:00
+154,Online Scam,14-01-2024,Telangana,N,20,Unknown,M,Y,01:12:00
 155,Phishing,23-02-2024,Telangana,N,49,Homemaker,U,N,22:54:00
-156,Online Scam,19-08-2024,Maharashtra,A,52,Homemaker,U,Y,13:37:00
+156,Online Scam,18-08-2024,Maharashtra,A,52,Homemaker,U,N,13:37:00
 157,Phishing,12-10-2024,Uttar Pradesh,E,68,Service Holder,M,Y,18:04:00
-158,Credit Card Fraud,27-06-2024,Delhi (NCT),M,68,Service Holder,M,N,09:00:00
-159,Phishing,07-07-2024,Rajasthan,A,54,Service Holder,M,Y,14:51:00
-160,Phishing,25-01-2024,Haryana,M,24,Business,F,Y,10:00:00
+158,Credit Card Fraud,30-06-2024,Delhi (NCT),M,68,Service Holder,M,N,09:00:00
+159,Phishing,18-08-2024,Rajasthan,A,54,Service Holder,M,N,14:51:00
+160,Phishing,14-02-2024,Haryana,M,24,Business,F,Y,10:00:00
 161,Malware Attack,15-08-2024,Telangana,E,47,Business,U,Y,20:00:00
-162,Identity Theft,24-11-2024,Punjab,E,67,Homemaker,U,Y,19:15:00
+162,Identity Theft,13-01-2024,Punjab,E,67,Homemaker,U,Y,19:15:00
 163,Online Scam,16-10-2024,Maharashtra,N,52,Unemployed,M,N,00:10:00
 164,Online Scam,28-09-2024,West Bengal,A,23,Unemployed,M,N,14:00:00
 165,Credit Card Fraud,12-01-2024,West Bengal,M,48,Student,M,N,08:15:00
 166,Phishing,14-05-2024,Maharashtra,N,64,Service Holder,F,N,00:30:00
 167,Online Scam,29-11-2024,Uttar Pradesh,N,68,Unemployed,M,N,23:48:00
-168,Malware Attack,08-05-2024,Karnataka,A,24,Unemployed,M,Y,16:06:00
-169,Malware Attack,08-02-2024,Kerala,N,29,Business,F,N,01:14:00
+168,Malware Attack,02-10-2024,Karnataka,A,24,Unemployed,M,Y,16:06:00
+169,Malware Attack,11-02-2024,Kerala,N,29,Business,F,N,01:14:00
 170,Identity Theft,24-12-2024,Madhya Pradesh,A,24,Homemaker,F,Y,16:00:00
-171,Phishing,31-03-2024,Delhi (NCT),N,46,Unknown,F,Y,22:52:00
-172,Malware Attack,26-12-2024,Uttar Pradesh,L,41,Service Holder,F,Y,03:29:00
+171,Phishing,25-03-2024,Delhi (NCT),N,46,Unknown,F,Y,22:52:00
+172,Malware Attack,03-11-2024,Uttar Pradesh,L,41,Service Holder,F,Y,03:29:00
 173,Online Scam,30-04-2024,Kerala,E,44,Business,U,N,20:00:00
-174,Identity Theft,28-11-2024,Bihar,N,39,Business,F,N,00:30:00
-175,Credit Card Fraud,26-02-2024,Rajasthan,E,29,Unemployed,M,N,18:17:00
-176,Identity Theft,25-11-2024,Maharashtra,A,44,Student,F,N,14:32:00
-177,Credit Card Fraud,09-04-2024,Haryana,N,39,Unknown,O,Y,23:13:00
+174,Identity Theft,01-12-2024,Bihar,N,39,Business,F,N,00:30:00
+175,Credit Card Fraud,25-02-2024,Rajasthan,E,29,Unemployed,M,N,18:17:00
+176,Identity Theft,24-11-2024,Maharashtra,A,44,Student,F,Y,14:32:00
+177,Credit Card Fraud,13-04-2024,Haryana,N,39,Unknown,O,Y,23:13:00
 178,Phishing,10-02-2024,Punjab,N,53,Business,O,N,01:05:00
 179,Malware Attack,21-08-2024,Gujarat,N,30,Unemployed,F,N,23:00:00
-180,Phishing,21-04-2024,Maharashtra,A,44,Unknown,U,Y,15:00:00
-181,Identity Theft,25-03-2024,Karnataka,E,26,Business,F,Y,21:51:00
-182,Online Scam,15-11-2024,Gujarat,E,22,Homemaker,F,Y,20:37:00
-183,Online Scam,17-10-2024,West Bengal,A,39,Homemaker,O,Y,15:04:00
-184,Identity Theft,29-07-2024,West Bengal,N,44,Student,U,N,01:53:00
-185,Online Scam,31-12-2024,Maharashtra,N,44,Student,O,Y,01:00:00
-186,Online Scam,09-04-2024,Gujarat,L,63,Student,F,Y,03:04:00
+180,Phishing,07-09-2024,Maharashtra,A,44,Unknown,U,Y,15:00:00
+181,Identity Theft,14-01-2024,Karnataka,E,26,Business,F,Y,21:51:00
+182,Online Scam,25-03-2024,Gujarat,E,22,Homemaker,F,Y,20:37:00
+183,Online Scam,13-10-2024,West Bengal,A,39,Homemaker,O,N,15:04:00
+184,Identity Theft,28-07-2024,West Bengal,N,44,Student,U,N,01:53:00
+185,Online Scam,07-09-2024,Maharashtra,N,44,Student,O,Y,01:00:00
+186,Online Scam,26-08-2024,Gujarat,L,63,Student,F,Y,03:04:00
 187,Online Scam,15-09-2024,Tamil Nadu,N,57,Homemaker,F,Y,01:00:00
 188,Online Scam,08-09-2024,Uttar Pradesh,E,41,Homemaker,U,N,18:13:00
-189,Phishing,20-10-2024,Delhi (NCT),A,60,Homemaker,U,Y,16:48:00
+189,Phishing,25-03-2024,Delhi (NCT),A,60,Homemaker,U,Y,16:48:00
 190,Malware Attack,31-10-2024,Uttar Pradesh,A,31,Business,M,Y,15:00:00
 191,Malware Attack,12-10-2024,Uttar Pradesh,N,63,Unknown,M,Y,01:00:00
-192,Phishing,08-05-2024,Delhi (NCT),A,53,Service Holder,F,Y,13:31:00
-193,Malware Attack,08-03-2024,Maharashtra,E,18,Business,M,Y,21:00:00
+192,Phishing,15-08-2024,Delhi (NCT),A,53,Service Holder,F,Y,13:31:00
+193,Malware Attack,07-09-2024,Maharashtra,E,18,Business,M,Y,21:00:00
 194,Phishing,31-10-2024,Delhi (NCT),N,49,Service Holder,F,Y,02:08:00
 195,Online Scam,05-10-2024,Telangana,N,55,Student,M,N,00:30:00
-196,Credit Card Fraud,29-07-2024,West Bengal,N,50,Homemaker,F,N,00:30:00
-197,Credit Card Fraud,17-01-2024,Odisha,N,38,Student,F,Y,00:30:00
-198,Identity Theft,25-07-2024,Tamil Nadu,L,55,Unemployed,U,N,03:46:00
-199,Phishing,13-04-2024,Tamil Nadu,A,57,Unemployed,F,Y,15:00:00
-200,Malware Attack,15-04-2024,Madhya Pradesh,A,43,Unknown,F,N,13:17:00
+196,Credit Card Fraud,28-07-2024,West Bengal,N,50,Homemaker,F,N,00:30:00
+197,Credit Card Fraud,07-07-2024,Odisha,N,38,Student,F,Y,00:30:00
+198,Identity Theft,28-07-2024,Tamil Nadu,L,55,Unemployed,U,N,03:46:00
+199,Phishing,25-12-2024,Tamil Nadu,A,57,Unemployed,F,Y,15:00:00
+200,Malware Attack,14-04-2024,Madhya Pradesh,A,43,Unknown,F,Y,13:17:00
 201,Phishing,21-09-2024,Bihar,E,68,Unknown,M,N,18:00:00
-202,Phishing,19-02-2024,Telangana,E,59,Unemployed,M,Y,19:19:00
+202,Phishing,14-01-2024,Telangana,E,59,Unemployed,M,Y,19:19:00
 203,Online Scam,21-06-2024,West Bengal,N,31,Student,F,N,02:38:00
 204,Credit Card Fraud,16-02-2024,Rajasthan,A,61,Unemployed,M,N,17:58:00
-205,Identity Theft,12-02-2024,Madhya Pradesh,M,46,Homemaker,F,N,06:00:00
+205,Identity Theft,11-02-2024,Madhya Pradesh,M,46,Homemaker,F,N,06:00:00
 206,Identity Theft,16-11-2024,Tamil Nadu,M,44,Service Holder,M,N,09:00:00
 207,Malware Attack,25-03-2024,Uttar Pradesh,L,33,Homemaker,F,Y,04:00:00
-208,Phishing,28-10-2024,Karnataka,E,36,Unemployed,M,N,18:28:00
-209,Identity Theft,21-03-2024,Rajasthan,E,44,Unemployed,M,N,20:51:00
+208,Phishing,27-10-2024,Karnataka,E,36,Unemployed,M,N,18:28:00
+209,Identity Theft,24-03-2024,Rajasthan,E,44,Unemployed,M,Y,20:51:00
 210,Malware Attack,26-01-2024,Rajasthan,E,33,Service Holder,F,Y,19:00:00
 211,Online Scam,27-12-2024,Maharashtra,N,19,Unemployed,F,N,00:30:00
-212,Credit Card Fraud,25-01-2024,Maharashtra,E,22,Service Holder,M,Y,21:52:00
-213,Identity Theft,18-03-2024,Gujarat,E,62,Homemaker,M,N,20:00:00
-214,Online Scam,11-10-2024,Rajasthan,A,30,Homemaker,U,Y,13:00:00
+212,Credit Card Fraud,07-09-2024,Maharashtra,E,22,Service Holder,M,Y,21:52:00
+213,Identity Theft,17-03-2024,Gujarat,E,62,Homemaker,M,N,20:00:00
+214,Online Scam,19-08-2024,Rajasthan,A,30,Homemaker,U,Y,13:00:00
 215,Credit Card Fraud,03-09-2024,Rajasthan,N,56,Homemaker,F,N,00:47:00
 216,Online Scam,27-01-2024,Punjab,N,61,Student,U,N,23:50:00
-217,Phishing,07-11-2024,Kerala,N,25,Homemaker,U,Y,22:30:00
+217,Phishing,15-09-2024,Kerala,N,25,Homemaker,U,Y,22:30:00
 218,Identity Theft,18-06-2024,Delhi (NCT),E,61,Service Holder,F,N,19:57:00
 219,Identity Theft,03-09-2024,Maharashtra,N,66,Unemployed,O,N,23:00:00
 220,Identity Theft,02-01-2024,Uttar Pradesh,E,24,Service Holder,M,N,20:37:00
 221,Phishing,09-01-2024,Telangana,N,46,Student,F,N,01:58:00
-222,Malware Attack,17-07-2024,Bihar,M,31,Student,F,Y,07:00:00
+222,Malware Attack,07-11-2024,Bihar,M,31,Student,F,Y,07:00:00
 223,Phishing,03-01-2024,Rajasthan,N,44,Service Holder,F,N,22:30:00
-224,Malware Attack,02-10-2024,Punjab,E,47,Unknown,F,Y,19:00:00
+224,Malware Attack,13-01-2024,Punjab,E,47,Unknown,F,Y,19:00:00
 225,Online Scam,23-08-2024,Gujarat,E,62,Unemployed,F,N,20:00:00
-226,Credit Card Fraud,12-10-2024,Karnataka,N,44,Service Holder,M,Y,00:01:00
-227,Credit Card Fraud,16-09-2024,Gujarat,E,29,Homemaker,U,Y,20:35:00
+226,Credit Card Fraud,09-04-2024,Karnataka,N,44,Service Holder,M,Y,00:01:00
+227,Credit Card Fraud,15-08-2024,Gujarat,E,29,Homemaker,U,Y,20:35:00
 228,Online Scam,28-08-2024,West Bengal,M,54,Service Holder,F,N,09:00:00
 229,Identity Theft,11-06-2024,West Bengal,A,44,Business,U,N,16:51:00
-230,Online Scam,05-04-2024,Delhi (NCT),M,28,Unemployed,M,Y,07:00:00
-231,Malware Attack,11-10-2024,Karnataka,N,29,Business,F,Y,23:29:00
+230,Online Scam,25-03-2024,Delhi (NCT),M,28,Unemployed,M,Y,07:00:00
+231,Malware Attack,14-01-2024,Karnataka,N,29,Business,F,Y,23:29:00
 232,Credit Card Fraud,29-12-2024,Haryana,N,32,Unknown,U,N,23:26:00
 233,Online Scam,06-07-2024,Telangana,A,42,Homemaker,M,N,12:00:00
-234,Credit Card Fraud,15-11-2024,Delhi (NCT),N,57,Homemaker,M,Y,00:30:00
-235,Credit Card Fraud,20-05-2024,Telangana,A,54,Student,M,N,12:00:00
-236,Online Scam,11-10-2024,Tamil Nadu,N,21,Student,U,Y,22:17:00
+234,Credit Card Fraud,24-03-2024,Delhi (NCT),N,57,Homemaker,M,Y,00:30:00
+235,Credit Card Fraud,19-05-2024,Telangana,A,54,Student,M,N,12:00:00
+236,Online Scam,07-09-2024,Tamil Nadu,N,21,Student,U,Y,22:17:00
 237,Phishing,21-02-2024,Haryana,A,44,Student,U,N,15:40:00
 238,Phishing,29-09-2024,Telangana,E,69,Unknown,M,N,21:28:00
 239,Identity Theft,25-09-2024,Bihar,N,58,Unemployed,M,N,23:31:00
-240,Credit Card Fraud,15-08-2024,West Bengal,L,34,Service Holder,U,Y,03:07:00
-241,Identity Theft,15-11-2024,Bihar,N,44,Service Holder,F,Y,02:17:00
+240,Credit Card Fraud,14-04-2024,West Bengal,L,34,Service Holder,U,Y,03:07:00
+241,Identity Theft,07-11-2024,Bihar,N,44,Service Holder,F,Y,02:17:00
 242,Online Scam,02-01-2024,West Bengal,A,26,Service Holder,U,N,17:44:00
 243,Online Scam,21-05-2024,Karnataka,L,41,Homemaker,F,N,05:00:00
-244,Phishing,13-01-2024,Rest,A,28,Homemaker,O,Y,15:00:00
-245,Phishing,07-07-2024,Maharashtra,E,68,Service Holder,F,Y,20:16:00
-246,Malware Attack,02-11-2024,Maharashtra,E,31,Business,F,Y,18:05:00
-247,Malware Attack,11-03-2024,West Bengal,E,47,Unemployed,M,N,20:11:00
+244,Phishing,15-08-2024,Rest,A,28,Homemaker,O,Y,15:00:00
+245,Phishing,07-09-2024,Maharashtra,E,68,Service Holder,F,Y,20:16:00
+246,Malware Attack,07-09-2024,Maharashtra,E,31,Business,F,Y,18:05:00
+247,Malware Attack,10-03-2024,West Bengal,E,47,Unemployed,M,N,20:11:00
 248,Identity Theft,26-10-2024,Gujarat,N,36,Unknown,F,N,00:52:00
 249,Phishing,15-08-2024,Uttar Pradesh,A,19,Unknown,O,Y,16:00:00
-250,Credit Card Fraud,17-01-2024,Uttar Pradesh,E,31,Homemaker,F,Y,20:00:00
+250,Credit Card Fraud,26-08-2024,Uttar Pradesh,E,31,Homemaker,F,Y,20:00:00
 251,Malware Attack,16-01-2024,Rest,E,21,Student,U,N,21:25:00
-252,Phishing,19-08-2024,Uttar Pradesh,A,18,Business,U,Y,13:51:00
-253,Malware Attack,13-01-2024,Telangana,E,64,Service Holder,M,Y,20:00:00
-254,Online Scam,11-01-2024,Rajasthan,E,31,Business,F,N,21:26:00
-255,Phishing,26-08-2024,Tamil Nadu,A,44,Business,F,Y,17:18:00
-256,Identity Theft,24-11-2024,Gujarat,N,64,Unknown,U,Y,22:03:00
+252,Phishing,26-08-2024,Uttar Pradesh,A,18,Business,U,Y,13:51:00
+253,Malware Attack,14-01-2024,Telangana,E,64,Service Holder,M,Y,20:00:00
+254,Online Scam,14-01-2024,Rajasthan,E,31,Business,F,Y,21:26:00
+255,Phishing,07-09-2024,Tamil Nadu,A,44,Business,F,Y,17:18:00
+256,Identity Theft,24-03-2024,Gujarat,N,64,Unknown,U,Y,22:03:00
 257,Online Scam,03-03-2024,Telangana,N,37,Service Holder,M,N,00:30:00
-258,Malware Attack,24-12-2024,West Bengal,E,39,Business,M,Y,20:00:00
-259,Malware Attack,24-02-2024,Delhi (NCT),M,18,Homemaker,F,Y,10:41:00
-260,Online Scam,24-10-2024,West Bengal,L,37,Homemaker,M,N,05:00:00
+258,Malware Attack,25-12-2024,West Bengal,E,39,Business,M,Y,20:00:00
+259,Malware Attack,25-03-2024,Delhi (NCT),M,18,Homemaker,F,Y,10:41:00
+260,Online Scam,27-10-2024,West Bengal,L,37,Homemaker,M,N,05:00:00
 261,Online Scam,02-07-2024,Tamil Nadu,A,21,Student,F,N,15:36:00
-262,Phishing,24-06-2024,West Bengal,E,20,Homemaker,M,N,20:57:00
-263,Identity Theft,02-11-2024,Uttar Pradesh,A,21,Business,M,Y,17:10:00
+262,Phishing,23-06-2024,West Bengal,E,20,Homemaker,M,N,20:57:00
+263,Identity Theft,26-08-2024,Uttar Pradesh,A,21,Business,M,Y,17:10:00
 264,Credit Card Fraud,02-03-2024,Gujarat,A,27,Student,F,N,15:00:00
-265,Phishing,11-10-2024,Telangana,N,23,Student,M,Y,22:04:00
+265,Phishing,12-10-2024,Telangana,N,23,Student,M,Y,22:04:00
 266,Identity Theft,11-05-2024,Haryana,N,56,Unemployed,F,N,00:30:00
 267,Identity Theft,26-03-2024,Telangana,N,37,Unknown,F,N,01:51:00
-268,Malware Attack,24-11-2024,Tamil Nadu,A,41,Student,F,Y,14:22:00
+268,Malware Attack,15-01-2024,Tamil Nadu,A,41,Student,F,Y,14:22:00
 269,Phishing,31-07-2024,Telangana,A,38,Unemployed,O,N,15:00:00
-270,Credit Card Fraud,13-04-2024,Odisha,N,56,Business,U,Y,02:36:00
-271,Malware Attack,14-03-2024,Delhi (NCT),M,64,Unknown,U,N,06:10:00
-272,Online Scam,07-09-2024,Haryana,M,66,Homemaker,M,Y,09:00:00
+270,Credit Card Fraud,07-07-2024,Odisha,N,56,Business,U,Y,02:36:00
+271,Malware Attack,17-03-2024,Delhi (NCT),M,64,Unknown,U,N,06:10:00
+272,Online Scam,13-04-2024,Haryana,M,66,Homemaker,M,Y,09:00:00
 273,Online Scam,19-11-2024,Karnataka,L,19,Homemaker,O,N,04:30:00
-274,Identity Theft,17-01-2024,Maharashtra,E,18,Homemaker,M,Y,20:00:00
+274,Identity Theft,07-09-2024,Maharashtra,E,18,Homemaker,M,Y,20:00:00
 275,Online Scam,04-08-2024,Maharashtra,M,67,Business,U,N,09:00:00
-276,Credit Card Fraud,13-04-2024,Uttar Pradesh,N,37,Unemployed,F,Y,00:30:00
+276,Credit Card Fraud,31-10-2024,Uttar Pradesh,N,37,Unemployed,F,Y,00:30:00
 277,Phishing,26-08-2024,Gujarat,E,58,Homemaker,M,Y,21:55:00
 278,Credit Card Fraud,13-09-2024,Punjab,A,61,Unknown,U,N,13:19:00
 279,Phishing,27-09-2024,Tamil Nadu,L,61,Unemployed,O,N,04:05:00
@@ -283,138 +283,138 @@
 282,Credit Card Fraud,07-11-2024,Uttar Pradesh,N,68,Business,O,Y,00:30:00
 283,Credit Card Fraud,27-12-2024,Maharashtra,A,43,Student,O,N,15:00:00
 284,Identity Theft,05-11-2024,Delhi (NCT),E,44,Homemaker,F,N,19:19:00
-285,Malware Attack,03-11-2024,Delhi (NCT),N,38,Unknown,F,Y,22:00:00
+285,Malware Attack,31-10-2024,Delhi (NCT),N,38,Unknown,F,Y,22:00:00
 286,Identity Theft,03-12-2024,Delhi (NCT),A,64,Student,M,N,12:22:00
-287,Identity Theft,13-04-2024,Rest,N,70,Service Holder,M,Y,23:00:00
+287,Identity Theft,25-12-2024,Rest,N,70,Service Holder,M,Y,23:00:00
 288,Identity Theft,25-06-2024,Maharashtra,A,31,Business,F,N,14:58:00
-289,Credit Card Fraud,19-02-2024,Gujarat,L,53,Homemaker,F,Y,04:30:00
+289,Credit Card Fraud,25-03-2024,Gujarat,L,53,Homemaker,F,Y,04:30:00
 290,Identity Theft,15-03-2024,Maharashtra,A,65,Business,M,N,15:00:00
-291,Phishing,15-11-2024,Karnataka,N,38,Service Holder,O,Y,02:00:00
-292,Malware Attack,12-08-2024,Tamil Nadu,N,27,Business,M,N,23:29:00
+291,Phishing,02-10-2024,Karnataka,N,38,Service Holder,O,Y,02:00:00
+292,Malware Attack,11-08-2024,Tamil Nadu,N,27,Business,M,N,23:29:00
 293,Malware Attack,10-04-2024,Maharashtra,E,55,Student,F,N,19:59:00
-294,Phishing,11-01-2024,West Bengal,E,39,Unemployed,F,N,18:00:00
-295,Identity Theft,01-01-2024,Uttar Pradesh,N,19,Student,M,Y,00:30:00
-296,Phishing,14-01-2024,Madhya Pradesh,N,58,Service Holder,F,Y,23:05:00
-297,Malware Attack,21-04-2024,Maharashtra,A,37,Unknown,U,Y,16:31:00
+294,Phishing,14-01-2024,West Bengal,E,39,Unemployed,F,Y,18:00:00
+295,Identity Theft,17-04-2024,Uttar Pradesh,N,19,Student,M,Y,00:30:00
+296,Phishing,15-08-2024,Madhya Pradesh,N,58,Service Holder,F,Y,23:05:00
+297,Malware Attack,07-09-2024,Maharashtra,A,37,Unknown,U,Y,16:31:00
 298,Malware Attack,25-06-2024,Tamil Nadu,A,18,Unemployed,M,N,15:00:00
-299,Phishing,10-06-2024,Delhi (NCT),E,45,Unemployed,U,N,18:28:00
+299,Phishing,09-06-2024,Delhi (NCT),E,45,Unemployed,U,N,18:28:00
 300,Identity Theft,21-09-2024,Maharashtra,A,44,Homemaker,O,N,15:24:00
 301,Malware Attack,01-05-2024,Assam,N,32,Homemaker,O,N,22:20:00
-302,Malware Attack,21-04-2024,Assam,N,67,Business,M,Y,23:35:00
+302,Malware Attack,08-05-2024,Assam,N,67,Business,M,Y,23:35:00
 303,Credit Card Fraud,31-08-2024,West Bengal,N,62,Unemployed,M,N,23:24:00
-304,Online Scam,27-06-2024,Uttar Pradesh,N,37,Student,M,N,01:00:00
-305,Malware Attack,05-04-2024,West Bengal,E,67,Student,O,Y,21:00:00
+304,Online Scam,30-06-2024,Uttar Pradesh,N,37,Student,M,N,01:00:00
+305,Malware Attack,10-10-2024,West Bengal,E,67,Student,O,Y,21:00:00
 306,Phishing,22-12-2024,Tamil Nadu,N,58,Homemaker,O,N,22:55:00
-307,Phishing,07-09-2024,Odisha,N,63,Unemployed,O,Y,02:26:00
-308,Credit Card Fraud,14-01-2024,Bihar,N,46,Student,M,Y,01:00:00
-309,Malware Attack,15-08-2024,Bihar,E,40,Service Holder,U,Y,19:49:00
+307,Phishing,07-07-2024,Odisha,N,63,Unemployed,O,Y,02:26:00
+308,Credit Card Fraud,07-11-2024,Bihar,N,46,Student,M,Y,01:00:00
+309,Malware Attack,18-08-2024,Bihar,E,40,Service Holder,U,N,19:49:00
 310,Identity Theft,19-06-2024,Telangana,E,65,Unemployed,O,N,20:00:00
 311,Identity Theft,20-09-2024,Rajasthan,N,54,Homemaker,M,N,02:30:00
-312,Malware Attack,11-10-2024,Maharashtra,A,49,Homemaker,M,Y,15:00:00
-313,Online Scam,24-12-2024,Maharashtra,N,51,Student,M,Y,00:30:00
+312,Malware Attack,07-09-2024,Maharashtra,A,49,Homemaker,M,Y,15:00:00
+313,Online Scam,07-09-2024,Maharashtra,N,51,Student,M,Y,00:30:00
 314,Identity Theft,17-07-2024,Assam,N,59,Service Holder,U,Y,00:11:00
-315,Malware Attack,26-12-2024,Jharkhand,M,56,Student,M,Y,09:00:00
-316,Credit Card Fraud,12-12-2024,Delhi (NCT),A,22,Service Holder,F,N,13:59:00
-317,Identity Theft,14-04-2024,Karnataka,E,41,Unknown,F,Y,19:42:00
+315,Malware Attack,07-11-2024,Jharkhand,M,56,Student,M,Y,09:00:00
+316,Credit Card Fraud,15-12-2024,Delhi (NCT),A,22,Service Holder,F,N,13:59:00
+317,Identity Theft,09-04-2024,Karnataka,E,41,Unknown,F,Y,19:42:00
 318,Phishing,17-04-2024,Telangana,A,32,Student,M,Y,17:53:00
 319,Credit Card Fraud,11-10-2024,West Bengal,N,20,Homemaker,U,Y,00:18:00
-320,Identity Theft,10-06-2024,Kerala,E,58,Service Holder,O,N,18:31:00
-321,Credit Card Fraud,05-08-2024,Tamil Nadu,N,45,Student,M,N,00:30:00
-322,Phishing,03-11-2024,Gujarat,E,23,Business,F,Y,18:39:00
+320,Identity Theft,09-06-2024,Kerala,E,58,Service Holder,O,N,18:31:00
+321,Credit Card Fraud,04-08-2024,Tamil Nadu,N,45,Student,M,N,00:30:00
+322,Phishing,25-03-2024,Gujarat,E,23,Business,F,Y,18:39:00
 323,Malware Attack,15-08-2024,Maharashtra,E,21,Service Holder,M,Y,20:00:00
-324,Identity Theft,06-03-2024,Tamil Nadu,A,68,Business,M,Y,15:00:00
-325,Credit Card Fraud,12-08-2024,West Bengal,A,23,Student,U,N,15:24:00
+324,Identity Theft,15-01-2024,Tamil Nadu,A,68,Business,M,Y,15:00:00
+325,Credit Card Fraud,11-08-2024,West Bengal,A,23,Student,U,N,15:24:00
 326,Phishing,29-03-2024,Assam,N,55,Unemployed,M,Y,02:47:00
 327,Credit Card Fraud,21-09-2024,Telangana,N,65,Homemaker,M,N,01:46:00
-328,Identity Theft,18-01-2024,Odisha,A,39,Unemployed,F,N,15:58:00
+328,Identity Theft,20-01-2024,Odisha,A,39,Unemployed,F,N,15:58:00
 329,Phishing,07-07-2024,West Bengal,N,44,Homemaker,F,Y,01:40:00
-330,Online Scam,14-04-2024,Maharashtra,N,67,Service Holder,U,Y,01:00:00
-331,Online Scam,17-01-2024,Tamil Nadu,N,44,Service Holder,U,Y,00:30:00
+330,Online Scam,07-09-2024,Maharashtra,N,67,Service Holder,U,Y,01:00:00
+331,Online Scam,15-01-2024,Tamil Nadu,N,44,Service Holder,U,Y,00:30:00
 332,Online Scam,26-01-2024,Karnataka,A,49,Student,M,Y,16:00:00
 333,Identity Theft,12-06-2024,Madhya Pradesh,E,63,Homemaker,O,N,21:00:00
 334,Malware Attack,23-08-2024,Rajasthan,E,44,Homemaker,F,N,20:00:00
-335,Phishing,09-05-2024,Gujarat,N,59,Service Holder,M,N,02:54:00
-336,Phishing,09-04-2024,Uttar Pradesh,E,47,Student,U,Y,21:58:00
+335,Phishing,11-05-2024,Gujarat,N,59,Service Holder,M,N,02:54:00
+336,Phishing,24-03-2024,Uttar Pradesh,E,47,Student,U,Y,21:58:00
 337,Phishing,03-01-2024,Delhi (NCT),N,59,Unemployed,O,N,02:20:00
-338,Credit Card Fraud,14-04-2024,Uttar Pradesh,N,22,Student,M,Y,22:00:00
-339,Online Scam,08-02-2024,Uttar Pradesh,N,29,Unknown,U,N,22:03:00
+338,Credit Card Fraud,15-08-2024,Uttar Pradesh,N,22,Student,M,Y,22:00:00
+339,Online Scam,10-02-2024,Uttar Pradesh,N,29,Unknown,U,N,22:03:00
 340,Credit Card Fraud,25-12-2024,Kerala,A,68,Student,O,Y,14:00:00
 341,Malware Attack,23-11-2024,Delhi (NCT),A,44,Homemaker,F,N,12:58:00
 342,Malware Attack,06-02-2024,Rest,E,44,Student,F,N,21:38:00
 343,Malware Attack,25-12-2024,Karnataka,L,22,Service Holder,O,Y,04:30:00
-344,Malware Attack,08-08-2024,Delhi (NCT),E,46,Business,M,N,20:00:00
-345,Online Scam,26-12-2024,Madhya Pradesh,A,32,Unemployed,O,Y,15:00:00
-346,Malware Attack,17-04-2024,Gujarat,E,42,Unknown,F,Y,20:00:00
-347,Phishing,11-10-2024,Bihar,A,30,Service Holder,F,Y,13:33:00
-348,Phishing,12-02-2024,Maharashtra,A,25,Student,F,N,15:52:00
+344,Malware Attack,10-08-2024,Delhi (NCT),E,46,Business,M,N,20:00:00
+345,Online Scam,17-10-2024,Madhya Pradesh,A,32,Unemployed,O,Y,15:00:00
+346,Malware Attack,26-08-2024,Gujarat,E,42,Unknown,F,Y,20:00:00
+347,Phishing,09-11-2024,Bihar,A,30,Service Holder,F,N,13:33:00
+348,Phishing,11-02-2024,Maharashtra,A,25,Student,F,N,15:52:00
 349,Credit Card Fraud,25-10-2024,Maharashtra,N,41,Unemployed,M,N,00:30:00
 350,Phishing,27-02-2024,Rajasthan,A,28,Homemaker,M,N,12:00:00
 351,Malware Attack,03-08-2024,Bihar,E,18,Business,M,N,20:40:00
 352,Online Scam,23-01-2024,Maharashtra,N,62,Unknown,U,N,00:30:00
 353,Online Scam,15-06-2024,Bihar,N,54,Service Holder,F,N,00:41:00
-354,Online Scam,09-04-2024,West Bengal,A,18,Service Holder,O,Y,15:00:00
-355,Online Scam,15-01-2024,Madhya Pradesh,N,26,Unemployed,F,Y,02:00:00
-356,Phishing,16-09-2024,Karnataka,A,49,Student,M,Y,12:05:00
+354,Online Scam,10-10-2024,West Bengal,A,18,Service Holder,O,Y,15:00:00
+355,Online Scam,17-10-2024,Madhya Pradesh,N,26,Unemployed,F,Y,02:00:00
+356,Phishing,15-09-2024,Karnataka,A,49,Student,M,Y,12:05:00
 357,Malware Attack,25-09-2024,Bihar,E,62,Homemaker,O,N,18:25:00
-358,Malware Attack,19-08-2024,West Bengal,E,36,Unknown,M,Y,18:49:00
-359,Malware Attack,17-07-2024,Delhi (NCT),A,59,Homemaker,M,Y,15:00:00
+358,Malware Attack,18-08-2024,West Bengal,E,36,Unknown,M,N,18:49:00
+359,Malware Attack,31-10-2024,Delhi (NCT),A,59,Homemaker,M,Y,15:00:00
 360,Credit Card Fraud,23-04-2024,Delhi (NCT),N,46,Unemployed,M,N,23:13:00
-361,Identity Theft,14-04-2024,Karnataka,E,48,Homemaker,F,Y,18:02:00
+361,Identity Theft,26-01-2024,Karnataka,E,48,Homemaker,F,Y,18:02:00
 362,Phishing,02-10-2024,Gujarat,A,52,Student,F,Y,15:00:00
 363,Phishing,01-01-2024,West Bengal,A,32,Unknown,M,Y,15:00:00
-364,Phishing,08-03-2024,Rajasthan,N,56,Homemaker,U,Y,02:26:00
+364,Phishing,15-08-2024,Rajasthan,N,56,Homemaker,U,Y,02:26:00
 365,Phishing,05-11-2024,Tamil Nadu,L,44,Business,U,N,04:30:00
 366,Identity Theft,11-09-2024,Karnataka,N,34,Student,U,N,01:28:00
-367,Malware Attack,17-07-2024,Maharashtra,E,36,Service Holder,F,Y,21:56:00
+367,Malware Attack,07-09-2024,Maharashtra,E,36,Service Holder,F,Y,21:56:00
 368,Online Scam,04-08-2024,Delhi (NCT),A,70,Homemaker,M,N,12:52:00
 369,Phishing,14-02-2024,Uttar Pradesh,E,33,Business,M,Y,18:50:00
 370,Online Scam,27-01-2024,Tamil Nadu,N,64,Unemployed,F,N,01:27:00
 371,Online Scam,31-10-2024,Delhi (NCT),E,54,Unemployed,U,Y,21:58:00
 372,Malware Attack,17-12-2024,Telangana,E,20,Student,M,N,20:00:00
-373,Identity Theft,05-04-2024,Maharashtra,N,25,Service Holder,F,Y,00:30:00
-374,Credit Card Fraud,14-11-2024,Madhya Pradesh,N,59,Student,M,N,00:30:00
+373,Identity Theft,07-09-2024,Maharashtra,N,25,Service Holder,F,Y,00:30:00
+374,Credit Card Fraud,16-11-2024,Madhya Pradesh,N,59,Student,M,N,00:30:00
 375,Online Scam,07-08-2024,Karnataka,A,46,Unemployed,M,N,17:55:00
 376,Malware Attack,21-05-2024,Odisha,N,29,Business,U,N,00:00:00
 377,Identity Theft,25-12-2024,Tamil Nadu,E,28,Homemaker,M,Y,20:08:00
-378,Malware Attack,13-04-2024,Bihar,A,32,Business,U,Y,15:00:00
-379,Online Scam,05-08-2024,Uttar Pradesh,M,50,Service Holder,F,N,09:00:00
+378,Malware Attack,09-11-2024,Bihar,A,32,Business,U,N,15:00:00
+379,Online Scam,04-08-2024,Uttar Pradesh,M,50,Service Holder,F,N,09:00:00
 380,Credit Card Fraud,01-09-2024,Assam,N,44,Student,M,N,00:30:00
 381,Phishing,15-03-2024,Gujarat,E,48,Business,F,N,20:00:00
 382,Malware Attack,30-06-2024,Maharashtra,E,54,Unemployed,M,N,20:25:00
-383,Online Scam,08-03-2024,Bihar,N,56,Service Holder,U,Y,01:35:00
+383,Online Scam,09-11-2024,Bihar,N,56,Service Holder,U,N,01:35:00
 384,Identity Theft,27-11-2024,Tamil Nadu,E,60,Business,U,N,19:00:00
 385,Online Scam,10-03-2024,Maharashtra,N,57,Unemployed,F,N,00:58:00
-386,Online Scam,16-09-2024,Rajasthan,N,37,Service Holder,U,Y,22:29:00
+386,Online Scam,02-10-2024,Rajasthan,N,37,Service Holder,U,Y,22:29:00
 387,Phishing,22-11-2024,Maharashtra,E,34,Unemployed,M,N,20:00:00
 388,Credit Card Fraud,08-03-2024,Gujarat,A,25,Unemployed,O,Y,17:27:00
 389,Malware Attack,22-09-2024,Tamil Nadu,N,47,Student,F,N,00:31:00
-390,Phishing,15-09-2024,Gujarat,A,51,Service Holder,O,Y,14:07:00
-391,Credit Card Fraud,12-10-2024,Rajasthan,A,25,Business,M,Y,15:15:00
+390,Phishing,21-04-2024,Gujarat,A,51,Service Holder,O,Y,14:07:00
+391,Credit Card Fraud,31-10-2024,Rajasthan,A,25,Business,M,Y,15:15:00
 392,Online Scam,15-08-2024,Jharkhand,N,63,Unemployed,M,Y,23:04:00
-393,Malware Attack,21-11-2024,Telangana,N,18,Business,U,N,22:30:00
+393,Malware Attack,23-11-2024,Telangana,N,18,Business,U,N,22:30:00
 394,Online Scam,14-08-2024,Madhya Pradesh,N,37,Service Holder,M,N,22:30:00
-395,Phishing,13-01-2024,Uttar Pradesh,N,64,Unemployed,F,Y,02:00:00
-396,Phishing,17-07-2024,Haryana,A,54,Student,M,Y,15:59:00
+395,Phishing,17-04-2024,Uttar Pradesh,N,64,Unemployed,F,Y,02:00:00
+396,Phishing,25-03-2024,Haryana,A,54,Student,M,Y,15:59:00
 397,Credit Card Fraud,08-12-2024,Tamil Nadu,N,52,Homemaker,M,N,22:00:00
-398,Phishing,22-04-2024,Telangana,E,18,Homemaker,M,N,21:05:00
+398,Phishing,21-04-2024,Telangana,E,18,Homemaker,M,Y,21:05:00
 399,Online Scam,22-09-2024,Karnataka,E,44,Homemaker,F,N,21:31:00
 400,Malware Attack,03-11-2024,Maharashtra,A,30,Student,U,Y,12:36:00
 401,Online Scam,29-05-2024,Maharashtra,A,40,Unknown,F,N,14:47:00
-402,Phishing,15-01-2024,Uttar Pradesh,M,23,Business,F,Y,07:08:00
+402,Phishing,17-04-2024,Uttar Pradesh,M,23,Business,F,Y,07:08:00
 403,Identity Theft,25-08-2024,Tamil Nadu,M,44,Homemaker,F,N,09:00:00
 404,Credit Card Fraud,17-04-2024,Telangana,N,32,Unemployed,U,Y,02:27:00
-405,Identity Theft,20-10-2024,Maharashtra,L,36,Homemaker,F,Y,04:00:00
+405,Identity Theft,07-09-2024,Maharashtra,L,36,Homemaker,F,Y,04:00:00
 406,Identity Theft,20-03-2024,Karnataka,E,62,Unknown,M,N,20:21:00
 407,Malware Attack,06-04-2024,Rest,M,61,Student,U,N,09:00:00
-408,Identity Theft,23-09-2024,Rajasthan,A,35,Homemaker,O,N,13:55:00
-409,Identity Theft,25-03-2024,Odisha,A,68,Business,U,Y,12:00:00
-410,Identity Theft,02-11-2024,Kerala,M,68,Homemaker,M,Y,11:33:00
-411,Credit Card Fraud,24-12-2024,Haryana,L,56,Student,F,Y,04:30:00
+408,Identity Theft,22-09-2024,Rajasthan,A,35,Homemaker,O,N,13:55:00
+409,Identity Theft,24-03-2024,Odisha,A,68,Business,U,Y,12:00:00
+410,Identity Theft,15-09-2024,Kerala,M,68,Homemaker,M,Y,11:33:00
+411,Credit Card Fraud,14-02-2024,Haryana,L,56,Student,F,Y,04:30:00
 412,Credit Card Fraud,15-08-2024,Madhya Pradesh,N,54,Unemployed,M,Y,22:58:00
-413,Malware Attack,05-12-2024,Uttar Pradesh,A,62,Student,F,N,15:00:00
-414,Credit Card Fraud,13-01-2024,Uttar Pradesh,N,33,Service Holder,F,Y,00:30:00
-415,Identity Theft,17-01-2024,West Bengal,E,36,Student,F,Y,20:00:00
-416,Credit Card Fraud,17-01-2024,Delhi (NCT),E,55,Business,F,Y,20:22:00
+413,Malware Attack,07-12-2024,Uttar Pradesh,A,62,Student,F,N,15:00:00
+414,Credit Card Fraud,17-04-2024,Uttar Pradesh,N,33,Service Holder,F,Y,00:30:00
+415,Identity Theft,10-10-2024,West Bengal,E,36,Student,F,Y,20:00:00
+416,Credit Card Fraud,02-11-2024,Delhi (NCT),E,55,Business,F,Y,20:22:00
 417,Credit Card Fraud,25-03-2024,Bihar,N,38,Unemployed,O,Y,00:03:00
 418,Phishing,05-11-2024,Telangana,N,18,Service Holder,F,N,01:35:00
 419,Phishing,23-06-2024,Maharashtra,M,52,Business,F,N,08:54:00
@@ -422,64 +422,64 @@
 421,Identity Theft,31-03-2024,Karnataka,A,55,Unknown,O,Y,13:00:00
 422,Identity Theft,11-08-2024,Tamil Nadu,N,34,Unemployed,F,N,22:03:00
 423,Identity Theft,01-01-2024,Tamil Nadu,E,26,Homemaker,U,Y,20:00:00
-424,Credit Card Fraud,16-09-2024,West Bengal,N,44,Unemployed,F,Y,23:48:00
-425,Credit Card Fraud,25-01-2024,West Bengal,N,31,Unemployed,U,Y,23:27:00
+424,Credit Card Fraud,12-10-2024,West Bengal,N,44,Unemployed,F,Y,23:48:00
+425,Credit Card Fraud,10-10-2024,West Bengal,N,31,Unemployed,U,Y,23:27:00
 426,Online Scam,26-03-2024,Gujarat,A,61,Business,U,N,17:42:00
-427,Online Scam,24-03-2024,West Bengal,N,69,Business,U,Y,23:54:00
+427,Online Scam,10-10-2024,West Bengal,N,69,Business,U,Y,23:54:00
 428,Identity Theft,09-06-2024,Delhi (NCT),N,62,Unknown,U,N,00:30:00
 429,Identity Theft,07-09-2024,Telangana,N,44,Unemployed,F,Y,22:00:00
-430,Credit Card Fraud,25-12-2024,Maharashtra,M,21,Unemployed,F,Y,11:06:00
-431,Identity Theft,20-10-2024,Karnataka,E,61,Student,M,Y,18:00:00
-432,Malware Attack,17-10-2024,Rajasthan,N,42,Student,O,Y,00:30:00
-433,Online Scam,07-07-2024,Haryana,N,21,Unknown,U,Y,00:18:00
-434,Identity Theft,17-01-2024,Uttar Pradesh,N,42,Homemaker,M,Y,23:00:00
+430,Credit Card Fraud,07-09-2024,Maharashtra,M,21,Unemployed,F,Y,11:06:00
+431,Identity Theft,09-04-2024,Karnataka,E,61,Student,M,Y,18:00:00
+432,Malware Attack,19-08-2024,Rajasthan,N,42,Student,O,Y,00:30:00
+433,Online Scam,25-03-2024,Haryana,N,21,Unknown,U,Y,00:18:00
+434,Identity Theft,25-03-2024,Uttar Pradesh,N,42,Homemaker,M,Y,23:00:00
 435,Malware Attack,13-11-2024,West Bengal,N,70,Homemaker,U,N,22:07:00
 436,Credit Card Fraud,07-07-2024,Assam,E,48,Service Holder,F,Y,20:00:00
 437,Malware Attack,06-12-2024,Odisha,L,41,Service Holder,M,N,04:30:00
-438,Identity Theft,17-07-2024,Uttar Pradesh,N,31,Business,M,Y,01:10:00
-439,Identity Theft,18-07-2024,Madhya Pradesh,E,51,Service Holder,F,N,21:00:00
-440,Phishing,05-02-2024,Delhi (NCT),M,33,Homemaker,M,N,08:00:00
-441,Phishing,14-02-2024,Maharashtra,E,38,Business,F,Y,20:44:00
+438,Identity Theft,25-03-2024,Uttar Pradesh,N,31,Business,M,Y,01:10:00
+439,Identity Theft,20-07-2024,Madhya Pradesh,E,51,Service Holder,F,N,21:00:00
+440,Phishing,04-02-2024,Delhi (NCT),M,33,Homemaker,M,N,08:00:00
+441,Phishing,07-09-2024,Maharashtra,E,38,Business,F,Y,20:44:00
 442,Phishing,30-11-2024,Uttar Pradesh,E,65,Service Holder,F,N,20:00:00
-443,Credit Card Fraud,13-04-2024,Telangana,E,44,Unemployed,F,Y,18:01:00
+443,Credit Card Fraud,12-10-2024,Telangana,E,44,Unemployed,F,Y,18:01:00
 444,Malware Attack,17-04-2024,Uttar Pradesh,E,25,Service Holder,F,Y,19:00:00
-445,Credit Card Fraud,07-11-2024,Punjab,N,54,Homemaker,F,Y,00:30:00
+445,Credit Card Fraud,13-01-2024,Punjab,N,54,Homemaker,F,Y,00:30:00
 446,Malware Attack,23-07-2024,Bihar,A,29,Student,F,N,16:57:00
-447,Malware Attack,25-01-2024,Rest,N,57,Unknown,F,Y,00:30:00
-448,Online Scam,20-10-2024,Haryana,N,41,Unknown,U,Y,23:04:00
+447,Malware Attack,01-01-2024,Rest,N,57,Unknown,F,Y,00:30:00
+448,Online Scam,13-04-2024,Haryana,N,41,Unknown,U,Y,23:04:00
 449,Online Scam,08-03-2024,West Bengal,A,49,Business,M,Y,16:01:00
-450,Credit Card Fraud,24-03-2024,Delhi (NCT),N,38,Service Holder,F,Y,23:41:00
+450,Credit Card Fraud,25-03-2024,Delhi (NCT),N,38,Service Holder,F,Y,23:41:00
 451,Phishing,25-12-2024,Tamil Nadu,E,44,Unemployed,M,Y,21:55:00
 452,Online Scam,14-04-2024,Assam,E,39,Business,F,Y,20:58:00
-453,Identity Theft,26-02-2024,Maharashtra,E,44,Unemployed,O,N,20:26:00
-454,Phishing,11-10-2024,Rest,E,40,Unemployed,F,Y,18:10:00
+453,Identity Theft,25-02-2024,Maharashtra,E,44,Unemployed,O,N,20:26:00
+454,Phishing,01-01-2024,Rest,E,40,Unemployed,F,Y,18:10:00
 455,Malware Attack,07-02-2024,Gujarat,L,48,Business,M,N,04:30:00
 456,Malware Attack,14-04-2024,Uttar Pradesh,N,61,Student,F,Y,01:00:00
-457,Online Scam,15-01-2024,Maharashtra,N,67,Unemployed,F,Y,23:55:00
-458,Phishing,29-02-2024,Maharashtra,A,54,Service Holder,O,N,14:00:00
-459,Credit Card Fraud,20-10-2024,Tamil Nadu,N,20,Student,M,Y,00:00:00
+457,Online Scam,07-09-2024,Maharashtra,N,67,Unemployed,F,Y,23:55:00
+458,Phishing,02-03-2024,Maharashtra,A,54,Service Holder,O,N,14:00:00
+459,Credit Card Fraud,07-09-2024,Tamil Nadu,N,20,Student,M,Y,00:00:00
 460,Identity Theft,14-04-2024,Uttar Pradesh,A,53,Homemaker,F,Y,15:00:00
-461,Online Scam,24-06-2024,Delhi (NCT),E,37,Student,F,N,19:07:00
+461,Online Scam,23-06-2024,Delhi (NCT),E,37,Student,F,N,19:07:00
 462,Credit Card Fraud,19-02-2024,Maharashtra,N,60,Student,U,Y,23:37:00
 463,Identity Theft,28-09-2024,Maharashtra,N,56,Unknown,U,N,00:30:00
-464,Credit Card Fraud,13-01-2024,Madhya Pradesh,E,45,Unemployed,M,Y,20:00:00
+464,Credit Card Fraud,02-10-2024,Madhya Pradesh,E,45,Unemployed,M,Y,20:00:00
 465,Malware Attack,27-08-2024,Tamil Nadu,M,67,Service Holder,U,N,08:15:00
 466,Identity Theft,19-07-2024,Maharashtra,E,64,Student,M,N,20:00:00
 467,Credit Card Fraud,27-07-2024,Rajasthan,N,65,Business,F,N,01:30:00
-468,Credit Card Fraud,30-09-2024,Uttar Pradesh,E,59,Unemployed,F,N,21:25:00
+468,Credit Card Fraud,29-09-2024,Uttar Pradesh,E,59,Unemployed,F,N,21:25:00
 469,Malware Attack,03-03-2024,Uttar Pradesh,E,21,Unknown,O,N,20:00:00
 470,Identity Theft,08-06-2024,Maharashtra,N,48,Service Holder,F,N,00:30:00
-471,Credit Card Fraud,05-04-2024,Maharashtra,L,47,Business,M,Y,04:30:00
-472,Malware Attack,21-04-2024,Haryana,N,44,Unknown,F,Y,01:11:00
-473,Identity Theft,28-10-2024,Madhya Pradesh,N,69,Student,M,N,23:09:00
-474,Malware Attack,24-03-2024,Punjab,L,45,Service Holder,O,Y,05:04:00
+471,Credit Card Fraud,07-09-2024,Maharashtra,L,47,Business,M,Y,04:30:00
+472,Malware Attack,14-02-2024,Haryana,N,44,Unknown,F,Y,01:11:00
+473,Identity Theft,27-10-2024,Madhya Pradesh,N,69,Student,M,N,23:09:00
+474,Malware Attack,13-01-2024,Punjab,L,45,Service Holder,O,Y,05:04:00
 475,Identity Theft,21-09-2024,Tamil Nadu,N,21,Homemaker,U,N,00:52:00
 476,Malware Attack,09-08-2024,Telangana,A,41,Student,O,N,15:13:00
 477,Online Scam,02-10-2024,Karnataka,A,24,Student,M,Y,17:36:00
-478,Credit Card Fraud,17-04-2024,Haryana,N,67,Unknown,M,Y,02:00:00
+478,Credit Card Fraud,13-04-2024,Haryana,N,67,Unknown,M,Y,02:00:00
 479,Malware Attack,05-11-2024,Delhi (NCT),L,56,Unknown,F,N,04:30:00
 480,Identity Theft,03-11-2024,West Bengal,M,58,Service Holder,U,Y,07:51:00
-481,Identity Theft,11-04-2024,Uttar Pradesh,N,49,Unemployed,U,Y,23:46:00
+481,Identity Theft,14-02-2024,Uttar Pradesh,N,49,Unemployed,U,Y,23:46:00
 482,Malware Attack,15-06-2024,Gujarat,N,18,Unemployed,M,N,22:43:00
 483,Credit Card Fraud,21-12-2024,West Bengal,N,59,Student,M,N,02:56:00
 484,Malware Attack,19-03-2024,Karnataka,N,53,Homemaker,M,N,01:10:00
@@ -487,137 +487,137 @@
 486,Phishing,09-06-2024,Tamil Nadu,N,53,Service Holder,F,N,22:18:00
 487,Online Scam,28-07-2024,Uttar Pradesh,N,69,Business,M,N,22:00:00
 488,Phishing,09-04-2024,Karnataka,M,66,Unemployed,M,Y,06:00:00
-489,Malware Attack,02-11-2024,Uttar Pradesh,N,57,Business,M,Y,22:30:00
+489,Malware Attack,25-03-2024,Uttar Pradesh,N,57,Business,M,Y,22:30:00
 490,Online Scam,26-03-2024,Karnataka,A,41,Homemaker,O,N,12:00:00
 491,Phishing,31-10-2024,Maharashtra,N,43,Homemaker,M,Y,23:59:00
-492,Malware Attack,13-04-2024,Delhi (NCT),E,59,Business,M,Y,18:59:00
+492,Malware Attack,24-03-2024,Delhi (NCT),E,59,Business,M,Y,18:59:00
 493,Identity Theft,28-05-2024,Karnataka,A,44,Service Holder,F,N,14:00:00
-494,Malware Attack,29-03-2024,Telangana,A,43,Business,U,Y,15:00:00
+494,Malware Attack,09-04-2024,Telangana,A,43,Business,U,Y,15:00:00
 495,Identity Theft,24-12-2024,Tamil Nadu,M,33,Business,F,Y,07:04:00
 496,Online Scam,15-08-2024,Maharashtra,E,56,Service Holder,F,Y,20:00:00
-497,Credit Card Fraud,29-03-2024,Haryana,E,63,Business,F,Y,19:00:00
+497,Credit Card Fraud,13-04-2024,Haryana,E,63,Business,F,Y,19:00:00
 498,Credit Card Fraud,28-07-2024,Maharashtra,E,54,Unknown,F,N,21:15:00
-499,Online Scam,25-11-2024,Haryana,N,39,Unknown,F,N,22:13:00
+499,Online Scam,24-11-2024,Haryana,N,39,Unknown,F,Y,22:13:00
 500,Identity Theft,03-02-2024,Madhya Pradesh,E,45,Service Holder,U,N,20:00:00
-501,Identity Theft,31-10-2024,Karnataka,N,36,Business,F,Y,02:57:00
+501,Identity Theft,07-09-2024,Karnataka,N,36,Business,F,Y,02:57:00
 502,Online Scam,01-01-2024,Gujarat,A,60,Student,M,Y,15:00:00
-503,Credit Card Fraud,26-08-2024,Karnataka,A,63,Service Holder,F,Y,12:14:00
-504,Identity Theft,09-04-2024,Uttar Pradesh,N,44,Student,M,Y,00:30:00
-505,Online Scam,13-04-2024,Maharashtra,E,57,Business,M,Y,21:27:00
-506,Malware Attack,11-10-2024,Maharashtra,E,48,Homemaker,M,Y,20:00:00
-507,Credit Card Fraud,08-03-2024,Telangana,N,25,Service Holder,M,Y,01:25:00
+503,Credit Card Fraud,09-04-2024,Karnataka,A,63,Service Holder,F,Y,12:14:00
+504,Identity Theft,25-03-2024,Uttar Pradesh,N,44,Student,M,Y,00:30:00
+505,Online Scam,07-09-2024,Maharashtra,E,57,Business,M,Y,21:27:00
+506,Malware Attack,07-09-2024,Maharashtra,E,48,Homemaker,M,Y,20:00:00
+507,Credit Card Fraud,17-07-2024,Telangana,N,25,Service Holder,M,Y,01:25:00
 508,Phishing,03-07-2024,Gujarat,N,44,Service Holder,F,N,00:09:00
 509,Malware Attack,10-03-2024,Maharashtra,N,46,Business,F,N,22:11:00
 510,Online Scam,01-03-2024,Maharashtra,E,31,Unemployed,F,N,18:56:00
-511,Phishing,05-04-2024,Maharashtra,N,33,Service Holder,F,Y,22:59:00
+511,Phishing,07-09-2024,Maharashtra,N,33,Service Holder,F,Y,22:59:00
 512,Credit Card Fraud,12-05-2024,Maharashtra,N,35,Student,M,N,00:30:00
-513,Identity Theft,01-02-2024,Gujarat,A,25,Student,O,N,16:27:00
-514,Phishing,31-03-2024,Gujarat,M,47,Unemployed,F,Y,09:40:00
+513,Identity Theft,03-02-2024,Gujarat,A,25,Student,O,N,16:27:00
+514,Phishing,31-12-2023,Gujarat,M,47,Unemployed,F,N,09:40:00
 515,Identity Theft,11-04-2024,West Bengal,N,35,Service Holder,F,Y,00:30:00
 516,Identity Theft,31-10-2024,Tamil Nadu,N,57,Service Holder,M,Y,02:39:00
 517,Phishing,15-09-2024,Tamil Nadu,E,48,Service Holder,M,Y,21:02:00
-518,Online Scam,05-04-2024,Madhya Pradesh,N,55,Business,U,Y,23:22:00
+518,Online Scam,26-01-2024,Madhya Pradesh,N,55,Business,U,Y,23:22:00
 519,Online Scam,01-10-2024,Maharashtra,N,61,Homemaker,M,N,00:30:00
-520,Credit Card Fraud,24-02-2024,Assam,N,50,Homemaker,U,Y,00:30:00
+520,Credit Card Fraud,10-10-2024,Assam,N,50,Homemaker,U,Y,00:30:00
 521,Identity Theft,07-12-2024,Haryana,A,25,Homemaker,O,N,16:42:00
 522,Identity Theft,08-03-2024,West Bengal,E,52,Service Holder,F,Y,20:16:00
-523,Credit Card Fraud,19-02-2024,Telangana,N,44,Unemployed,F,Y,00:26:00
+523,Credit Card Fraud,12-10-2024,Telangana,N,44,Unemployed,F,Y,00:26:00
 524,Malware Attack,08-03-2024,West Bengal,N,70,Service Holder,M,Y,22:14:00
-525,Malware Attack,17-10-2024,West Bengal,N,26,Unemployed,M,Y,23:24:00
+525,Malware Attack,12-10-2024,West Bengal,N,26,Unemployed,M,Y,23:24:00
 526,Phishing,15-06-2024,Maharashtra,N,35,Student,F,N,02:00:00
 527,Identity Theft,20-10-2024,Bihar,N,50,Business,F,Y,02:57:00
-528,Phishing,18-07-2024,Gujarat,L,30,Business,M,N,05:19:00
+528,Phishing,20-07-2024,Gujarat,L,30,Business,M,N,05:19:00
 529,Phishing,25-12-2024,Madhya Pradesh,E,30,Service Holder,M,Y,18:53:00
 530,Malware Attack,24-01-2024,Uttar Pradesh,N,65,Service Holder,O,N,23:00:00
-531,Phishing,15-01-2024,Jharkhand,A,18,Unemployed,F,Y,17:58:00
+531,Phishing,09-11-2024,Jharkhand,A,18,Unemployed,F,N,17:58:00
 532,Online Scam,24-07-2024,Assam,A,54,Business,F,N,16:12:00
-533,Online Scam,31-03-2024,Gujarat,M,34,Service Holder,O,Y,09:00:00
-534,Credit Card Fraud,01-04-2024,Punjab,E,56,Business,F,N,21:00:00
-535,Online Scam,23-05-2024,Madhya Pradesh,A,31,Service Holder,F,Y,13:41:00
+533,Online Scam,25-08-2024,Gujarat,M,34,Service Holder,O,N,09:00:00
+534,Credit Card Fraud,31-03-2024,Punjab,E,56,Business,F,Y,21:00:00
+535,Online Scam,02-10-2024,Madhya Pradesh,A,31,Service Holder,F,Y,13:41:00
 536,Phishing,26-11-2024,West Bengal,A,44,Business,U,N,15:00:00
 537,Phishing,25-05-2024,Maharashtra,N,37,Homemaker,F,N,02:38:00
-538,Credit Card Fraud,13-01-2024,Karnataka,N,21,Unknown,M,Y,23:00:00
+538,Credit Card Fraud,09-04-2024,Karnataka,N,21,Unknown,M,Y,23:00:00
 539,Phishing,06-07-2024,Rajasthan,E,66,Business,F,N,20:59:00
 540,Identity Theft,24-12-2024,Kerala,N,57,Service Holder,U,Y,02:00:00
 541,Phishing,28-07-2024,West Bengal,A,23,Service Holder,M,N,13:32:00
-542,Malware Attack,18-03-2024,Kerala,A,30,Homemaker,U,N,13:13:00
-543,Malware Attack,24-03-2024,Karnataka,N,49,Unknown,O,Y,22:02:00
-544,Malware Attack,21-03-2024,Odisha,N,38,Homemaker,O,N,22:30:00
+542,Malware Attack,17-03-2024,Kerala,A,30,Homemaker,U,N,13:13:00
+543,Malware Attack,07-09-2024,Karnataka,N,49,Unknown,O,Y,22:02:00
+544,Malware Attack,23-03-2024,Odisha,N,38,Homemaker,O,N,22:30:00
 545,Phishing,31-10-2024,Madhya Pradesh,N,32,Unemployed,O,Y,00:09:00
 546,Malware Attack,24-01-2024,Tamil Nadu,A,51,Homemaker,U,N,15:00:00
-547,Malware Attack,19-02-2024,Assam,M,56,Homemaker,M,Y,07:00:00
+547,Malware Attack,10-10-2024,Assam,M,56,Homemaker,M,Y,07:00:00
 548,Malware Attack,02-02-2024,Delhi (NCT),N,67,Service Holder,U,N,00:30:00
-549,Credit Card Fraud,26-08-2024,Karnataka,A,44,Homemaker,M,Y,15:00:00
-550,Identity Theft,15-01-2024,Gujarat,E,50,Unemployed,U,Y,18:57:00
+549,Credit Card Fraud,07-09-2024,Karnataka,A,44,Homemaker,M,Y,15:00:00
+550,Identity Theft,01-01-2024,Gujarat,E,50,Unemployed,U,Y,18:57:00
 551,Identity Theft,11-06-2024,Rajasthan,A,25,Unemployed,M,N,15:00:00
-552,Identity Theft,11-10-2024,Uttar Pradesh,A,54,Unknown,O,Y,17:17:00
+552,Identity Theft,24-03-2024,Uttar Pradesh,A,54,Unknown,O,Y,17:17:00
 553,Phishing,25-03-2024,Maharashtra,E,23,Homemaker,U,Y,19:00:00
-554,Identity Theft,13-01-2024,Uttar Pradesh,L,69,Homemaker,M,Y,04:30:00
+554,Identity Theft,25-03-2024,Uttar Pradesh,L,69,Homemaker,M,Y,04:30:00
 555,Credit Card Fraud,02-10-2024,Uttar Pradesh,M,20,Service Holder,F,Y,10:42:00
 556,Online Scam,31-08-2024,Uttar Pradesh,E,52,Student,M,N,20:57:00
 557,Identity Theft,27-03-2024,Tamil Nadu,N,28,Homemaker,O,N,00:30:00
 558,Identity Theft,16-08-2024,Haryana,N,63,Unemployed,U,N,23:49:00
-559,Phishing,16-09-2024,Bihar,A,43,Unknown,F,Y,15:00:00
+559,Phishing,07-11-2024,Bihar,A,43,Unknown,F,Y,15:00:00
 560,Online Scam,16-04-2024,Delhi (NCT),E,28,Unknown,M,N,19:19:00
-561,Malware Attack,21-04-2024,Maharashtra,E,62,Unknown,M,Y,19:00:00
-562,Online Scam,31-10-2024,Gujarat,N,44,Student,U,Y,00:30:00
-563,Phishing,07-09-2024,Bihar,A,27,Unemployed,M,Y,14:54:00
+561,Malware Attack,07-09-2024,Maharashtra,E,62,Unknown,M,Y,19:00:00
+562,Online Scam,02-10-2024,Gujarat,N,44,Student,U,Y,00:30:00
+563,Phishing,07-11-2024,Bihar,A,27,Unemployed,M,Y,14:54:00
 564,Malware Attack,28-04-2024,West Bengal,M,49,Student,M,N,08:48:00
 565,Malware Attack,02-10-2024,Tamil Nadu,A,45,Unemployed,U,Y,15:00:00
 566,Phishing,04-08-2024,Karnataka,E,26,Homemaker,U,N,20:00:00
-567,Malware Attack,24-02-2024,Maharashtra,A,62,Unemployed,O,Y,15:00:00
+567,Malware Attack,07-09-2024,Maharashtra,A,62,Unemployed,O,Y,15:00:00
 568,Identity Theft,22-10-2024,Delhi (NCT),N,47,Unemployed,U,N,00:30:00
 569,Phishing,26-01-2024,Madhya Pradesh,A,58,Unemployed,M,Y,16:21:00
-570,Online Scam,15-01-2024,Rajasthan,N,64,Homemaker,U,Y,23:54:00
-571,Phishing,26-12-2024,Telangana,A,31,Service Holder,M,Y,15:25:00
-572,Online Scam,17-01-2024,Bihar,N,29,Service Holder,U,Y,00:30:00
+570,Online Scam,18-08-2024,Rajasthan,N,64,Homemaker,U,N,23:54:00
+571,Phishing,14-01-2024,Telangana,A,31,Service Holder,M,Y,15:25:00
+572,Online Scam,09-11-2024,Bihar,N,29,Service Holder,U,N,00:30:00
 573,Phishing,03-04-2024,Kerala,E,41,Service Holder,F,N,20:00:00
-574,Credit Card Fraud,28-11-2024,Karnataka,E,23,Business,M,N,19:38:00
-575,Malware Attack,29-03-2024,West Bengal,E,34,Business,F,Y,19:00:00
-576,Online Scam,26-12-2024,Haryana,A,52,Business,F,Y,15:00:00
-577,Identity Theft,28-03-2024,Maharashtra,N,47,Business,M,N,02:19:00
-578,Phishing,17-04-2024,Maharashtra,M,36,Homemaker,F,Y,09:35:00
+574,Credit Card Fraud,30-11-2024,Karnataka,E,23,Business,M,N,19:38:00
+575,Malware Attack,03-11-2024,West Bengal,E,34,Business,F,Y,19:00:00
+576,Online Scam,15-11-2024,Haryana,A,52,Business,F,Y,15:00:00
+577,Identity Theft,30-03-2024,Maharashtra,N,47,Business,M,N,02:19:00
+578,Phishing,07-09-2024,Maharashtra,M,36,Homemaker,F,Y,09:35:00
 579,Malware Attack,26-01-2024,Telangana,A,38,Unemployed,M,Y,16:13:00
-580,Online Scam,07-10-2024,Maharashtra,A,60,Service Holder,M,N,14:16:00
-581,Phishing,31-03-2024,Madhya Pradesh,E,42,Business,F,Y,21:28:00
+580,Online Scam,06-10-2024,Maharashtra,A,60,Service Holder,M,N,14:16:00
+581,Phishing,17-08-2024,Madhya Pradesh,E,42,Business,F,N,21:28:00
 582,Malware Attack,13-07-2024,Maharashtra,E,21,Unemployed,F,N,20:24:00
 583,Phishing,16-02-2024,Bihar,N,67,Service Holder,O,N,23:44:00
-584,Phishing,09-12-2024,Telangana,E,42,Service Holder,F,N,20:41:00
+584,Phishing,08-12-2024,Telangana,E,42,Service Holder,F,N,20:41:00
 585,Malware Attack,28-09-2024,Maharashtra,E,28,Business,F,N,20:00:00
 586,Identity Theft,29-12-2024,Assam,E,44,Homemaker,M,N,20:15:00
-587,Identity Theft,19-02-2024,Madhya Pradesh,A,27,Student,F,Y,17:01:00
+587,Identity Theft,02-10-2024,Madhya Pradesh,A,27,Student,F,Y,17:01:00
 588,Identity Theft,31-10-2024,Rajasthan,N,23,Student,O,Y,02:22:00
 589,Phishing,27-04-2024,Odisha,N,62,Business,U,N,23:27:00
-590,Malware Attack,09-04-2024,Bihar,N,36,Business,M,Y,23:52:00
-591,Credit Card Fraud,25-03-2024,West Bengal,E,70,Student,M,Y,19:31:00
+590,Malware Attack,07-11-2024,Bihar,N,36,Business,M,Y,23:52:00
+591,Credit Card Fraud,24-03-2024,West Bengal,E,70,Student,M,Y,19:31:00
 592,Phishing,10-03-2024,Uttar Pradesh,M,21,Unemployed,M,N,09:00:00
-593,Malware Attack,09-04-2024,Gujarat,N,30,Service Holder,U,Y,00:33:00
+593,Malware Attack,01-01-2024,Gujarat,N,30,Service Holder,U,Y,00:33:00
 594,Identity Theft,29-03-2024,Maharashtra,E,25,Student,F,Y,20:00:00
-595,Malware Attack,08-03-2024,Tamil Nadu,E,64,Unemployed,F,Y,20:23:00
+595,Malware Attack,15-01-2024,Tamil Nadu,E,64,Unemployed,F,Y,20:23:00
 596,Credit Card Fraud,14-08-2024,Madhya Pradesh,E,46,Service Holder,U,N,20:00:00
 597,Malware Attack,07-08-2024,Telangana,E,41,Business,M,N,20:00:00
-598,Credit Card Fraud,12-10-2024,Haryana,E,44,Service Holder,O,Y,18:18:00
-599,Malware Attack,17-07-2024,Gujarat,A,58,Service Holder,O,Y,14:36:00
-600,Online Scam,24-02-2024,Maharashtra,N,63,Homemaker,M,Y,00:30:00
-601,Malware Attack,15-01-2024,West Bengal,E,41,Student,O,Y,20:00:00
-602,Malware Attack,07-10-2024,Rajasthan,A,63,Unknown,M,N,15:00:00
+598,Credit Card Fraud,13-04-2024,Haryana,E,44,Service Holder,O,Y,18:18:00
+599,Malware Attack,15-08-2024,Gujarat,A,58,Service Holder,O,Y,14:36:00
+600,Online Scam,07-09-2024,Maharashtra,N,63,Homemaker,M,Y,00:30:00
+601,Malware Attack,12-10-2024,West Bengal,E,41,Student,O,Y,20:00:00
+602,Malware Attack,06-10-2024,Rajasthan,A,63,Unknown,M,N,15:00:00
 603,Phishing,19-08-2024,Rajasthan,N,46,Homemaker,M,Y,22:04:00
 604,Identity Theft,12-10-2024,West Bengal,E,20,Unemployed,F,Y,21:00:00
-605,Credit Card Fraud,21-03-2024,Uttar Pradesh,N,33,Unemployed,M,N,01:00:00
+605,Credit Card Fraud,23-03-2024,Uttar Pradesh,N,33,Unemployed,M,N,01:00:00
 606,Online Scam,01-01-2024,Jharkhand,E,60,Service Holder,U,Y,20:37:00
-607,Malware Attack,31-03-2024,Assam,E,53,Service Holder,U,Y,21:55:00
+607,Malware Attack,10-10-2024,Assam,E,53,Service Holder,U,Y,21:55:00
 608,Identity Theft,30-07-2024,West Bengal,N,26,Student,M,N,22:13:00
-609,Identity Theft,07-07-2024,Delhi (NCT),A,45,Unknown,F,Y,13:00:00
-610,Identity Theft,24-02-2024,Bihar,E,44,Student,U,Y,18:49:00
+609,Identity Theft,15-08-2024,Delhi (NCT),A,45,Unknown,F,Y,13:00:00
+610,Identity Theft,09-11-2024,Bihar,E,44,Student,U,N,18:49:00
 611,Phishing,01-01-2024,Karnataka,N,69,Homemaker,F,Y,22:30:00
 612,Online Scam,21-08-2024,Rajasthan,N,60,Service Holder,F,N,23:40:00
-613,Online Scam,07-11-2024,Maharashtra,A,28,Unemployed,M,Y,13:39:00
-614,Phishing,25-03-2024,Maharashtra,A,39,Service Holder,M,Y,12:49:00
+613,Online Scam,07-09-2024,Maharashtra,A,28,Unemployed,M,Y,13:39:00
+614,Phishing,09-04-2024,Maharashtra,A,39,Service Holder,M,Y,12:49:00
 615,Credit Card Fraud,17-11-2024,Jharkhand,E,22,Unemployed,M,N,18:55:00
-616,Online Scam,31-03-2024,West Bengal,N,61,Business,M,Y,23:22:00
-617,Credit Card Fraud,28-10-2024,Rajasthan,L,39,Unknown,O,N,04:44:00
-618,Credit Card Fraud,02-12-2024,Delhi (NCT),N,30,Unemployed,F,N,23:04:00
-619,Identity Theft,08-08-2024,Haryana,N,54,Homemaker,M,N,00:00:00
+616,Online Scam,12-10-2024,West Bengal,N,61,Business,M,Y,23:22:00
+617,Credit Card Fraud,27-10-2024,Rajasthan,L,39,Unknown,O,N,04:44:00
+618,Credit Card Fraud,01-12-2024,Delhi (NCT),N,30,Unemployed,F,N,23:04:00
+619,Identity Theft,10-08-2024,Haryana,N,54,Homemaker,M,N,00:00:00
 620,Online Scam,21-05-2024,Madhya Pradesh,N,28,Service Holder,M,N,00:30:00
 621,Online Scam,26-01-2024,Telangana,E,33,Student,M,Y,21:59:00
 622,Phishing,02-01-2024,Tamil Nadu,A,36,Unknown,M,N,15:32:00
@@ -625,108 +625,108 @@
 624,Phishing,27-08-2024,Kerala,A,37,Service Holder,F,N,15:21:00
 625,Credit Card Fraud,22-11-2024,West Bengal,N,27,Student,M,N,02:18:00
 626,Phishing,16-03-2024,Maharashtra,N,44,Homemaker,U,N,00:30:00
-627,Phishing,17-07-2024,Gujarat,M,30,Student,F,Y,10:00:00
+627,Phishing,15-08-2024,Gujarat,M,30,Student,F,Y,10:00:00
 628,Credit Card Fraud,12-10-2024,Karnataka,A,20,Business,U,Y,15:00:00
 629,Online Scam,06-11-2024,Tamil Nadu,M,63,Business,O,N,09:00:00
-630,Credit Card Fraud,26-12-2024,Rajasthan,N,35,Unemployed,U,Y,00:57:00
-631,Credit Card Fraud,09-04-2024,Jharkhand,E,35,Business,O,Y,20:00:00
-632,Online Scam,17-06-2024,Punjab,A,20,Unemployed,M,Y,15:58:00
-633,Identity Theft,20-06-2024,Uttar Pradesh,M,42,Homemaker,M,N,07:00:00
-634,Online Scam,21-04-2024,Uttar Pradesh,L,22,Unknown,F,Y,05:01:00
+630,Credit Card Fraud,02-10-2024,Rajasthan,N,35,Unemployed,U,Y,00:57:00
+631,Credit Card Fraud,25-03-2024,Jharkhand,E,35,Business,O,Y,20:00:00
+632,Online Scam,13-04-2024,Punjab,A,20,Unemployed,M,Y,15:58:00
+633,Identity Theft,22-06-2024,Uttar Pradesh,M,42,Homemaker,M,N,07:00:00
+634,Online Scam,02-10-2024,Uttar Pradesh,L,22,Unknown,F,Y,05:01:00
 635,Credit Card Fraud,25-03-2024,West Bengal,A,66,Unemployed,F,Y,15:00:00
-636,Malware Attack,07-11-2024,Maharashtra,A,29,Unemployed,F,Y,15:00:00
-637,Malware Attack,29-03-2024,Odisha,L,20,Service Holder,M,Y,04:30:00
+636,Malware Attack,07-09-2024,Maharashtra,A,29,Unemployed,F,Y,15:00:00
+637,Malware Attack,25-03-2024,Odisha,L,20,Service Holder,M,Y,04:30:00
 638,Online Scam,17-11-2024,Maharashtra,E,44,Unemployed,F,N,18:06:00
-639,Credit Card Fraud,09-04-2024,Maharashtra,N,23,Unemployed,M,Y,00:04:00
-640,Identity Theft,26-02-2024,Maharashtra,N,55,Unemployed,M,N,22:03:00
-641,Malware Attack,15-11-2024,Gujarat,N,65,Unemployed,F,Y,00:00:00
-642,Online Scam,19-02-2024,Karnataka,A,26,Student,F,Y,17:55:00
+639,Credit Card Fraud,07-09-2024,Maharashtra,N,23,Unemployed,M,Y,00:04:00
+640,Identity Theft,25-02-2024,Maharashtra,N,55,Unemployed,M,N,22:03:00
+641,Malware Attack,26-01-2024,Gujarat,N,65,Unemployed,F,Y,00:00:00
+642,Online Scam,01-01-2024,Karnataka,A,26,Student,F,Y,17:55:00
 643,Identity Theft,14-09-2024,Gujarat,E,24,Service Holder,U,N,19:48:00
 644,Credit Card Fraud,13-07-2024,Gujarat,N,29,Business,F,N,22:22:00
-645,Credit Card Fraud,26-01-2024,Jharkhand,A,56,Service Holder,M,Y,14:00:00
-646,Identity Theft,31-10-2024,Tamil Nadu,A,36,Service Holder,F,Y,15:43:00
-647,Phishing,24-11-2024,Bihar,E,26,Homemaker,U,Y,21:51:00
+645,Credit Card Fraud,24-03-2024,Jharkhand,A,56,Service Holder,M,Y,14:00:00
+646,Identity Theft,15-01-2024,Tamil Nadu,A,36,Service Holder,F,Y,15:43:00
+647,Phishing,09-11-2024,Bihar,E,26,Homemaker,U,N,21:51:00
 648,Online Scam,13-03-2024,Uttar Pradesh,M,55,Unknown,F,N,10:00:00
 649,Online Scam,15-08-2024,Uttar Pradesh,M,45,Student,O,Y,07:00:00
-650,Credit Card Fraud,05-12-2024,West Bengal,N,21,Homemaker,F,N,00:30:00
-651,Identity Theft,31-03-2024,West Bengal,N,63,Unknown,F,Y,00:27:00
-652,Malware Attack,11-04-2024,Karnataka,M,67,Student,F,Y,09:31:00
+650,Credit Card Fraud,07-12-2024,West Bengal,N,21,Homemaker,F,N,00:30:00
+651,Identity Theft,10-10-2024,West Bengal,N,63,Unknown,F,Y,00:27:00
+652,Malware Attack,31-12-2023,Karnataka,M,67,Student,F,N,09:31:00
 653,Identity Theft,07-06-2024,Madhya Pradesh,E,49,Business,M,N,19:06:00
-654,Malware Attack,16-09-2024,Rajasthan,E,64,Business,M,Y,19:02:00
+654,Malware Attack,19-08-2024,Rajasthan,E,64,Business,M,Y,19:02:00
 655,Phishing,21-07-2024,West Bengal,E,40,Business,M,N,21:00:00
 656,Malware Attack,06-09-2024,Gujarat,N,47,Business,O,N,23:18:00
 657,Malware Attack,26-10-2024,Rajasthan,E,49,Business,M,N,20:00:00
 658,Malware Attack,01-01-2024,Rajasthan,M,44,Unknown,O,Y,09:00:00
 659,Malware Attack,07-06-2024,Karnataka,A,66,Student,F,N,15:00:00
-660,Online Scam,12-10-2024,Rajasthan,A,19,Business,O,Y,12:05:00
-661,Phishing,02-05-2024,Gujarat,N,52,Unemployed,F,N,00:00:00
+660,Online Scam,18-08-2024,Rajasthan,A,19,Business,O,N,12:05:00
+661,Phishing,04-05-2024,Gujarat,N,52,Unemployed,F,N,00:00:00
 662,Malware Attack,12-10-2024,Karnataka,N,69,Student,F,Y,01:28:00
-663,Credit Card Fraud,20-10-2024,Uttar Pradesh,E,44,Student,F,Y,20:35:00
+663,Credit Card Fraud,14-02-2024,Uttar Pradesh,E,44,Student,F,Y,20:35:00
 664,Malware Attack,10-10-2024,Gujarat,N,59,Business,M,Y,23:00:00
 665,Phishing,10-12-2024,Odisha,E,27,Business,M,N,21:49:00
-666,Identity Theft,09-04-2024,Delhi (NCT),E,68,Homemaker,M,Y,21:00:00
+666,Identity Theft,12-10-2024,Delhi (NCT),E,68,Homemaker,M,Y,21:00:00
 667,Credit Card Fraud,03-01-2024,Delhi (NCT),N,40,Unemployed,M,N,00:30:00
-668,Phishing,06-03-2024,Punjab,M,44,Unemployed,F,Y,11:39:00
+668,Phishing,13-01-2024,Punjab,M,44,Unemployed,F,Y,11:39:00
 669,Online Scam,09-02-2024,Haryana,N,48,Homemaker,U,N,00:32:00
-670,Credit Card Fraud,10-10-2024,Madhya Pradesh,A,44,Student,U,Y,13:52:00
+670,Credit Card Fraud,15-08-2024,Madhya Pradesh,A,44,Student,U,Y,13:52:00
 671,Credit Card Fraud,06-02-2024,Bihar,N,46,Homemaker,F,N,01:33:00
-672,Online Scam,25-01-2024,Karnataka,N,68,Homemaker,M,Y,01:28:00
+672,Online Scam,09-04-2024,Karnataka,N,68,Homemaker,M,Y,01:28:00
 673,Online Scam,14-04-2024,Assam,N,56,Business,M,Y,22:05:00
 674,Malware Attack,28-02-2024,Delhi (NCT),A,50,Business,U,N,15:00:00
 675,Phishing,12-04-2024,West Bengal,A,52,Homemaker,F,N,15:00:00
-676,Online Scam,13-04-2024,West Bengal,E,19,Service Holder,M,Y,20:00:00
+676,Online Scam,10-10-2024,West Bengal,E,19,Service Holder,M,Y,20:00:00
 677,Phishing,02-10-2024,Madhya Pradesh,M,44,Service Holder,U,Y,09:00:00
-678,Identity Theft,17-10-2024,Punjab,E,28,Unemployed,F,Y,20:00:00
+678,Identity Theft,13-01-2024,Punjab,E,28,Unemployed,F,Y,20:00:00
 679,Credit Card Fraud,10-01-2024,Tamil Nadu,E,32,Business,U,N,20:01:00
 680,Phishing,21-09-2024,West Bengal,E,34,Homemaker,M,N,20:02:00
 681,Identity Theft,14-09-2024,Maharashtra,A,30,Business,F,N,13:58:00
 682,Online Scam,08-12-2024,Maharashtra,A,54,Unemployed,F,N,16:00:00
-683,Credit Card Fraud,17-01-2024,Tamil Nadu,A,43,Homemaker,M,Y,15:00:00
+683,Credit Card Fraud,15-01-2024,Tamil Nadu,A,43,Homemaker,M,Y,15:00:00
 684,Identity Theft,17-02-2024,Telangana,A,66,Service Holder,O,N,16:43:00
 685,Identity Theft,25-03-2024,Rajasthan,A,44,Service Holder,O,Y,15:00:00
 686,Online Scam,04-08-2024,Bihar,A,43,Student,M,N,15:05:00
-687,Online Scam,08-03-2024,Uttar Pradesh,E,34,Homemaker,F,Y,18:38:00
-688,Credit Card Fraud,08-01-2024,Bihar,N,64,Business,O,N,22:22:00
-689,Identity Theft,17-04-2024,Bihar,A,44,Business,U,Y,17:05:00
-690,Phishing,24-02-2024,Tamil Nadu,A,44,Student,M,Y,16:59:00
-691,Online Scam,24-06-2024,Jharkhand,E,32,Homemaker,M,N,19:41:00
-692,Credit Card Fraud,14-04-2024,Delhi (NCT),M,18,Business,M,Y,07:19:00
-693,Credit Card Fraud,24-12-2024,Telangana,N,54,Unknown,M,Y,00:30:00
-694,Malware Attack,13-04-2024,Rest,N,34,Unemployed,M,Y,00:40:00
-695,Online Scam,17-04-2024,Madhya Pradesh,A,32,Student,F,Y,16:42:00
+687,Online Scam,14-02-2024,Uttar Pradesh,E,34,Homemaker,F,Y,18:38:00
+688,Credit Card Fraud,07-01-2024,Bihar,N,64,Business,O,N,22:22:00
+689,Identity Theft,07-11-2024,Bihar,A,44,Business,U,Y,17:05:00
+690,Phishing,15-01-2024,Tamil Nadu,A,44,Student,M,Y,16:59:00
+691,Online Scam,23-06-2024,Jharkhand,E,32,Homemaker,M,N,19:41:00
+692,Credit Card Fraud,12-10-2024,Delhi (NCT),M,18,Business,M,Y,07:19:00
+693,Credit Card Fraud,07-09-2024,Telangana,N,54,Unknown,M,Y,00:30:00
+694,Malware Attack,02-10-2024,Rest,N,34,Unemployed,M,Y,00:40:00
+695,Online Scam,17-08-2024,Madhya Pradesh,A,32,Student,F,N,16:42:00
 696,Phishing,27-08-2024,Odisha,L,46,Student,O,N,05:00:00
 697,Identity Theft,27-04-2024,Madhya Pradesh,A,57,Student,U,N,12:58:00
-698,Phishing,11-04-2024,Delhi (NCT),N,44,Service Holder,O,Y,00:33:00
-699,Malware Attack,21-04-2024,West Bengal,A,49,Unemployed,M,Y,12:03:00
+698,Phishing,12-10-2024,Delhi (NCT),N,44,Service Holder,O,Y,00:33:00
+699,Malware Attack,12-10-2024,West Bengal,A,49,Unemployed,M,Y,12:03:00
 700,Phishing,18-05-2024,Karnataka,E,68,Service Holder,U,N,20:00:00
 701,Malware Attack,05-11-2024,Maharashtra,M,53,Business,F,N,11:04:00
-702,Malware Attack,02-11-2024,Tamil Nadu,N,44,Service Holder,O,Y,00:12:00
-703,Online Scam,04-01-2024,Telangana,N,57,Business,U,N,02:21:00
+702,Malware Attack,15-01-2024,Tamil Nadu,N,44,Service Holder,O,Y,00:12:00
+703,Online Scam,06-01-2024,Telangana,N,57,Business,U,N,02:21:00
 704,Phishing,03-09-2024,Gujarat,M,64,Unknown,F,N,07:05:00
-705,Identity Theft,15-09-2024,Delhi (NCT),A,43,Unemployed,O,Y,15:40:00
+705,Identity Theft,31-10-2024,Delhi (NCT),A,43,Unemployed,O,Y,15:40:00
 706,Online Scam,29-06-2024,Uttar Pradesh,N,35,Business,M,N,00:30:00
-707,Identity Theft,22-04-2024,Tamil Nadu,A,49,Unknown,F,N,12:42:00
+707,Identity Theft,21-04-2024,Tamil Nadu,A,49,Unknown,F,Y,12:42:00
 708,Credit Card Fraud,24-03-2024,Gujarat,E,45,Homemaker,U,Y,19:05:00
 709,Identity Theft,14-10-2024,Karnataka,N,47,Service Holder,U,N,00:30:00
-710,Phishing,05-04-2024,Haryana,N,65,Business,M,Y,23:00:00
-711,Credit Card Fraud,08-05-2024,Telangana,A,70,Unemployed,U,Y,17:14:00
+710,Phishing,31-10-2024,Haryana,N,65,Business,M,Y,23:00:00
+711,Credit Card Fraud,09-04-2024,Telangana,A,70,Unemployed,U,Y,17:14:00
 712,Credit Card Fraud,05-11-2024,Uttar Pradesh,N,47,Student,U,N,02:20:00
 713,Identity Theft,10-05-2024,Haryana,N,32,Student,M,N,22:00:00
 714,Phishing,02-10-2024,Haryana,L,20,Unknown,U,Y,03:09:00
-715,Online Scam,14-01-2024,Uttar Pradesh,E,25,Student,M,Y,18:25:00
-716,Credit Card Fraud,09-04-2024,Delhi (NCT),E,23,Service Holder,M,Y,18:54:00
+715,Online Scam,14-02-2024,Uttar Pradesh,E,25,Student,M,Y,18:25:00
+716,Credit Card Fraud,31-10-2024,Delhi (NCT),E,23,Service Holder,M,Y,18:54:00
 717,Credit Card Fraud,25-12-2024,Uttar Pradesh,N,69,Homemaker,O,Y,23:37:00
 718,Malware Attack,10-06-2024,Maharashtra,E,64,Student,F,N,20:04:00
 719,Phishing,11-10-2024,Assam,E,45,Homemaker,F,Y,18:47:00
-720,Credit Card Fraud,06-03-2024,Kerala,N,55,Homemaker,M,Y,00:30:00
-721,Malware Attack,27-06-2024,Assam,L,68,Business,M,N,04:19:00
+720,Credit Card Fraud,15-09-2024,Kerala,N,55,Homemaker,M,Y,00:30:00
+721,Malware Attack,29-06-2024,Assam,L,68,Business,M,N,04:19:00
 722,Identity Theft,30-07-2024,Delhi (NCT),E,52,Unknown,U,N,20:24:00
 723,Identity Theft,25-03-2024,Rajasthan,N,35,Unemployed,M,Y,02:00:00
 724,Credit Card Fraud,29-07-2024,West Bengal,N,49,Unknown,O,N,00:27:00
 725,Malware Attack,07-01-2024,Tamil Nadu,N,37,Unemployed,F,N,00:11:00
-726,Credit Card Fraud,15-09-2024,Maharashtra,E,46,Homemaker,F,Y,19:35:00
-727,Identity Theft,24-02-2024,Gujarat,A,27,Student,F,Y,16:26:00
-728,Identity Theft,09-04-2024,West Bengal,E,19,Business,F,Y,21:27:00
+726,Credit Card Fraud,07-09-2024,Maharashtra,E,46,Homemaker,F,Y,19:35:00
+727,Identity Theft,25-03-2024,Gujarat,A,27,Student,F,Y,16:26:00
+728,Identity Theft,10-10-2024,West Bengal,E,19,Business,F,Y,21:27:00
 729,Malware Attack,30-08-2024,Maharashtra,N,20,Unknown,F,N,22:23:00
 730,Phishing,25-03-2024,Haryana,N,50,Student,F,Y,01:39:00
 731,Phishing,30-10-2024,Delhi (NCT),E,39,Student,U,N,20:00:00
@@ -740,125 +740,125 @@
 739,Identity Theft,17-09-2024,Maharashtra,N,64,Business,M,N,22:58:00
 740,Identity Theft,20-06-2024,Bihar,E,39,Service Holder,F,N,20:17:00
 741,Online Scam,04-05-2024,Madhya Pradesh,E,63,Unemployed,F,N,21:06:00
-742,Identity Theft,07-07-2024,Tamil Nadu,N,50,Unknown,U,Y,01:40:00
+742,Identity Theft,31-10-2024,Tamil Nadu,N,50,Unknown,U,Y,01:40:00
 743,Phishing,14-07-2024,Delhi (NCT),N,26,Unemployed,F,N,00:30:00
-744,Malware Attack,17-01-2024,Delhi (NCT),E,37,Homemaker,U,Y,21:58:00
+744,Malware Attack,15-08-2024,Delhi (NCT),E,37,Homemaker,U,Y,21:58:00
 745,Credit Card Fraud,18-08-2024,Haryana,L,55,Homemaker,F,N,04:30:00
 746,Identity Theft,14-04-2024,Uttar Pradesh,M,61,Student,O,Y,09:00:00
 747,Phishing,03-02-2024,Haryana,A,28,Service Holder,U,N,15:00:00
-748,Identity Theft,07-07-2024,Maharashtra,E,18,Homemaker,M,Y,20:00:00
-749,Phishing,21-04-2024,Karnataka,N,41,Homemaker,F,Y,00:30:00
+748,Identity Theft,07-09-2024,Maharashtra,E,18,Homemaker,M,Y,20:00:00
+749,Phishing,07-09-2024,Karnataka,N,41,Homemaker,F,Y,00:30:00
 750,Online Scam,02-05-2024,Karnataka,E,53,Service Holder,M,N,21:38:00
 751,Malware Attack,18-10-2024,Rajasthan,N,19,Business,F,N,23:57:00
 752,Phishing,09-08-2024,Tamil Nadu,N,69,Business,O,N,22:08:00
-753,Malware Attack,07-07-2024,Karnataka,A,69,Service Holder,F,Y,12:26:00
+753,Malware Attack,14-01-2024,Karnataka,A,69,Service Holder,F,Y,12:26:00
 754,Phishing,22-11-2024,Uttar Pradesh,E,40,Service Holder,F,N,18:31:00
-755,Credit Card Fraud,11-10-2024,Tamil Nadu,E,44,Business,M,Y,19:50:00
+755,Credit Card Fraud,31-10-2024,Tamil Nadu,E,44,Business,M,Y,19:50:00
 756,Online Scam,18-08-2024,Uttar Pradesh,E,59,Unemployed,U,N,19:37:00
 757,Identity Theft,07-09-2024,Assam,N,60,Student,F,Y,00:30:00
 758,Malware Attack,15-08-2024,Rajasthan,N,47,Business,F,Y,02:06:00
 759,Credit Card Fraud,25-03-2024,Maharashtra,E,68,Homemaker,M,Y,18:30:00
-760,Online Scam,14-04-2024,Haryana,N,60,Student,F,Y,02:06:00
+760,Online Scam,13-04-2024,Haryana,N,60,Student,F,Y,02:06:00
 761,Credit Card Fraud,05-10-2024,Karnataka,E,22,Business,U,N,18:12:00
 762,Credit Card Fraud,10-03-2024,Telangana,A,31,Service Holder,F,N,12:00:00
 763,Phishing,30-08-2024,Maharashtra,N,26,Business,M,N,01:22:00
 764,Malware Attack,23-02-2024,West Bengal,E,28,Service Holder,M,N,21:00:00
-765,Identity Theft,07-09-2024,Bihar,N,61,Service Holder,F,Y,22:43:00
+765,Identity Theft,07-11-2024,Bihar,N,61,Service Holder,F,Y,22:43:00
 766,Online Scam,25-03-2024,Rajasthan,E,32,Unemployed,U,Y,18:53:00
-767,Phishing,15-01-2024,Gujarat,N,20,Homemaker,M,Y,22:46:00
-768,Malware Attack,03-11-2024,Uttar Pradesh,E,51,Student,F,Y,20:17:00
+767,Phishing,25-03-2024,Gujarat,N,20,Homemaker,M,Y,22:46:00
+768,Malware Attack,17-04-2024,Uttar Pradesh,E,51,Student,F,Y,20:17:00
 769,Online Scam,19-04-2024,Maharashtra,E,20,Unemployed,O,N,18:14:00
-770,Credit Card Fraud,17-07-2024,Madhya Pradesh,E,61,Student,U,Y,21:31:00
+770,Credit Card Fraud,31-10-2024,Madhya Pradesh,E,61,Student,U,Y,21:31:00
 771,Online Scam,15-01-2024,Tamil Nadu,N,20,Unemployed,M,Y,02:50:00
 772,Identity Theft,30-11-2024,Gujarat,M,57,Unemployed,M,N,10:39:00
 773,Online Scam,06-01-2024,Gujarat,E,57,Unknown,F,N,20:00:00
 774,Phishing,21-12-2024,Maharashtra,A,18,Student,O,N,17:44:00
-775,Online Scam,16-09-2024,Rajasthan,N,61,Unemployed,F,Y,22:36:00
+775,Online Scam,15-08-2024,Rajasthan,N,61,Unemployed,F,Y,22:36:00
 776,Credit Card Fraud,01-07-2024,Maharashtra,A,61,Service Holder,U,N,16:00:00
 777,Identity Theft,03-10-2024,Bihar,N,47,Homemaker,U,N,01:44:00
 778,Online Scam,20-06-2024,Rajasthan,N,22,Homemaker,F,N,00:19:00
-779,Online Scam,26-12-2024,Punjab,A,37,Business,F,Y,15:10:00
-780,Phishing,02-11-2024,Madhya Pradesh,E,67,Unknown,U,Y,19:00:00
+779,Online Scam,13-04-2024,Punjab,A,37,Business,F,Y,15:10:00
+780,Phishing,15-08-2024,Madhya Pradesh,E,67,Unknown,U,Y,19:00:00
 781,Malware Attack,03-02-2024,Bihar,E,42,Unemployed,O,N,21:55:00
-782,Credit Card Fraud,14-01-2024,Bihar,E,24,Student,F,Y,19:49:00
+782,Credit Card Fraud,07-11-2024,Bihar,E,24,Student,F,Y,19:49:00
 783,Malware Attack,25-03-2024,West Bengal,A,64,Business,U,Y,16:00:00
 784,Credit Card Fraud,26-03-2024,West Bengal,M,29,Student,M,N,11:52:00
 785,Credit Card Fraud,21-01-2024,Uttar Pradesh,N,25,Homemaker,M,N,00:15:00
 786,Online Scam,20-10-2024,Delhi (NCT),N,62,Homemaker,U,Y,22:15:00
 787,Online Scam,09-09-2024,Bihar,A,20,Business,F,N,17:19:00
 788,Phishing,01-11-2024,West Bengal,A,47,Homemaker,F,N,16:21:00
-789,Credit Card Fraud,17-10-2024,Assam,M,56,Student,M,Y,09:00:00
+789,Credit Card Fraud,02-10-2024,Assam,M,56,Student,M,Y,09:00:00
 790,Identity Theft,28-10-2024,Gujarat,N,46,Service Holder,U,N,00:54:00
 791,Phishing,15-11-2024,Delhi (NCT),M,47,Homemaker,U,Y,07:42:00
 792,Malware Attack,25-12-2024,Maharashtra,L,62,Service Holder,U,Y,04:52:00
-793,Phishing,31-12-2024,Tamil Nadu,E,49,Unknown,F,Y,18:18:00
+793,Phishing,15-01-2024,Tamil Nadu,E,49,Unknown,F,Y,18:18:00
 794,Malware Attack,05-07-2024,West Bengal,N,35,Business,M,N,01:18:00
 795,Credit Card Fraud,14-04-2024,Gujarat,A,22,Student,F,Y,17:42:00
 796,Malware Attack,14-01-2024,Assam,N,24,Homemaker,F,Y,00:30:00
-797,Phishing,07-11-2024,Haryana,N,46,Homemaker,O,Y,01:01:00
+797,Phishing,31-10-2024,Haryana,N,46,Homemaker,O,Y,01:01:00
 798,Identity Theft,12-10-2024,Uttar Pradesh,M,51,Business,M,Y,11:55:00
 799,Credit Card Fraud,04-01-2024,West Bengal,N,49,Service Holder,F,N,01:00:00
 800,Online Scam,30-03-2024,Rajasthan,L,64,Unemployed,F,N,04:30:00
-801,Malware Attack,14-04-2024,Haryana,N,55,Business,O,Y,22:00:00
+801,Malware Attack,13-04-2024,Haryana,N,55,Business,O,Y,22:00:00
 802,Identity Theft,08-02-2024,Gujarat,N,32,Unemployed,U,N,02:00:00
-803,Phishing,13-01-2024,Kerala,A,44,Service Holder,M,Y,15:00:00
+803,Phishing,15-09-2024,Kerala,A,44,Service Holder,M,Y,15:00:00
 804,Credit Card Fraud,25-11-2024,Uttar Pradesh,E,19,Student,F,N,19:41:00
-805,Online Scam,14-01-2024,Rest,N,63,Homemaker,F,Y,01:55:00
+805,Online Scam,15-08-2024,Rest,N,63,Homemaker,F,Y,01:55:00
 806,Online Scam,22-04-2024,Rajasthan,E,37,Unknown,F,N,20:00:00
 807,Online Scam,17-05-2024,Kerala,M,67,Student,M,N,10:00:00
 808,Phishing,14-04-2024,Delhi (NCT),M,57,Service Holder,F,Y,06:00:00
 809,Phishing,24-09-2024,Gujarat,M,41,Business,U,N,09:00:00
 810,Online Scam,14-08-2024,Haryana,E,58,Business,O,N,20:00:00
 811,Identity Theft,20-06-2024,Rajasthan,A,26,Homemaker,F,N,16:51:00
-812,Online Scam,11-10-2024,Maharashtra,N,23,Unemployed,U,Y,02:49:00
+812,Online Scam,07-09-2024,Maharashtra,N,23,Unemployed,U,Y,02:49:00
 813,Credit Card Fraud,28-06-2024,Karnataka,N,59,Service Holder,M,N,22:18:00
 814,Online Scam,24-09-2024,Delhi (NCT),N,56,Service Holder,U,N,23:41:00
 815,Phishing,02-07-2024,Maharashtra,E,35,Unemployed,M,N,20:49:00
 816,Identity Theft,24-09-2024,Rest,N,34,Homemaker,O,N,00:30:00
 817,Phishing,22-01-2024,Madhya Pradesh,N,42,Homemaker,U,N,00:30:00
-818,Phishing,05-04-2024,West Bengal,A,22,Student,M,Y,15:00:00
-819,Malware Attack,07-09-2024,Haryana,E,66,Unemployed,F,Y,18:39:00
+818,Phishing,10-10-2024,West Bengal,A,22,Student,M,Y,15:00:00
+819,Malware Attack,31-10-2024,Haryana,E,66,Unemployed,F,Y,18:39:00
 820,Malware Attack,26-06-2024,Telangana,A,45,Service Holder,F,N,16:06:00
 821,Online Scam,06-04-2024,Jharkhand,N,22,Service Holder,M,N,23:28:00
-822,Online Scam,13-04-2024,Maharashtra,N,44,Student,O,Y,00:30:00
+822,Online Scam,07-09-2024,Maharashtra,N,44,Student,O,Y,00:30:00
 823,Malware Attack,25-05-2024,Rajasthan,N,36,Student,M,N,22:33:00
 824,Identity Theft,19-04-2024,West Bengal,N,36,Business,F,N,23:41:00
 825,Credit Card Fraud,12-02-2024,Tamil Nadu,N,44,Homemaker,F,N,00:30:00
 826,Credit Card Fraud,08-12-2024,Haryana,N,44,Business,M,N,00:30:00
-827,Credit Card Fraud,24-02-2024,Delhi (NCT),L,33,Unemployed,M,Y,03:38:00
+827,Credit Card Fraud,15-08-2024,Delhi (NCT),L,33,Unemployed,M,Y,03:38:00
 828,Identity Theft,10-09-2024,Karnataka,N,29,Service Holder,O,N,00:30:00
 829,Phishing,22-10-2024,Gujarat,E,39,Unknown,M,N,20:24:00
 830,Phishing,04-03-2024,Gujarat,N,59,Unemployed,F,N,00:30:00
 831,Identity Theft,01-01-2024,Rajasthan,A,58,Unemployed,M,Y,14:00:00
 832,Phishing,12-12-2024,Maharashtra,M,44,Student,U,N,08:04:00
 833,Credit Card Fraud,16-02-2024,Maharashtra,N,67,Student,F,N,00:00:00
-834,Malware Attack,24-03-2024,Telangana,M,22,Student,O,Y,08:00:00
-835,Malware Attack,07-11-2024,Delhi (NCT),N,70,Business,F,Y,00:52:00
+834,Malware Attack,01-01-2024,Telangana,M,22,Student,O,Y,08:00:00
+835,Malware Attack,15-08-2024,Delhi (NCT),N,70,Business,F,Y,00:52:00
 836,Malware Attack,08-10-2024,Haryana,M,52,Unknown,U,N,06:13:00
 837,Malware Attack,05-12-2024,Delhi (NCT),M,26,Homemaker,M,N,07:00:00
 838,Identity Theft,14-04-2024,Maharashtra,N,44,Student,M,Y,00:13:00
 839,Online Scam,13-11-2024,Karnataka,N,50,Business,M,N,22:00:00
-840,Phishing,15-09-2024,Odisha,M,21,Service Holder,F,Y,10:22:00
+840,Phishing,12-10-2024,Odisha,M,21,Service Holder,F,Y,10:22:00
 841,Phishing,31-03-2024,Maharashtra,E,31,Unemployed,F,Y,19:36:00
 842,Identity Theft,21-03-2024,Rajasthan,N,22,Service Holder,M,N,00:30:00
-843,Phishing,13-01-2024,Gujarat,N,35,Homemaker,M,Y,01:13:00
+843,Phishing,15-08-2024,Gujarat,N,35,Homemaker,M,Y,01:13:00
 844,Online Scam,29-04-2024,Gujarat,A,54,Student,F,N,15:00:00
 845,Credit Card Fraud,10-02-2024,Gujarat,E,34,Business,O,N,18:00:00
 846,Identity Theft,02-05-2024,West Bengal,M,67,Business,M,N,09:00:00
-847,Malware Attack,31-12-2024,Telangana,E,34,Service Holder,F,Y,20:00:00
-848,Phishing,31-03-2024,Uttar Pradesh,E,64,Service Holder,M,Y,19:30:00
+847,Malware Attack,01-01-2024,Telangana,E,34,Service Holder,F,Y,20:00:00
+848,Phishing,17-04-2024,Uttar Pradesh,E,64,Service Holder,M,Y,19:30:00
 849,Credit Card Fraud,29-03-2024,Kerala,E,69,Business,F,Y,20:00:00
-850,Phishing,24-02-2024,Maharashtra,A,36,Student,U,Y,15:00:00
-851,Identity Theft,17-07-2024,Maharashtra,E,26,Homemaker,F,Y,19:54:00
-852,Credit Card Fraud,13-04-2024,Gujarat,L,64,Service Holder,F,Y,03:20:00
+850,Phishing,07-09-2024,Maharashtra,A,36,Student,U,Y,15:00:00
+851,Identity Theft,19-02-2024,Maharashtra,E,26,Homemaker,F,Y,19:54:00
+852,Credit Card Fraud,02-10-2024,Gujarat,L,64,Service Holder,F,Y,03:20:00
 853,Credit Card Fraud,04-09-2024,Telangana,L,37,Unknown,U,N,04:30:00
 854,Phishing,07-09-2024,Karnataka,A,64,Business,M,Y,15:00:00
-855,Identity Theft,06-03-2024,Delhi (NCT),L,41,Unknown,M,Y,04:22:00
-856,Identity Theft,21-04-2024,Rajasthan,E,44,Student,O,Y,19:00:00
+855,Identity Theft,12-10-2024,Delhi (NCT),L,41,Unknown,M,Y,04:22:00
+856,Identity Theft,02-10-2024,Rajasthan,E,44,Student,O,Y,19:00:00
 857,Online Scam,12-12-2024,Punjab,M,60,Business,F,N,09:49:00
 858,Identity Theft,16-03-2024,Madhya Pradesh,N,20,Student,F,N,23:01:00
 859,Credit Card Fraud,10-01-2024,Madhya Pradesh,A,44,Business,O,N,14:31:00
-860,Identity Theft,06-03-2024,Tamil Nadu,N,70,Student,F,Y,22:04:00
+860,Identity Theft,15-01-2024,Tamil Nadu,N,70,Student,F,Y,22:04:00
 861,Identity Theft,09-08-2024,Haryana,A,60,Service Holder,F,N,15:13:00
 862,Identity Theft,25-03-2024,Delhi (NCT),A,27,Business,O,Y,15:46:00
 863,Online Scam,04-03-2024,Maharashtra,E,57,Service Holder,M,N,20:00:00
@@ -870,8 +870,8 @@
 869,Phishing,18-04-2024,West Bengal,N,53,Unemployed,U,N,00:36:00
 870,Malware Attack,13-07-2024,Telangana,A,37,Unemployed,M,N,14:40:00
 871,Credit Card Fraud,26-01-2024,Odisha,A,64,Unemployed,F,Y,15:00:00
-872,Credit Card Fraud,19-02-2024,Kerala,N,69,Business,O,Y,00:34:00
-873,Credit Card Fraud,03-11-2024,Uttar Pradesh,A,29,Unknown,U,Y,12:16:00
+872,Credit Card Fraud,15-09-2024,Kerala,N,69,Business,O,Y,00:34:00
+873,Credit Card Fraud,17-04-2024,Uttar Pradesh,A,29,Unknown,U,Y,12:16:00
 874,Phishing,20-09-2024,Tamil Nadu,E,46,Business,F,N,18:26:00
 875,Phishing,09-03-2024,Maharashtra,A,70,Service Holder,F,N,15:00:00
 876,Malware Attack,22-07-2024,Gujarat,N,22,Business,M,N,00:45:00
@@ -880,44 +880,44 @@
 879,Malware Attack,14-06-2024,Maharashtra,E,35,Unemployed,M,N,18:57:00
 880,Malware Attack,14-01-2024,Maharashtra,E,45,Homemaker,M,Y,20:00:00
 881,Identity Theft,05-08-2024,West Bengal,A,26,Unemployed,U,N,13:41:00
-882,Credit Card Fraud,13-01-2024,Telangana,M,50,Business,M,Y,09:00:00
+882,Credit Card Fraud,14-01-2024,Telangana,M,50,Business,M,Y,09:00:00
 883,Credit Card Fraud,18-04-2024,Uttar Pradesh,A,69,Homemaker,F,N,14:56:00
-884,Phishing,15-09-2024,Madhya Pradesh,L,44,Service Holder,F,Y,05:07:00
+884,Phishing,15-08-2024,Madhya Pradesh,L,44,Service Holder,F,Y,05:07:00
 885,Phishing,15-07-2024,Punjab,N,41,Homemaker,F,N,02:23:00
 886,Identity Theft,18-12-2024,Tamil Nadu,L,44,Student,F,N,04:30:00
 887,Identity Theft,03-02-2024,Maharashtra,N,23,Student,F,N,00:30:00
 888,Malware Attack,24-12-2024,Madhya Pradesh,N,29,Service Holder,M,Y,01:32:00
-889,Identity Theft,17-06-2024,Tamil Nadu,A,39,Service Holder,F,Y,15:28:00
+889,Identity Theft,15-01-2024,Tamil Nadu,A,39,Service Holder,F,Y,15:28:00
 890,Phishing,05-01-2024,Tamil Nadu,N,44,Student,M,N,22:00:00
-891,Credit Card Fraud,08-03-2024,Tamil Nadu,N,44,Service Holder,M,Y,00:30:00
+891,Credit Card Fraud,15-01-2024,Tamil Nadu,N,44,Service Holder,M,Y,00:30:00
 892,Phishing,24-09-2024,Delhi (NCT),E,27,Business,M,N,20:09:00
 893,Phishing,25-12-2024,Karnataka,N,68,Unemployed,F,Y,02:46:00
 894,Malware Attack,28-01-2024,Uttar Pradesh,E,44,Student,U,N,18:11:00
 895,Identity Theft,01-06-2024,Uttar Pradesh,A,44,Service Holder,M,N,14:05:00
-896,Credit Card Fraud,15-09-2024,Delhi (NCT),E,59,Homemaker,F,Y,20:05:00
+896,Credit Card Fraud,25-03-2024,Delhi (NCT),E,59,Homemaker,F,Y,20:05:00
 897,Phishing,02-11-2024,Haryana,E,44,Unemployed,U,Y,21:00:00
 898,Phishing,24-07-2024,Rest,E,59,Service Holder,U,N,20:21:00
 899,Credit Card Fraud,16-06-2024,Tamil Nadu,N,67,Unknown,U,N,00:30:00
 900,Identity Theft,29-03-2024,Karnataka,N,66,Unknown,M,Y,02:31:00
-901,Identity Theft,09-04-2024,Jharkhand,N,69,Unknown,F,Y,00:07:00
+901,Identity Theft,25-03-2024,Jharkhand,N,69,Unknown,F,Y,00:07:00
 902,Malware Attack,29-12-2024,West Bengal,N,48,Service Holder,U,N,22:30:00
 903,Malware Attack,04-05-2024,Assam,N,57,Service Holder,M,N,00:50:00
 904,Online Scam,31-10-2024,Uttar Pradesh,N,25,Unknown,M,Y,00:30:00
 905,Credit Card Fraud,24-04-2024,Uttar Pradesh,E,66,Unemployed,M,N,18:16:00
-906,Identity Theft,17-10-2024,Karnataka,E,49,Homemaker,O,Y,20:00:00
+906,Identity Theft,15-08-2024,Karnataka,E,49,Homemaker,O,Y,20:00:00
 907,Malware Attack,29-12-2024,Uttar Pradesh,A,42,Business,M,N,15:09:00
 908,Online Scam,05-08-2024,Punjab,N,34,Unemployed,M,N,23:00:00
-909,Online Scam,26-12-2024,Delhi (NCT),E,51,Business,U,Y,21:17:00
+909,Online Scam,25-03-2024,Delhi (NCT),E,51,Business,U,Y,21:17:00
 910,Malware Attack,11-12-2024,West Bengal,N,23,Business,F,N,00:44:00
 911,Phishing,11-05-2024,Delhi (NCT),N,44,Business,M,N,00:00:00
 912,Online Scam,16-02-2024,West Bengal,A,21,Unemployed,U,N,16:25:00
-913,Identity Theft,17-01-2024,Delhi (NCT),E,44,Service Holder,F,Y,19:30:00
-914,Phishing,24-02-2024,Maharashtra,N,45,Student,F,Y,23:17:00
+913,Identity Theft,15-08-2024,Delhi (NCT),E,44,Service Holder,F,Y,19:30:00
+914,Phishing,07-09-2024,Maharashtra,N,45,Student,F,Y,23:17:00
 915,Credit Card Fraud,17-04-2024,Uttar Pradesh,E,70,Unemployed,O,Y,20:00:00
-916,Credit Card Fraud,31-12-2024,Madhya Pradesh,N,22,Student,M,Y,00:05:00
+916,Credit Card Fraud,17-10-2024,Madhya Pradesh,N,22,Student,M,Y,00:05:00
 917,Malware Attack,15-08-2024,Tamil Nadu,A,44,Service Holder,F,Y,13:00:00
 918,Malware Attack,24-12-2024,Tamil Nadu,N,66,Service Holder,F,Y,00:24:00
-919,Identity Theft,14-02-2024,Gujarat,A,55,Service Holder,U,Y,16:07:00
+919,Identity Theft,01-01-2024,Gujarat,A,55,Service Holder,U,Y,16:07:00
 920,Malware Attack,04-07-2024,Rajasthan,M,69,Student,U,N,09:00:00
 921,Identity Theft,01-01-2024,West Bengal,N,31,Unknown,M,Y,00:57:00
 922,Malware Attack,11-02-2024,Tamil Nadu,L,60,Student,M,N,04:30:00
@@ -926,36 +926,36 @@
 925,Malware Attack,01-04-2024,Bihar,E,24,Business,U,N,21:58:00
 926,Malware Attack,07-07-2024,Assam,E,26,Service Holder,M,Y,18:16:00
 927,Malware Attack,05-07-2024,Kerala,N,44,Student,O,N,02:57:00
-928,Phishing,25-01-2024,Jharkhand,A,63,Unemployed,M,Y,14:24:00
-929,Online Scam,14-04-2024,Karnataka,N,44,Student,M,Y,22:30:00
+928,Phishing,25-03-2024,Jharkhand,A,63,Unemployed,M,Y,14:24:00
+929,Online Scam,07-09-2024,Karnataka,N,44,Student,M,Y,22:30:00
 930,Online Scam,01-12-2024,Maharashtra,E,68,Business,U,N,20:00:00
-931,Malware Attack,14-02-2024,Delhi (NCT),N,54,Unknown,F,Y,22:09:00
+931,Malware Attack,26-01-2024,Delhi (NCT),N,54,Unknown,F,Y,22:09:00
 932,Online Scam,07-01-2024,Maharashtra,N,42,Homemaker,F,N,00:30:00
-933,Online Scam,15-09-2024,Rest,A,45,Unemployed,M,Y,12:46:00
-934,Malware Attack,03-11-2024,Delhi (NCT),A,32,Homemaker,M,Y,15:00:00
+933,Online Scam,15-08-2024,Rest,A,45,Unemployed,M,Y,12:46:00
+934,Malware Attack,26-01-2024,Delhi (NCT),A,32,Homemaker,M,Y,15:00:00
 935,Phishing,25-02-2024,Uttar Pradesh,N,54,Unemployed,O,N,02:35:00
-936,Identity Theft,15-01-2024,Telangana,E,43,Unknown,F,Y,20:52:00
+936,Identity Theft,14-01-2024,Telangana,E,43,Unknown,F,Y,20:52:00
 937,Identity Theft,16-04-2024,Rajasthan,E,44,Business,U,N,19:35:00
 938,Phishing,02-01-2024,West Bengal,A,62,Unknown,M,N,17:15:00
-939,Online Scam,17-06-2024,Delhi (NCT),E,55,Service Holder,M,Y,19:27:00
+939,Online Scam,15-08-2024,Delhi (NCT),E,55,Service Holder,M,Y,19:27:00
 940,Identity Theft,31-08-2024,Maharashtra,N,45,Homemaker,M,N,00:30:00
-941,Credit Card Fraud,13-01-2024,Bihar,N,41,Homemaker,F,Y,23:35:00
+941,Credit Card Fraud,07-11-2024,Bihar,N,41,Homemaker,F,Y,23:35:00
 942,Online Scam,04-09-2024,Jharkhand,N,67,Service Holder,O,N,01:56:00
 943,Phishing,01-07-2024,Maharashtra,M,57,Unemployed,U,N,09:00:00
 944,Identity Theft,08-05-2024,West Bengal,A,62,Homemaker,O,Y,17:12:00
 945,Phishing,10-08-2024,Punjab,N,27,Business,F,N,00:37:00
 946,Credit Card Fraud,20-06-2024,West Bengal,E,49,Unemployed,F,N,21:04:00
-947,Identity Theft,09-04-2024,Kerala,A,42,Service Holder,M,Y,12:25:00
-948,Online Scam,24-03-2024,West Bengal,E,51,Service Holder,O,Y,19:59:00
+947,Identity Theft,15-09-2024,Kerala,A,42,Service Holder,M,Y,12:25:00
+948,Online Scam,25-03-2024,West Bengal,E,51,Service Holder,O,Y,19:59:00
 949,Malware Attack,01-09-2024,Rajasthan,M,48,Service Holder,F,N,08:32:00
 950,Identity Theft,26-01-2024,Jharkhand,N,25,Unemployed,M,Y,22:00:00
 951,Online Scam,28-11-2024,Tamil Nadu,E,27,Service Holder,M,N,20:00:00
 952,Identity Theft,25-07-2024,Telangana,E,50,Service Holder,O,N,20:53:00
-953,Identity Theft,07-11-2024,Odisha,E,41,Student,U,Y,20:39:00
+953,Identity Theft,12-10-2024,Odisha,E,41,Student,U,Y,20:39:00
 954,Identity Theft,12-02-2024,Rajasthan,N,30,Unemployed,F,N,00:18:00
-955,Credit Card Fraud,17-10-2024,Odisha,L,56,Student,F,Y,04:30:00
-956,Identity Theft,13-04-2024,Maharashtra,N,33,Business,O,Y,00:30:00
-957,Online Scam,31-12-2024,Punjab,E,54,Homemaker,U,Y,20:00:00
+955,Credit Card Fraud,07-07-2024,Odisha,L,56,Student,F,Y,04:30:00
+956,Identity Theft,07-09-2024,Maharashtra,N,33,Business,O,Y,00:30:00
+957,Online Scam,14-02-2024,Punjab,E,54,Homemaker,U,Y,20:00:00
 958,Online Scam,23-09-2024,Delhi (NCT),N,37,Business,U,N,01:02:00
 959,Malware Attack,06-12-2024,Haryana,A,51,Unemployed,F,N,17:22:00
 960,Phishing,09-04-2024,Telangana,E,35,Unemployed,M,Y,20:00:00
@@ -964,38 +964,38 @@
 963,Online Scam,25-04-2024,West Bengal,M,64,Unemployed,F,N,09:00:00
 964,Identity Theft,10-05-2024,Maharashtra,N,36,Homemaker,F,N,01:16:00
 965,Malware Attack,13-03-2024,Tamil Nadu,L,67,Business,M,N,03:00:00
-966,Credit Card Fraud,09-04-2024,Madhya Pradesh,N,49,Homemaker,O,Y,23:00:00
+966,Credit Card Fraud,31-10-2024,Madhya Pradesh,N,49,Homemaker,O,Y,23:00:00
 967,Credit Card Fraud,27-03-2024,Telangana,M,52,Business,M,N,09:37:00
-968,Malware Attack,12-10-2024,Odisha,N,37,Service Holder,F,Y,00:59:00
-969,Identity Theft,09-04-2024,Gujarat,E,37,Unemployed,M,Y,19:00:00
+968,Malware Attack,07-07-2024,Odisha,N,37,Service Holder,F,Y,00:59:00
+969,Identity Theft,25-03-2024,Gujarat,E,37,Unemployed,M,Y,19:00:00
 970,Phishing,04-02-2024,Haryana,N,62,Business,M,N,00:00:00
 971,Credit Card Fraud,09-02-2024,Delhi (NCT),L,46,Service Holder,U,N,04:30:00
-972,Phishing,15-01-2024,Telangana,N,21,Service Holder,M,Y,23:20:00
+972,Phishing,09-04-2024,Telangana,N,21,Service Holder,M,Y,23:20:00
 973,Malware Attack,02-05-2024,Bihar,E,47,Unknown,U,N,20:00:00
-974,Malware Attack,31-10-2024,Gujarat,N,26,Unemployed,M,Y,01:09:00
+974,Malware Attack,26-08-2024,Gujarat,N,26,Unemployed,M,Y,01:09:00
 975,Phishing,05-11-2024,Tamil Nadu,E,33,Business,M,N,18:13:00
 976,Credit Card Fraud,19-01-2024,Gujarat,L,34,Unemployed,F,N,05:13:00
 977,Malware Attack,07-09-2024,Karnataka,L,53,Unknown,F,Y,04:00:00
 978,Identity Theft,26-01-2024,Delhi (NCT),E,69,Business,F,Y,19:00:00
-979,Identity Theft,08-05-2024,Madhya Pradesh,E,20,Unemployed,O,Y,20:00:00
-980,Malware Attack,31-03-2024,Tamil Nadu,E,25,Homemaker,U,Y,20:35:00
+979,Identity Theft,02-10-2024,Madhya Pradesh,E,20,Unemployed,O,Y,20:00:00
+980,Malware Attack,12-10-2024,Tamil Nadu,E,25,Homemaker,U,Y,20:35:00
 981,Phishing,28-02-2024,Maharashtra,E,44,Unemployed,U,N,18:30:00
 982,Online Scam,14-07-2024,Karnataka,A,34,Business,U,N,16:00:00
-983,Malware Attack,08-05-2024,Uttar Pradesh,M,53,Homemaker,F,Y,09:00:00
-984,Online Scam,16-09-2024,Karnataka,M,65,Homemaker,M,Y,09:00:00
-985,Credit Card Fraud,24-03-2024,Uttar Pradesh,N,30,Business,M,Y,23:53:00
+983,Malware Attack,15-08-2024,Uttar Pradesh,M,53,Homemaker,F,Y,09:00:00
+984,Online Scam,09-04-2024,Karnataka,M,65,Homemaker,M,Y,09:00:00
+985,Credit Card Fraud,25-03-2024,Uttar Pradesh,N,30,Business,M,Y,23:53:00
 986,Online Scam,07-10-2024,Rajasthan,N,49,Homemaker,M,N,01:15:00
-987,Credit Card Fraud,31-03-2024,Telangana,E,59,Service Holder,O,Y,18:50:00
-988,Malware Attack,07-09-2024,Madhya Pradesh,N,49,Unemployed,O,Y,00:30:00
-989,Online Scam,17-10-2024,Telangana,A,26,Business,M,Y,15:00:00
-990,Online Scam,17-01-2024,Maharashtra,A,23,Business,F,Y,12:00:00
+987,Credit Card Fraud,17-07-2024,Telangana,E,59,Service Holder,O,Y,18:50:00
+988,Malware Attack,31-10-2024,Madhya Pradesh,N,49,Unemployed,O,Y,00:30:00
+989,Online Scam,17-04-2024,Telangana,A,26,Business,M,Y,15:00:00
+990,Online Scam,07-09-2024,Maharashtra,A,23,Business,F,Y,12:00:00
 991,Online Scam,25-03-2024,Delhi (NCT),E,18,Service Holder,U,Y,18:00:00
-992,Identity Theft,24-12-2024,Punjab,A,42,Business,M,Y,12:00:00
+992,Identity Theft,14-02-2024,Punjab,A,42,Business,M,Y,12:00:00
 993,Identity Theft,29-11-2024,Bihar,E,21,Unknown,O,N,20:00:00
-994,Malware Attack,02-11-2024,Uttar Pradesh,E,61,Unemployed,M,Y,21:51:00
-995,Credit Card Fraud,21-04-2024,Telangana,E,56,Unemployed,F,Y,19:28:00
+994,Malware Attack,25-12-2024,Uttar Pradesh,E,61,Unemployed,M,Y,21:51:00
+995,Credit Card Fraud,17-04-2024,Telangana,E,56,Unemployed,F,Y,19:28:00
 996,Identity Theft,06-11-2024,West Bengal,M,43,Unknown,M,N,09:00:00
 997,Identity Theft,28-04-2024,Tamil Nadu,N,44,Service Holder,F,N,00:30:00
-998,Identity Theft,17-10-2024,West Bengal,N,22,Service Holder,M,Y,01:49:00
-999,Credit Card Fraud,23-05-2024,Uttar Pradesh,N,23,Student,U,Y,00:30:00
+998,Identity Theft,10-10-2024,West Bengal,N,22,Service Holder,M,Y,01:49:00
+999,Credit Card Fraud,17-04-2024,Uttar Pradesh,N,23,Student,U,Y,00:30:00
 1000,Phishing,20-12-2024,Jharkhand,E,49,Business,F,N,20:00:00
