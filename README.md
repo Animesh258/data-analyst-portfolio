@@ -8,9 +8,10 @@ This repository highlights my skills in **Excel, SQL, Python, and Power BI** thr
 ## 📂 Projects Overview
 
 | Project Name | Description | Tools | Key Skills | Link |
-|--------------|-------------|-------|-----------|------|
-| **Superstore Sales Analysis** | Analyze sales and profit trends (including declining margins and high customer loyalty) to propose a revised discount strategy. | Excel, Power Query | Data Pipeline, Feature Engineering, KPI Dashboarding | [View Project](./Super_Store_Sales_Mock_Data_Analysis) |
-| Cyber Crimes in India 2024 (Mock Dataset) | Analyze cybercrime trends in 2024 and build interactive dashboards | Excel, Power Query, Power Pivot | Data Cleaning, EDA, Dashboarding | [View Project](./Cyber_Crimes_2024_Mock_Data_Analysis) |
+|--------------|-------------|--------|-------------|------|
+| **Superstore Sales Analysis: Discount Strategy Recommendation** | Full Excel data pipeline analyzing rising sales but declining profit margins to recommend a revised discount strategy, leveraging high customer loyalty. | Excel, Power Query | Data Cleaning, Feature Engineering, KPI Dashboarding | [View Project](https://github.com/Animesh258/data-analyst-portfolio/tree/main/Super_Store_Sales_Mock_Data_Analysis) |
+| **Cyber Crimes in India 2024 (Mock Data Analysis)** | Full **Bronze–Silver–Gold** data pipeline workflow on simulated cybercrime data, culminating in an interactive Excel dashboard built on a Star Schema model. | Excel, Power Query, Power Pivot | Data Modeling, EDA, Dashboarding | [View Project](https://github.com/Animesh258/data-analyst-portfolio/tree/main/Cyber_Crimes_2024_Mock_Data_Analysis) |
+
 
 ---
 

@@ -1,4 +1,4 @@
-# 🏆 Superstore Sales Analysis: Excel Data Pipeline Project
+# 🏆 Superstore Sales Analysis: Discount Strategy Recommendation
 
 This project demonstrates a complete **data pipeline workflow**—from raw data ingestion and cleaning to advanced analysis and interactive dashboarding—using a **mock Superstore Sales dataset** sourced from [Kaggle](https://www.kaggle.com/datasets/vivek468/superstore-dataset-final).
 
